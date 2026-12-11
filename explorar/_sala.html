@@ -19,19 +19,19 @@
 <script src="/explorar/sala.js" defer></script>
 </head>
 <!--
-  ESQUELETO DE SALA DA TRILHA.
+  ESQUELETO DE BLOCO DA TRILHA (molde antigo, numa página só).
 
   Como usar: copie este arquivo pra /explorar/<slug>.html, troque os {{MARCADORES}}
   pelo texto real e ajuste as peças interativas.
 
-  {{ID}} no <body data-sala> é a identidade da sala: s1, s2, ... s9. Tem que ser
-  o MESMO data-id que a sala tem na HUB (/explorar/index.html). É por ele que o
-  botão "concluir sala" grava o progresso na mesma chave que a HUB lê. Se ficar
+  {{ID}} no <body data-sala> é a identidade do bloco: s1 a s9 (sala 1) ou s2b1... Tem que ser
+  o MESMO data-id que o bloco tem na HUB (/explorar/index.html). É por ele que o
+  botão "concluir bloco" grava o progresso na mesma chave que a HUB lê. Se ficar
   como {{ID}}, o sala.js ignora e avisa no console.
 
   O texto em prosa está como {{MARCADOR}}. As peças interativas estão preenchidas
   com conteúdo de exemplo, tirado do protótipo, pra você poder abrir e testar que
-  funcionam. Esse conteúdo é rascunho: troque por texto real ao montar a sala.
+  funcionam. Esse conteúdo é rascunho: troque por texto real ao montar o bloco.
 
   Este é o modelo da TRILHA, que tem interação. Reflexões e Estudos são artigos
   e saem do _template.html. Os dois convivem.
@@ -83,13 +83,13 @@
 
   <!-- ============ NA PRÁTICA ============
        A pessoa decide. Pode usar a decisão, o ache o golpe, ou os dois. -->
-  <span class="seclabel">// na prática — e aí, o que você faz?</span>
+  <span class="seclabel">// na prática: e aí, o que você faz?</span>
   <p>{{SITUACAO}}</p>
 
   <!-- PEÇA 2: decisão. Um bloco [data-decisao] por decisão. Cada botão
        data-opt casa com o desfecho data-out de mesmo valor. As classes
        good e bad pintam a barra lateral. Dá pra ter mais de uma decisão
-       na mesma sala: uma não interfere na outra. Conteúdo de exemplo. -->
+       no mesmo bloco: uma não interfere na outra. Conteúdo de exemplo. -->
   <div data-decisao>
     <div class="choice">
       <button data-opt="a"><span class="k">A</span>Colo o contrato inteiro, com nome e CPF, e peço o resumo.</button>
@@ -164,7 +164,7 @@
 
   <!-- PEÇA 5: quiz. data-correct="1" na alternativa certa. Responde uma
        vez só; se errar, mostra a certa; explica sempre. Cada quiz tem
-       estado próprio, então cabe mais de um por sala. Conteúdo de exemplo. -->
+       estado próprio, então cabe mais de um por bloco. Conteúdo de exemplo. -->
   <div class="quiz">
     <div class="q">Você usa uma IA gratuita e cola um dado sensível. O que é mais provável?</div>
     <button class="opt" data-correct="0">Some quando você fecha a aba.</button>
@@ -174,15 +174,15 @@
   </div>
 
   <!-- ============ FECHO ============
-       A frase que a pessoa leva, o botão de concluir e o caminho pra próxima sala.
+       A frase que a pessoa leva, o botão de concluir e o caminho pro próximo bloco.
 
        PEÇA 6: concluir. O botão grava {ID:true} na chave textos.trilha.v1, a
-       mesma que a HUB lê pra pintar a sala. Clicar de novo desmarca. O sala.js
+       mesma que a HUB lê pra pintar o bloco. Clicar de novo desmarca. O sala.js
        cuida disso a partir do data-sala do body; aqui só precisa existir. -->
   <div class="fecho">
     <span class="comment">// {{FRASE_QUE_FICA}}</span>
-    <button class="concluir" data-concluir aria-pressed="false">✦ concluir sala</button>
-    <a class="next" href="{{PROXIMA_URL}}">próxima sala: {{PROXIMA_TITULO}} ›</a>
+    <button class="concluir" data-concluir aria-pressed="false">✦ concluir bloco</button>
+    <a class="next" href="{{PROXIMA_URL}}">próximo bloco: {{PROXIMA_TITULO}} ›</a>
     <span class="star">✦</span>
   </div>
 

@@ -19,15 +19,15 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA. Bloco 1, o terreno. 12 passos.
+  SALA 1 DA TRILHA, BLOCO 2 (o terreno). 12 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
-  data-sala="s2" casa com o data-id da sala na HUB (/explorar/index.html).
+  data-sala="s2" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
 <body data-sala="s2">
 
 <header class="topo">
-  <a class="sair" href="/explorar/" aria-label="sair da sala e voltar pra trilha">×</a>
-  <div class="barra" role="progressbar" aria-label="progresso da sala" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -35,7 +35,7 @@
 
   <!-- 1 -->
   <section class="passo" data-tipo="entrada">
-    <div class="mono">// trilha · bloco 1 · sala 2</div>
+    <div class="mono">// trilha · sala 1 · bloco 2</div>
     <h1>O que é um dado, e por que o seu vale tanto</h1>
     <p class="dek">Você produz muito mais do que digita. E o valor não está onde você imagina.</p>
     <div class="meta">5 min · nível começando · as migalhas</div>
@@ -43,12 +43,12 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Na sala passada, você viu que o que manda pela internet vira cópia espalhada, fora do seu controle. Ficou uma pergunta no ar: o que essas cópias guardam sobre você?</p>
+    <p>No bloco passado, você viu que o que manda pela internet vira cópia espalhada, fora do seu controle. Ficou uma pergunta no ar: o que essas cópias guardam sobre você?</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A resposta tem um nome curto: dado. E aqui vai a primeira surpresa desta sala. Você produz muito mais dado do que imagina, e a maior parte dele você nunca digitou.</p>
+    <p>A resposta tem um nome curto: dado. E aqui vai a primeira surpresa deste bloco. Você produz muito mais dado do que imagina, e a maior parte dele você nunca digitou.</p>
   </section>
 
   <!-- 4 -->
@@ -121,7 +121,7 @@
     <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
     <button class="btn primario" data-avancar>começar</button>
     <div class="fim" hidden>
-      <a class="btn primario" data-proxima href="/explorar/a-nuvem.html"><span>próxima sala: A nuvem não está no céu</span><span class="tag">›</span></a>
+      <a class="btn primario" data-proxima href="/explorar/a-nuvem.html"><span>próximo bloco: A nuvem não está no céu</span><span class="tag">›</span></a>
       <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
     </div>
   </div>

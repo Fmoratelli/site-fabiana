@@ -178,7 +178,7 @@
 
   /* ---------- concluir sala ----------
      Grava o progresso na MESMA chave e no MESMO formato que a HUB usa
-     (textos.trilha.v1, {s1:true,...}): um booleano por sala. A identidade
+     (textos.trilha.v1, {s1:true,...}): um booleano por bloco. A identidade
      vem do data-sala do <body>, que tem que casar com o data-id da HUB.
      Clicar de novo desmarca, igual ao [ marcar lido ] de lá. */
   (function(){
@@ -186,8 +186,8 @@
     var btn = document.querySelector('[data-concluir]');
     if(!btn) return;
     /* {{ID}} esquecido no molde, ou id fora do padrão: não grava lixo na chave */
-    if(!id || !/^s\d+$/.test(id)){
-      if(window.console) console.warn('sala.js: data-sala do <body> precisa ser s1, s2... (veio "' + id + '"). Progresso desligado nesta página.');
+    if(!id || !/^s\d+(b\d+)?$/.test(id)){
+      if(window.console) console.warn('sala.js: data-sala do <body> precisa ser s1...s9 ou s2b1, s2b2... (veio "' + id + '"). Progresso desligado nesta página.');
       btn.disabled = true;
       return;
     }
@@ -201,7 +201,7 @@
     function pinta(feita){
       document.body.classList.toggle('concluida', feita);
       btn.setAttribute('aria-pressed', feita ? 'true' : 'false');
-      btn.textContent = feita ? '✦ sala concluída' : '✦ concluir sala';
+      btn.textContent = feita ? '✦ bloco concluído' : '✦ concluir bloco';
     }
     /* microfeedback: a estrela do fecho pulsa e o botão emite um anel.
        Só no clique que conclui; abrir uma sala já concluída não anima. */

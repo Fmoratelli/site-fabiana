@@ -1,12 +1,15 @@
 /* ============================================================
-   passos.js  ·  motor da sala em passos, um por tela
+   passos.js  ·  motor do bloco em passos, um por tela
 
    Vanilla, zero dependência. Entra com defer no _passos.html.
+
+   Nomenclatura: a SALA é o conjunto grande (sala 1, o terreno;
+   sala 2, por trás da tela); cada página é um BLOCO dela.
 
    O conteúdo mora todo no HTML: cada <section class="passo"
    data-tipo="..."> é um passo, na ordem em que aparece. O motor
    só conta os passos, mostra um por vez, enche a barra e cuida do
-   botão de avançar. Montar sala nova é escrever passos, não mexer
+   botão de avançar. Montar bloco novo é escrever passos, não mexer
    aqui.
 
    Tipos de passo e o que cada um faz com o "avançar":
@@ -18,11 +21,21 @@
                pode não ter como fazer agora)
      decisao   e aí, o que você faz; avançar TRAVA até escolher
      golpe     ache o golpe; avançar TRAVA até achar todos os sinais
+               (também serve pras "pistas" do bloco da coincidência)
+     catraca   sites que deixam crachás no navegador; TRAVA até
+               visitar todos
+     feed      mini-feed que se rearruma; data-modo="parei" TRAVA até
+               parar em 2 posts, data-modo="dias" TRAVA até avançar
+               30 dias
+     leilao    leilão relâmpago animado; TRAVA até ver uma vez
+     painel    checklist que acende luzes; avançar livre
      vitoria   tela final: grava a conclusão, acende a estrela e
                troca o avançar pelos botões de saída
 
    Progresso: mesma chave e mesmo formato da HUB (textos.trilha.v1,
-   {s1:true,...}). A identidade vem do data-sala do <body>.
+   {s1:true,...}). A identidade vem do data-sala do <body>: s1 a s9
+   são os blocos da sala 1 (ids antigos, não mudam), s2b1 a s2b6 os
+   da sala 2.
    ============================================================ */
 (function(){
   'use strict';
@@ -45,7 +58,7 @@
 
   var atual = -1;
   var liberado = Object.create(null);   /* índice -> true quando o passo travado foi cumprido */
-  var TRAVA = {pergunta:1, revelar:1, decisao:1, golpe:1};
+  var TRAVA = {pergunta:1, revelar:1, decisao:1, golpe:1, catraca:1, feed:1, leilao:1};
   var reduzMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function tipo(p){ return p.getAttribute('data-tipo') || 'texto'; }
@@ -255,14 +268,268 @@
     pinta();
   });
 
+  /* ---------- catraca ----------
+     Sites tocáveis ([data-site]). Cada visita copia pro "navegador" os
+     crachás daquele site ([data-crachas="<site>"], escondido na marcação).
+     O rastreador de data-catraca-alvo está em todos: a partir da segunda
+     visita ele ganha destaque, e o contador diz por quantos lugares você
+     passou. Visitar todos libera o avançar. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'catraca') return;
+    var bloco = p.querySelector('[data-catraca]') || p;
+    var alvo = bloco.getAttribute('data-catraca-alvo');
+    var sites = [].slice.call(bloco.querySelectorAll('[data-site]'));
+    var nav = bloco.querySelector('[data-catraca-navegador]');
+    var vazio = bloco.querySelector('[data-catraca-vazio]');
+    var conta = bloco.querySelector('[data-catraca-conta]');
+    var done = bloco.querySelector('.done');
+    var visitados = [];
+    function lugares(n){ return n === 1 ? '1 lugar' : n + ' lugares'; }
+    sites.forEach(function(b){
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function(){
+        var site = b.getAttribute('data-site');
+        if(visitados.indexOf(site) >= 0) return;
+        visitados.push(site);
+        b.setAttribute('aria-pressed', 'true');
+        b.classList.add('visto');
+        var molde = bloco.querySelector('[data-crachas="' + site + '"]');
+        if(molde && nav){
+          var grupo = molde.cloneNode(true);
+          grupo.removeAttribute('hidden');
+          grupo.removeAttribute('data-crachas');
+          if(!reduzMovimento) grupo.classList.add('chega');
+          nav.appendChild(grupo);
+        }
+        if(vazio) vazio.hidden = true;
+        var n = visitados.length;
+        if(alvo && nav && n > 1){
+          nav.querySelectorAll('[data-rastreador="' + alvo + '"]').forEach(function(c){ c.classList.add('repete'); });
+        }
+        if(conta){
+          conta.hidden = false;
+          var b2 = conta.querySelector('[data-catraca-n]');
+          if(b2) b2.textContent = lugares(n);
+        }
+        if(n === sites.length){
+          if(done) done.classList.add('show');
+          libera(p);
+        }
+      });
+    });
+  });
+
+  /* ---------- feed ----------
+     Mini-feed: cada .post tem um botão "parei aqui" ([data-parei]). Parar
+     num post sobe o tema dele pro topo, e a linha [data-feed-linha] explica
+     o que subiu e por quê (texto em data-linha, com {tema}).
+       data-modo="parei"  libera o avançar depois de 2 paradas.
+       data-modo="dias"   depois da primeira parada, o botão
+                          [data-feed-dias] avança 30 dias: só os temas
+                          escolhidos ficam, os .post.extra deles aparecem,
+                          o resto some. Avançar os dias libera.
+     Até 3 paradas por vez. A reordenação anima (FLIP), menos pra quem
+     pediu menos movimento. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'feed') return;
+    var bloco = p.querySelector('[data-feed]') || p;
+    var modo = bloco.getAttribute('data-modo') || 'parei';
+    var lista = bloco.querySelector('.feed-lista');
+    if(!lista) return;
+    var linha = bloco.querySelector('[data-feed-linha]');
+    var botaoDias = bloco.querySelector('[data-feed-dias]');
+    var done = bloco.querySelector('.done');
+    var MAX = 3, MIN = modo === 'dias' ? 1 : 2;
+    var ordem = [].slice.call(lista.querySelectorAll('.post:not(.extra)'));
+    var escolhidos = [];
+    var passou = false;
+
+    function posicoes(els){
+      var m = [];
+      els.forEach(function(e){ m.push(e.getBoundingClientRect().top); });
+      return m;
+    }
+    function anima(els, antes){
+      if(reduzMovimento) return;
+      els.forEach(function(e, i){
+        var d = antes[i] - e.getBoundingClientRect().top;
+        if(!d) return;
+        e.style.transition = 'none';
+        e.style.transform = 'translateY(' + d + 'px)';
+        requestAnimationFrame(function(){ requestAnimationFrame(function(){
+          e.style.transition = 'transform .45s cubic-bezier(.65,0,.35,1)';
+          e.style.transform = '';
+        }); });
+      });
+    }
+    /* o tema escolhido por último vai pro topo; o resto mantém a ordem original */
+    function peso(c){
+      var i = escolhidos.indexOf(c.getAttribute('data-tema'));
+      return i >= 0 ? -100 - i : ordem.indexOf(c);
+    }
+    function reordena(){
+      var cards = [].slice.call(lista.querySelectorAll('.post:not([hidden])'));
+      var antes = posicoes(cards);
+      var ordenados = cards.slice().sort(function(a, b){ return peso(a) - peso(b); });
+      ordenados.forEach(function(c){ lista.appendChild(c); });
+      anima(cards, antes);
+    }
+    function nome(tema){
+      var c = lista.querySelector('.post[data-tema="' + tema + '"]');
+      return (c && c.getAttribute('data-tema-nome')) || tema;
+    }
+    function escreve(texto){ if(linha) linha.textContent = texto; }
+
+    lista.querySelectorAll('[data-parei]').forEach(function(b){
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function(){
+        if(passou) return;
+        var post = b.closest('.post');
+        var tema = post.getAttribute('data-tema');
+        if(escolhidos.indexOf(tema) >= 0 || escolhidos.length >= MAX) return;
+        escolhidos.push(tema);
+        b.setAttribute('aria-pressed', 'true');
+        b.textContent = '✓ parei';
+        post.classList.add('subiu');
+        reordena();
+        var molde = bloco.getAttribute('data-linha') || 'Subiu: {tema}.';
+        escreve(molde.split('{tema}').join(nome(tema)));
+        if(escolhidos.length >= MAX){
+          lista.querySelectorAll('[data-parei][aria-pressed="false"]').forEach(function(x){ x.disabled = true; });
+        }
+        if(escolhidos.length >= MIN){
+          if(modo === 'dias'){ if(botaoDias) botaoDias.disabled = false; }
+          else { if(done) done.classList.add('show'); libera(p); }
+        }
+      });
+    });
+
+    if(modo === 'dias' && botaoDias){
+      botaoDias.disabled = true;
+      botaoDias.addEventListener('click', function(){
+        if(passou || !escolhidos.length) return;
+        passou = true;
+        botaoDias.disabled = true;
+        botaoDias.textContent = botaoDias.getAttribute('data-depois') || botaoDias.textContent;
+        lista.querySelectorAll('.post').forEach(function(c){
+          var fica = escolhidos.indexOf(c.getAttribute('data-tema')) >= 0;
+          c.hidden = !fica;
+          if(fica && c.classList.contains('extra') && !reduzMovimento) c.classList.add('chega');
+        });
+        lista.querySelectorAll('[data-parei]').forEach(function(x){ x.disabled = true; });
+        /* os temas escolhidos se intercalam, como num feed de verdade */
+        var visiveis = [].slice.call(lista.querySelectorAll('.post:not([hidden])'));
+        var porTema = {};
+        visiveis.forEach(function(c){ (porTema[c.getAttribute('data-tema')] = porTema[c.getAttribute('data-tema')] || []).push(c); });
+        var mistura = [], resta = true;
+        while(resta){
+          resta = false;
+          escolhidos.forEach(function(t){ var l = porTema[t]; if(l && l.length){ mistura.push(l.shift()); resta = true; } });
+        }
+        mistura.forEach(function(c){ lista.appendChild(c); });
+        escreve(bloco.getAttribute('data-linha-dias') || '');
+        if(done) done.classList.add('show');
+        libera(p);
+      });
+    }
+  });
+
+  /* ---------- leilão ----------
+     Um botão ([data-leilao-play]) abre a página: a descrição da visita vai
+     pra todos os .lance, cada um dá o seu lance, e ganha o .lance[data-ganha].
+     O espaço do anúncio ([data-leilao-espaco]) mostra quem ganhou. Ver uma
+     vez libera; o botão vira "repetir". Com menos movimento, o resultado
+     aparece direto. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'leilao') return;
+    var bloco = p.querySelector('[data-leilao]') || p;
+    var botao = bloco.querySelector('[data-leilao-play]');
+    if(!botao) return;
+    var lances = [].slice.call(bloco.querySelectorAll('.lance'));
+    var espaco = bloco.querySelector('[data-leilao-espaco]');
+    var done = bloco.querySelector('.done');
+    var rotuloRepetir = botao.getAttribute('data-repetir') || botao.textContent;
+    var timers = [];
+    function zera(){
+      timers.forEach(clearTimeout); timers = [];
+      bloco.classList.remove('rodando', 'fim');
+      lances.forEach(function(l){ l.classList.remove('recebeu', 'deu', 'ganhou'); });
+      if(espaco) espaco.textContent = espaco.getAttribute('data-vazio') || '';
+      if(done) done.classList.remove('show');
+    }
+    function fim(){
+      bloco.classList.remove('rodando');
+      bloco.classList.add('fim');
+      var vencedor = bloco.querySelector('.lance[data-ganha]');
+      if(vencedor){
+        vencedor.classList.add('ganhou');
+        var quem = vencedor.querySelector('.quem');
+        if(espaco && quem) espaco.textContent = quem.textContent;
+      }
+      if(done) done.classList.add('show');
+      botao.disabled = false;
+      botao.textContent = rotuloRepetir;
+      libera(p);
+    }
+    botao.addEventListener('click', function(){
+      zera();
+      if(reduzMovimento){
+        lances.forEach(function(l){ l.classList.add('recebeu', 'deu'); });
+        fim();
+        return;
+      }
+      botao.disabled = true;
+      bloco.classList.add('rodando');
+      lances.forEach(function(l, i){ timers.push(setTimeout(function(){ l.classList.add('recebeu'); }, 250 + i * 200)); });
+      lances.forEach(function(l, i){ timers.push(setTimeout(function(){ l.classList.add('deu'); }, 1500 + i * 160)); });
+      timers.push(setTimeout(fim, 2600));
+    });
+  });
+
+  /* ---------- painel ----------
+     Checklist: cada [data-luz] é um botão que acende e apaga. Não trava o
+     avançar: não precisa marcar tudo pra concluir. O que foi marcado fica
+     salvo neste navegador (textos.painel.v1), separado do progresso. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'painel') return;
+    var itens = [].slice.call(p.querySelectorAll('[data-luz]'));
+    var nEl = p.querySelector('[data-painel-n]');
+    var totalEl = p.querySelector('[data-painel-total]');
+    var KEYP = 'textos.painel.v1';
+    var marcados = {};
+    try{ marcados = JSON.parse(localStorage.getItem(KEYP) || '{}') || {}; }catch(e){ marcados = {}; }
+    function pinta(){
+      var n = 0;
+      itens.forEach(function(b){
+        var on = !!marcados[b.getAttribute('data-luz')];
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if(on) n++;
+      });
+      if(nEl) nEl.textContent = n;
+      if(totalEl) totalEl.textContent = itens.length;
+    }
+    itens.forEach(function(b){
+      b.addEventListener('click', function(){
+        var k = b.getAttribute('data-luz');
+        marcados[k] = !marcados[k];
+        if(!marcados[k]) delete marcados[k];
+        try{ localStorage.setItem(KEYP, JSON.stringify(marcados)); }catch(e){}
+        pinta();
+      });
+    });
+    pinta();
+  });
+
   /* ---------- conclusão ----------
      Chegar na vitória é concluir. Grava {id:true} na mesma chave que
      a HUB lê, pinta o body e acende a estrela. Uma vez por visita. */
   var KEY = 'textos.trilha.v1';
   var id = document.body.getAttribute('data-sala');
-  var idOk = !!id && /^s\d+$/.test(id);
+  /* s1 a s9 (sala 1) ou s<sala>b<bloco> (s2b1...). Qualquer outra coisa
+     desliga o progresso e avisa, pra um id errado não passar em silêncio. */
+  var idOk = !!id && /^s\d+(b\d+)?$/.test(id);
   if(!idOk && window.console){
-    console.warn('passos.js: data-sala do <body> precisa ser s1, s2... (veio "' + id + '"). Progresso desligado nesta página.');
+    console.warn('passos.js: data-sala do <body> precisa ser s1...s9 ou s2b1, s2b2... (veio "' + id + '"). Progresso desligado nesta página.');
   }
   function le(){
     try{ return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; }catch(e){ return {}; }
@@ -287,8 +554,8 @@
     }
   }
 
-  /* ---------- próxima sala ----------
-     O link aponta pra sala seguinte. Se o arquivo ainda não existe
+  /* ---------- próximo bloco ----------
+     O link aponta pro bloco seguinte. Se o arquivo ainda não existe
      (404), o botão vira "em breve" e não leva a lugar nenhum. Se a
      checagem falhar por rede, o link fica como está. */
   var prox = document.querySelector('[data-proxima]');

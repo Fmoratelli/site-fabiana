@@ -19,15 +19,15 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA. Bloco 1, o terreno. 13 passos.
+  SALA 1 DA TRILHA, BLOCO 4 (o terreno). 13 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
-  data-sala="s4" casa com o data-id da sala na HUB (/explorar/index.html).
+  data-sala="s4" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
 <body data-sala="s4">
 
 <header class="topo">
-  <a class="sair" href="/explorar/" aria-label="sair da sala e voltar pra trilha">×</a>
-  <div class="barra" role="progressbar" aria-label="progresso da sala" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -35,7 +35,7 @@
 
   <!-- 1 -->
   <section class="passo" data-tipo="entrada">
-    <div class="mono">// trilha · bloco 1 · sala 4</div>
+    <div class="mono">// trilha · sala 1 · bloco 4</div>
     <h1>Criptografia, o cadeado da mensagem</h1>
     <p class="dek">A palavra que mais assusta nesta trilha guarda a ideia mais simples: um cadeado.</p>
     <div class="meta">5 min · nível começando · o envelope lacrado</div>
@@ -43,7 +43,7 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Nas salas anteriores, você viu que as suas coisas viajam por computadores dos outros e ficam guardadas no computador dos outros. Aí bate a pergunta certa: se está tudo passando pela mão de estranhos, o que impede um deles de simplesmente ler tudo pelo caminho?</p>
+    <p>Nos blocos anteriores, você viu que as suas coisas viajam por computadores dos outros e ficam guardadas no computador dos outros. Aí bate a pergunta certa: se está tudo passando pela mão de estranhos, o que impede um deles de simplesmente ler tudo pelo caminho?</p>
   </section>
 
   <!-- 3 -->
@@ -126,7 +126,7 @@
     <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
     <button class="btn primario" data-avancar>começar</button>
     <div class="fim" hidden>
-      <a class="btn primario" data-proxima href="/explorar/o-que-e-iot.html"><span>próxima sala: IoT: a sigla que já mora na sua casa</span><span class="tag">›</span></a>
+      <a class="btn primario" data-proxima href="/explorar/o-que-e-iot.html"><span>próximo bloco: IoT: a sigla que já mora na sua casa</span><span class="tag">›</span></a>
       <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
     </div>
   </div>

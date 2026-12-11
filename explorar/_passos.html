@@ -19,16 +19,19 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  MOLDE DE SALA EM PASSOS, UM POR TELA.
+  MOLDE DE BLOCO EM PASSOS, UM POR TELA.
+  (Sala é o conjunto grande, ex. sala 2 "por trás da tela"; bloco é a
+  unidade dentro dela, uma página destas.)
 
   Como usar: copie este arquivo pra /explorar/<slug>.html, troque os
   {{MARCADORES}} e escreva os passos. Cada <section class="passo"
-  data-tipo="..."> é uma tela. A ordem no arquivo é a ordem da sala.
+  data-tipo="..."> é uma tela. A ordem no arquivo é a ordem do bloco.
   O motor (passos.js) conta os passos e cuida do resto: barra, botão
-  de avançar, travas, conclusão. Montar sala nova não mexe no motor.
+  de avançar, travas, conclusão. Montar bloco novo não mexe no motor.
 
-  {{ID}} no <body data-sala> é a identidade da sala: s1, s2, ... s9.
-  Tem que ser o MESMO data-id da sala na HUB (/explorar/index.html).
+  {{ID}} no <body data-sala> é a identidade do bloco: s1 a s9 nos blocos
+  da sala 1 (ids antigos, não mudar), s2b1, s2b2... da sala 2 em diante.
+  Tem que ser o MESMO data-id do bloco na HUB (/explorar/index.html).
 
   Tipos de passo (um exemplo de cada abaixo):
     entrada    título, dek, meta. O botão de baixo vira "começar".
@@ -43,6 +46,12 @@
                Trava até escolher.
     golpe      ache o golpe: mesma marcação do molde antigo. Trava até
                achar todos os sinais.
+    catraca    sites tocáveis deixam crachás no navegador. Trava até
+               visitar todos. Marcação em passos.js (bloco catraca).
+    feed       mini-feed com "parei aqui", modo parei ou dias. Trava.
+    leilao     leilão animado de anúncio. Trava até ver uma vez.
+    painel     checklist que acende luzes. Não trava.
+               (exemplos reais: blocos da sala 2, ex. como-os-sites-te-reconhecem.html)
     vitoria    tela final. Só uma, e por último. Chegar nela grava a
                conclusão em textos.trilha.v1 e acende a estrela. Os dois
                botões de saída ficam no rodapé (.fim).
@@ -50,14 +59,14 @@
   data-rotulo="..." num passo troca o texto do botão de avançar só ali.
 
   Os exemplos de decisão e golpe são o rascunho do molde antigo, pra
-  poder abrir e testar. Sala que não usa um tipo simplesmente não tem
+  poder abrir e testar. Bloco que não usa um tipo simplesmente não tem
   aquele passo.
 -->
 <body data-sala="{{ID}}">
 
 <header class="topo">
-  <a class="sair" href="/explorar/" aria-label="sair da sala e voltar pra trilha">×</a>
-  <div class="barra" role="progressbar" aria-label="progresso da sala" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><i></i></div>
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -67,7 +76,7 @@
     <div class="mono">// {{CONTEXTO}}</div>
     <h1>{{TITULO}}</h1>
     <p class="dek">{{DEK}}</p>
-    <div class="meta">{{TEMPO}} · nível {{NIVEL}} · {{MODULO}}</div>
+    <div class="meta">{{TEMPO}} · nível {{NIVEL}} · {{APELIDO}}</div>
   </section>
 
   <section class="passo" data-tipo="texto">
@@ -156,7 +165,7 @@
     <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
     <button class="btn primario" data-avancar>avançar</button>
     <div class="fim" hidden>
-      <a class="btn primario" data-proxima href="{{PROXIMA_URL}}"><span>próxima sala: {{PROXIMA_TITULO}}</span><span class="tag">›</span></a>
+      <a class="btn primario" data-proxima href="{{PROXIMA_URL}}"><span>próximo bloco: {{PROXIMA_TITULO}}</span><span class="tag">›</span></a>
       <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
     </div>
   </div>

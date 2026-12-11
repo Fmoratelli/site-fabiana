@@ -1,5 +1,5 @@
 /* ============================================================
-   passos.css  ·  sala da trilha em passos, um por tela
+   passos.css  ·  bloco da trilha em passos, um por tela
 
    Vanilla, zero dependência. Substitui o sala.css nas salas que
    usam o molde _passos.html. Mesmos tokens do site.
@@ -176,6 +176,107 @@ button{font:inherit;color:inherit}
 .url + .url{margin-top:.6rem}
 code{font-family:'JetBrains Mono',monospace;font-size:.92em;color:var(--agua-suave);white-space:nowrap}
 
+/* ---------- pistas: o ache o golpe com uma ficha no lugar do celular ----------
+   Mesmo motor e mesma marcação de sinais; só a moldura muda. */
+/* na ficha (texto corrido, sem balão de chat): botão não quebra como texto,
+   então a pista vira um trecho alinhado à esquerda, sem centralizar */
+.golpe .ficha .flag{width:auto;margin:0;text-align:left;line-height:inherit}
+.golpe .ficha{background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-left:2px solid var(--roxo-vibrante);border-radius:0 10px 10px 0;padding:1rem 1.05rem;font-size:.98rem;line-height:1.65}
+
+/* ---------- peças da sala 2: fecho comum ---------- */
+.peca .done{margin-top:1rem;border:1px solid var(--agua-saturada);border-radius:8px;padding:.9rem 1rem;background:rgba(73,198,188,.08);font-size:.95rem;display:none}
+.peca .done.show{display:block}
+.peca .done .mono{color:var(--agua-saturada);display:block;margin-bottom:.2rem}
+.peca .chega{animation:chega .35s var(--ease)}
+@keyframes chega{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- catraca ---------- */
+.catraca .sites{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.site{
+  display:flex;flex-direction:column;justify-content:center;gap:.2rem;min-height:var(--toque);
+  background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:10px;
+  padding:.6rem .45rem;text-align:center;cursor:pointer;transition:border-color .2s var(--ease)
+}
+.site b{font-weight:600;font-size:.86rem;line-height:1.2}
+.site span{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-dim)}
+.site:hover{border-color:var(--agua-suave)}
+.site:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
+.site.visto{border-color:var(--agua-saturada);background:rgba(73,198,188,.08);cursor:default}
+.navegador{margin-top:1rem;border:1px solid var(--chumbo-carvao);border-radius:10px;padding:.8rem .85rem .9rem;background:#212125}
+.navegador > .mono{display:block}
+.navegador .vazio{font-size:.88rem;color:var(--texto-dim);margin:.5rem 0 0}
+.crachas{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin-top:.7rem}
+.crachas .de{width:100%;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.04em;color:var(--texto-dim)}
+.cracha{font-family:'JetBrains Mono',monospace;font-size:.68rem;line-height:1.3;padding:.22rem .5rem;border-radius:4px;border:1px solid var(--chumbo-carvao);color:var(--texto-soft);background:var(--chumbo-elevado)}
+.cracha.proprio{border-color:rgba(73,198,188,.5);color:var(--agua-suave)}
+.cracha.repete{border-color:var(--roxo-vibrante);background:rgba(174,48,242,.16);color:var(--texto-claro)}
+.catraca .conta{margin-top:.9rem;font-size:.95rem;line-height:1.5}
+.catraca .conta .cracha{margin-right:.3rem}
+.catraca .conta b{color:var(--texto-claro)}
+
+/* ---------- feed ---------- */
+.feed-lista{display:flex;flex-direction:column;gap:.45rem}
+.post{display:flex;align-items:center;gap:.7rem;background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:10px;padding:.55rem .6rem .55rem .8rem;transition:border-color .3s var(--ease)}
+.post[hidden]{display:none}
+.post .txt{flex:1;min-width:0}
+.post .quem{display:block;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.03em;color:var(--texto-dim);margin-bottom:.1rem;overflow-wrap:anywhere}
+.post p{font-size:.9rem;line-height:1.35;margin:0}
+.post.subiu{border-color:rgba(73,198,188,.6)}
+.parei{flex:none;min-height:44px;min-width:4.6rem;padding:0 .5rem;background:none;border:1px solid var(--chumbo-carvao);border-radius:6px;color:var(--texto-soft);font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:border-color .2s var(--ease),color .2s var(--ease)}
+.parei:hover{border-color:var(--agua-suave);color:var(--texto-claro)}
+.parei:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
+.parei[aria-pressed="true"]{border-color:var(--agua-saturada);color:var(--agua-saturada);background:rgba(73,198,188,.1)}
+.parei:disabled{cursor:default}
+.parei:disabled[aria-pressed="false"]{opacity:.35}
+.feed .linha{min-height:1.5em;margin-top:.9rem;font-size:.94rem;line-height:1.5;color:var(--texto-soft);border-left:2px solid var(--agua-saturada);padding-left:.8rem}
+.feed .linha:empty{border-color:transparent}
+.feed [data-feed-dias]{margin-top:.9rem}
+
+/* ---------- leilão ---------- */
+.visita{border:1px solid var(--chumbo-carvao);border-left:2px solid var(--roxo-vibrante);border-radius:0 10px 10px 0;background:var(--chumbo-elevado);padding:.75rem .9rem;font-size:.88rem}
+.visita > .mono{display:block;margin-bottom:.4rem}
+.visita dl{display:grid;grid-template-columns:auto 1fr;gap:.15rem .8rem}
+.visita dt{font-family:'JetBrains Mono',monospace;font-size:.64rem;color:var(--texto-dim);padding-top:.2rem}
+.visita dd{color:var(--texto-claro)}
+.leilao [data-leilao-play]{margin:.9rem 0}
+.lances{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.lance{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.15rem .7rem;padding:.5rem .75rem;border:1px solid var(--chumbo-carvao);border-radius:8px;background:var(--chumbo-elevado);opacity:.4;transition:opacity .3s var(--ease),border-color .3s var(--ease),background-color .3s var(--ease)}
+.lance .quem{font-size:.92rem;font-weight:500}
+.lance .valor{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--texto-soft);visibility:hidden}
+.lance .st{grid-column:1 / -1;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.04em;color:var(--texto-dim);visibility:hidden}
+.lance .st::before{content:"✓ ";color:var(--agua-saturada)}
+.lance.recebeu{opacity:1}
+.lance.recebeu .st,.lance.deu .valor{visibility:visible}
+.lance.ganhou{border-color:var(--agua-saturada);background:rgba(73,198,188,.1)}
+.lance.ganhou .valor{color:var(--agua-saturada)}
+.espaco{margin-top:.8rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--texto-dim);border:1px dashed var(--chumbo-carvao);border-radius:8px;padding:.6rem .8rem}
+.espaco b{color:var(--texto-claro);font-weight:500}
+.leilao.fim .espaco{border-style:solid;border-color:var(--agua-saturada)}
+.leilao .nota{font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--texto-dim);margin:.5rem 0 0}
+
+/* ---------- painel ---------- */
+.painel .grupo{margin-top:1.1rem}
+.painel .grupo h3{font-family:'JetBrains Mono',monospace;font-size:.66rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--texto-dim);margin-bottom:.1rem}
+.luz-item{
+  display:flex;align-items:center;gap:.75rem;width:100%;min-height:var(--toque);margin-top:.45rem;
+  background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:10px;
+  padding:.55rem .85rem;text-align:left;font-size:.95rem;line-height:1.35;cursor:pointer;
+  transition:border-color .2s var(--ease)
+}
+.luz-item i{flex:none;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--agua-saturada);transition:background-color .3s var(--ease),box-shadow .3s var(--ease)}
+.luz-item:hover{border-color:var(--agua-suave)}
+.luz-item:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
+.luz-item[aria-pressed="true"]{border-color:rgba(73,198,188,.55)}
+.luz-item[aria-pressed="true"] i{background:var(--agua-saturada);box-shadow:0 0 8px rgba(73,198,188,.75)}
+.painel .conta{margin-top:1rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--texto-dim)}
+.painel .conta b{color:var(--agua-saturada);font-weight:500}
+
+/* ---------- fontes do bloco: discretas, depois da vitória ---------- */
+.fontes{margin-top:2.2rem;padding-top:1rem;border-top:1px solid var(--chumbo-carvao);text-align:left;width:100%;max-width:34rem}
+.fontes .mono{display:block;margin-bottom:.4rem}
+.fontes ul{list-style:none}
+.fontes li{font-family:'JetBrains Mono',monospace;font-size:.64rem;line-height:1.55;color:var(--texto-dim);margin-top:.35rem;overflow-wrap:anywhere}
+
 /* ---------- vitória ---------- */
 .passo[data-tipo="vitoria"]{text-align:center;align-items:center}
 .passo[data-tipo="vitoria"] h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(1.7rem,6vw,2.3rem);line-height:1.15;font-variation-settings:'opsz' 120,'SOFT' 40;margin:1.2rem 0 1rem}
@@ -220,11 +321,13 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
   }
   .passo[data-tipo="texto"]{font-size:1.28rem}
   .opt,.passo[data-tipo="revelar"] .body,.golpe .phone,.url{background:var(--chumbo-profundo)}
+  .golpe .ficha,.site,.navegador,.post,.visita,.lance,.luz-item{background:var(--chumbo-profundo)}
+  .cracha{background:var(--chumbo-elevado)}
   .rodape .in{max-width:var(--leitura);margin:0 auto;width:100%}
 }
 
 /* ---------- quem prefere menos movimento ---------- */
 @media (prefers-reduced-motion:reduce){
-  .passo.entra,.passo.entra-volta,.estrela.ignite{animation:none}
-  .barra i,.golpe .track i,.estrela{transition:none}
+  .passo.entra,.passo.entra-volta,.estrela.ignite,.peca .chega{animation:none}
+  .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post{transition:none}
 }

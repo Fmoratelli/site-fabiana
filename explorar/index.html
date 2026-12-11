@@ -120,15 +120,23 @@
   .module{margin-bottom:2.6rem}
   .mhead{display:flex;align-items:baseline;gap:.7rem;margin-bottom:.3rem}
   .mhead .mn{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--texto-dim);letter-spacing:.08em}
-  .mhead h3{font-family:'Fraunces',serif;font-weight:420;font-size:1.25rem;font-variation-settings:'SOFT' 30}
+  .mhead h3{font-family:'Fraunces',serif;font-weight:400;font-size:1.4rem;font-variation-settings:'SOFT' 40}
+  .module{scroll-margin-top:5rem}
+  .module + .module{padding-top:2.4rem;border-top:1px solid var(--chumbo-carvao)}
+  .intro-sala{color:var(--texto-soft);font-size:.98rem;max-width:64ch;margin-top:.4rem}
+  .module .didatic{margin:1rem 0 1.2rem}
+  .mcount{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--texto-dim);letter-spacing:.05em;margin-bottom:.45rem}
+  .mcount b{color:var(--agua-saturada);font-weight:500}
   .out{color:var(--texto-soft);font-size:.9rem;margin-bottom:.9rem;max-width:62ch}
   .modbar{height:2px;background:var(--chumbo-carvao);border-radius:2px;overflow:hidden;margin-bottom:1rem}
   /* a barra enche com a cor da marca, o mesmo gradiente da barra de leitura */
   .modbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo-profundo),var(--roxo-vibrante));transition:width .4s var(--ease)}
 
-  /* continuar: leva pra primeira sala ainda não concluída, na ordem.
-     Some quando as 9 acendem; no lugar entra a constelação. */
-  .go{margin:-.6rem 0 2.2rem}
+  /* continuar: leva pro primeiro bloco ainda não concluído, na ordem da trilha.
+     Some quando tudo acende; no lugar entra #trilhafim. */
+  .go{margin:-.6rem 0 2.4rem}
+  .trilhafim{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.05em;color:var(--texto-soft);border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.8rem 1rem;background:var(--chumbo-elevado)}
+  .trilhafim .cs{color:var(--amarelo);margin-right:.5rem;text-shadow:0 0 6px rgba(244,213,74,.5)}
   .continuar{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;text-decoration:none;color:inherit;border:1px solid var(--chumbo-carvao);border-left:2px solid var(--roxo-vibrante);border-radius:3px;padding:.8rem 1rem;background:var(--chumbo-elevado);transition:border-color .25s var(--ease)}
   .continuar:hover{border-color:var(--roxo-vibrante)}
   .continuar:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
@@ -138,19 +146,29 @@
   .continuar.soon .mono{color:var(--texto-dim)}
   .continuar.soon b{color:var(--texto-soft)}
 
-  /* bloco completo: as 9 estrelas formam uma constelação */
-  .constel{border:1px solid var(--chumbo-carvao);border-left:2px solid var(--amarelo);border-radius:3px;padding:1.2rem 1.4rem 1rem;background:var(--chumbo-elevado)}
+  /* sala 01 completa: as 9 estrelas formam uma constelação */
+  .constel{margin-top:1.4rem;border:1px solid var(--chumbo-carvao);border-left:2px solid var(--amarelo);border-radius:3px;padding:1.2rem 1.4rem 1rem;background:var(--chumbo-elevado)}
   .constel svg{display:block;width:100%;max-width:340px;height:auto;margin:.2rem 0 .9rem;overflow:visible}
   .constel .cs{fill:var(--amarelo);opacity:0;transform-origin:center;transform-box:fill-box;animation:nasce .5s var(--ease) forwards;animation-delay:calc(var(--i) * .13s)}
   .constel .cl{fill:none;stroke:var(--amarelo);stroke-opacity:.35;stroke-width:1;stroke-dasharray:800;stroke-dashoffset:800;animation:traca 1.6s var(--ease) 1.3s forwards}
   .constel .mono{color:var(--amarelo);display:block;margin-bottom:.3rem}
   .constel p{color:var(--texto-soft);font-size:.95rem;max-width:56ch}
+  /* lupa da sala 02: estrelas apagadas no aro, cada bloco concluído acende uma */
+  .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
+  .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
+  .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
+  .lupa.completa .aro{stroke:rgba(73,198,188,.45)}
+  .lupa .ls{fill:var(--chumbo-carvao);transform-origin:center;transform-box:fill-box;transition:fill .4s var(--ease)}
+  .lupa .ls.on{fill:var(--amarelo);filter:drop-shadow(0 0 3px rgba(244,213,74,.6))}
+  .lupa .mono{display:block;color:var(--texto-dim);margin-bottom:.25rem}
+  .lupa.completa .mono{color:var(--agua-saturada)}
+  .lupa p{color:var(--texto-soft);font-size:.92rem}
   @keyframes nasce{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}
   @keyframes traca{to{stroke-dashoffset:0}}
 
   .room{position:relative;padding:.95rem 0 .95rem 2rem;border-bottom:1px solid rgba(47,47,51,.55)}
   .room:last-child{border-bottom:none}
-  /* o ponto de cada sala é uma estrela: apagada por padrão, dourada quando concluída */
+  /* o ponto de cada bloco é uma estrela: apagada por padrão, dourada quando concluída */
   .room .dot{position:absolute;left:0;top:1.1rem;font-size:.85rem;line-height:1;color:var(--chumbo-carvao);transform-origin:center;transition:color .3s var(--ease),text-shadow .3s var(--ease)}
   .room .dot::before{content:"✦"}
   .room.done .dot{color:var(--amarelo);text-shadow:0 0 8px rgba(244,213,74,.55)}
@@ -168,7 +186,7 @@
   .mark:hover{color:var(--texto-claro)}
   .room.done .mark{color:var(--agua-saturada)}
 
-  /* em breve: a sala está no mapa, mas o arquivo ainda não existe.
+  /* em breve: o bloco está no mapa, mas o arquivo ainda não existe.
      Vem da classe "soon" no article; some quando a classe sai. */
   .room.soon .card{pointer-events:none;cursor:default}
   .room.soon h4{color:var(--texto-soft)}
@@ -191,7 +209,7 @@
   .tag.src{color:var(--amarelo);opacity:.8;border-color:rgba(244,213,74,.3)}
   .tag.news{color:var(--roxo-vibrante);border-color:rgba(174,48,242,.3)}
   /* prévia "em breve": o card mostra o que vem, mas não é link. Sem hover,
-     tudo um tom mais apagado, e o mesmo selo tracejado que as salas usavam. */
+     tudo um tom mais apagado, e o mesmo selo tracejado que os blocos usam. */
   .cell.soon{cursor:default}
   .cell.soon:hover{background:var(--chumbo-profundo)}
   .cell.soon h4{color:var(--texto-soft)}
@@ -273,6 +291,7 @@
     .constel .cs{animation:none;opacity:1}
     .constel .cl{animation:none;stroke-dashoffset:0}
     .modbar i{transition:none}
+    .lupa .ls,.lupa .aro{transition:none}
   }
 </style>
 </head>
@@ -315,51 +334,37 @@
 
   <!-- ============ TRILHA ============ -->
   <section class="pane" id="pane-trilha">
-    <div class="intro">
-      <h2>Entender o terreno</h2>
-      <p>Antes de se proteger ou construir qualquer coisa, dá pra entender o chão que você já pisa todo dia. O que é a internet, um dado, a nuvem, o cadeado dos sites. Sem jargão, uma ideia por vez, na ordem.</p>
-    </div>
-
-    <div class="didatic">
-      <span>nível: <b>começando</b></span>
-      <span>pré-requisito: <b>nenhum</b></span>
-      <span>tempo total: <b>~45 min</b></span>
-      <span>como fazer: <b>na ordem</b></span>
-    </div>
-
-    <!-- continuar / bloco completo. O sala.js da HUB (script no fim da página)
-         decide qual dos dois aparece e pra onde o continuar aponta. -->
+    <!-- continuar: aponta pro primeiro bloco ainda não concluído, na ordem da
+         trilha (sala 01 inteira, depois sala 02...). O script no fim da página
+         decide pra onde ele vai; com tudo aceso, dá lugar a #trilhafim. -->
     <div class="go">
       <a class="continuar" id="continuar" href="#"><span class="mono">continuar ›</span><b></b></a>
-      <div class="constel hidden" id="constel" aria-live="polite">
-        <svg viewBox="0 0 320 110" role="img" aria-label="Nove estrelas acesas, ligadas numa constelação">
-          <polyline class="cl" points="20,88 56,58 94,74 130,38 166,54 202,28 238,50 272,70 302,42"/>
-          <g transform="translate(20 88)"><path class="cs" style="--i:0" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(56 58)"><path class="cs" style="--i:1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(94 74)"><path class="cs" style="--i:2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(130 38)"><path class="cs" style="--i:3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(166 54)"><path class="cs" style="--i:4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(202 28)"><path class="cs" style="--i:5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(238 50)"><path class="cs" style="--i:6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(272 70)"><path class="cs" style="--i:7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(302 42)"><path class="cs" style="--i:8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-        </svg>
-        <span class="mono">// bloco 01 completo · 9 de 9 luzes acesas</span>
-        <p>O terreno está mapeado.</p>
-      </div>
+      <p class="trilhafim hidden" id="trilhafim"><span class="cs" aria-hidden="true">✦</span>// trilha completa · todas as luzes acesas</p>
     </div>
 
-    <!-- bloco 1: o terreno.
-         Cada sala é um <article class="room"> com data-id (s1..s9, o mesmo id que a
-         página da sala grava no localStorage) e data-mod (o bloco a que pertence).
-         O href do card já aponta pro arquivo final em /explorar/<slug>.html.
+    <!-- SALAS E BLOCOS.
+         Sala é o conjunto grande (.module, data-mod = número da sala); bloco é
+         a unidade dentro dela (<article class="room">). Cada bloco tem data-id
+         (o mesmo id que a página do bloco grava no localStorage: s1..s9 na
+         sala 01, s2b1..s2b6 na sala 02) e data-mod (a sala a que pertence).
+         O href do card aponta pro arquivo final em /explorar/<slug>.html.
 
-         Sala ainda não escrita fica com a classe "soon": o card não abre, o botão
-         de marcar some e aparece "em breve". Pra publicar uma sala, tire a classe
-         "soon" do article. Só isso. -->
-    <div class="module" data-mod="1">
-      <div class="mhead"><span class="mn">bloco 01 //</span><h3>o terreno</h3></div>
+         Bloco ainda não escrito fica com a classe "soon": o card não abre, o
+         botão de marcar some e aparece "em breve". Pra publicar um bloco,
+         tire a classe "soon" do article. Só isso. -->
+
+    <!-- ===== sala 01 ===== -->
+    <div class="module" id="sala-01" data-mod="1">
+      <div class="mhead"><span class="mn">sala 01 //</span><h3>Entender o terreno</h3></div>
+      <p class="intro-sala">Antes de se proteger ou construir qualquer coisa, dá pra entender o chão que você já pisa todo dia. O que é a internet, um dado, a nuvem, o cadeado dos sites. Sem jargão, uma ideia por vez, na ordem.</p>
+      <div class="didatic">
+        <span>nível: <b>começando</b></span>
+        <span>pré-requisito: <b>nenhum</b></span>
+        <span>tempo total: <b>~45 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
       <p class="out">O que você sai sabendo: o que é a internet de verdade, o que são seus dados e quanto valem, onde suas coisas ficam guardadas, e como ler um site antes de confiar nele.</p>
+      <div class="mcount"><b>0</b> de <span class="total">9</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
 
       <article class="room" data-id="s1" data-mod="1"><span class="dot"></span>
@@ -423,6 +428,100 @@
           <h4>VPN: o que ela esconde de verdade</h4>
           <p class="dek">A ferramenta mais vendida da internet, e a mais mal explicada. Em dois minutos você entende o que ela faz mesmo.</p></a>
         <div class="meta"><span>5 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <!-- sala 01 completa: as 9 estrelas formam uma constelação. O script da
+           HUB mostra quando os 9 blocos da sala acendem. -->
+      <div class="constel hidden" id="constel" data-constel-mod="1" aria-live="polite">
+        <svg viewBox="0 0 320 110" role="img" aria-label="Nove estrelas acesas, ligadas numa constelação">
+          <polyline class="cl" points="20,88 56,58 94,74 130,38 166,54 202,28 238,50 272,70 302,42"/>
+          <g transform="translate(20 88)"><path class="cs" style="--i:0" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(56 58)"><path class="cs" style="--i:1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(94 74)"><path class="cs" style="--i:2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(130 38)"><path class="cs" style="--i:3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(166 54)"><path class="cs" style="--i:4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(202 28)"><path class="cs" style="--i:5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(238 50)"><path class="cs" style="--i:6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(272 70)"><path class="cs" style="--i:7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(302 42)"><path class="cs" style="--i:8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <span class="mono">// sala 01 completa · 9 de 9 luzes acesas</span>
+        <p>O terreno está mapeado.</p>
+      </div>
+    </div>
+
+    <!-- ===== sala 02 ===== -->
+    <div class="module" id="sala-02" data-mod="2">
+      <div class="mhead"><span class="mn">sala 02 //</span><h3>Por trás da tela</h3></div>
+      <p class="intro-sala">Como os sites te reconhecem, por que você vê o que vê e o que dá pra controlar.</p>
+      <div class="didatic">
+        <span>nível: <b>começando</b></span>
+        <span>pré-requisito: <b>sala 01</b></span>
+        <span>tempo total: <b>~42 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- a lupa: uma estrela por bloco da sala 02 (data-lupa = data-id).
+           Acende uma a uma com o progresso; completa, o traço se fecha. -->
+      <div class="lupa" data-lupa-mod="2" aria-live="polite">
+        <svg viewBox="0 0 140 126" role="img" aria-label="Constelação da lupa: uma estrela por bloco da sala 02">
+          <circle class="aro" cx="64" cy="48" r="34"/>
+          <line class="aro" x1="88" y1="72" x2="124" y2="112"/>
+          <g transform="translate(64 14)"><path class="ls" data-lupa="s2b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(96 40)"><path class="ls" data-lupa="s2b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(86 78)"><path class="ls" data-lupa="s2b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(124 112)"><path class="ls" data-lupa="s2b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(34 72)"><path class="ls" data-lupa="s2b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38 26)"><path class="ls" data-lupa="s2b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 02 completa · 6 de 6 luzes acesas">// a lupa acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Você viu o que tem por trás da tela.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <div class="mcount"><b>0</b> de <span class="total">6</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s2b1" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/como-os-sites-te-reconhecem.html"><div class="top"><span class="rn">01</span><span class="tag">O crachá</span></div>
+          <h4>Como os sites te reconhecem</h4>
+          <p class="dek">Você entra num site, sai, volta dias depois, e ele lembra de você. Às vezes, um site em que você nunca entrou também parece te conhecer.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s2b2" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/por-que-voce-ve-o-que-ve.html"><div class="top"><span class="rn">02</span><span class="tag">A vitrine</span></div>
+          <h4>Por que você vê o que você vê</h4>
+          <p class="dek">Você abre o Instagram e o feed parece montado pra você. Parece porque foi. Só que não por uma pessoa.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s2b3" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/a-bolha.html"><div class="top"><span class="rn">03</span><span class="tag">A bolha</span></div>
+          <h4>Quando o feed só mostra o que você já pensa</h4>
+          <p class="dek">Se a vitrine te mostra o que te prende, o que acontece com tudo que fica de fora?</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s2b4" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/o-anuncio-que-te-segue.html"><div class="top"><span class="rn">04</span><span class="tag">O leilão</span></div>
+          <h4>O anúncio que te segue</h4>
+          <p class="dek">Você olhou um tênis uma vez. Agora ele aparece em todo lugar. Por trás disso, tem um leilão que acontece antes da página abrir.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s2b5" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/o-celular-esta-me-escutando.html"><div class="top"><span class="rn">05</span><span class="tag">A coincidência</span></div>
+          <h4>O celular está me escutando?</h4>
+          <p class="dek">Você falou de um produto e, pouco depois, o anúncio apareceu. A sensação é forte. O que se sabe de verdade é diferente, e mais interessante.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s2b6" data-mod="2"><span class="dot"></span>
+        <a class="card" href="/explorar/o-que-voce-consegue-controlar.html"><div class="top"><span class="rn">06</span><span class="tag">O painel</span></div>
+          <h4>O que você consegue controlar</h4>
+          <p class="dek">Depois de tudo isso, dá vontade de jogar o celular no rio. Calma. Por trás da tela também tem um painel, e ele é seu.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
     </div>
   </section>
@@ -529,7 +628,7 @@
       <ul class="bv-jeitos">
         <li class="pronta">
           <span class="bv-rotulo"><i class="bv-ponto" aria-hidden="true"></i>trilha <em>disponível</em></span>
-          <p><b>A trilha</b> é por onde começar. Salas curtas, uma ideia de cada vez, cada uma preparando a próxima. É o caminho guiado.</p>
+          <p><b>A trilha</b> é por onde começar. Blocos curtos, uma ideia de cada vez, cada um preparando o próximo. É o caminho guiado.</p>
         </li>
         <li>
           <span class="bv-rotulo">reflexões <em>em breve</em></span>
@@ -560,8 +659,8 @@
     scrollTo({top:0,behavior:'smooth'});
   }));
 
-  /* progresso da trilha. A chave e o formato ({s1:true,...}) são os mesmos
-     que a página da sala usa pra se marcar concluída: um booleano por data-id. */
+  /* progresso da trilha. A chave e o formato ({s1:true,...,s2b1:true}) são os
+     mesmos que a página do bloco usa pra se marcar concluída: um booleano por data-id. */
   const KEY='textos.trilha.v1';
 
   /* atalho de teste: /explorar/?recomecar apaga o progresso e limpa a URL */
@@ -575,6 +674,8 @@
   const modules=[...document.querySelectorAll('.module[data-mod]')];
   const goBtn=document.getElementById('continuar');
   const constel=document.getElementById('constel');
+  const fimTrilha=document.getElementById('trilhafim');
+  const lupa=document.querySelector('.lupa');
 
   /* acende a estrela com um pulso, só quando muda por clique */
   function acende(el){
@@ -589,32 +690,46 @@
     rooms.forEach(r=>{
       const id=r.dataset.id,mod=r.dataset.mod,on=!!lidos[id],soon=r.classList.contains('soon');
       r.classList.toggle('done',on);
-      /* sala em breve: o link existe no HTML (pra publicar é só tirar a classe),
+      /* bloco em breve: o link existe no HTML (pra publicar é só tirar a classe),
          mas não abre nem entra no tab */
       const card=r.querySelector('.card');
       if(soon){card.setAttribute('aria-disabled','true');card.tabIndex=-1}
       r.querySelector('.mark').textContent=on?'[ lido ✓ ]':'[ marcar lido ]';
       mn[mod]=(mn[mod]||0)+1;if(on){tot++;m[mod]=(m[mod]||0)+1}
     });
-    /* uma barra por módulo, quantos existirem na página */
+    /* por sala: barra e contador, quantas salas existirem na página */
     modules.forEach(md=>{
-      const k=md.dataset.mod,fill=md.querySelector('.modbar i');
+      const k=md.dataset.mod,fill=md.querySelector('.modbar i'),mc=md.querySelector('.mcount');
       if(fill)fill.style.width=((m[k]||0)/(mn[k]||1)*100)+'%';
+      if(mc){mc.querySelector('b').textContent=m[k]||0;mc.querySelector('.total').textContent=mn[k]||0}
     });
+    /* sala 01 completa: constelação */
+    if(constel)constel.classList.toggle('hidden',!(mn[1]&&m[1]===mn[1]));
+    /* sala 02: a lupa acende um bloco por estrela */
+    if(lupa){
+      lupa.querySelectorAll('[data-lupa]').forEach(e=>e.classList.toggle('on',!!lidos[e.dataset.lupa]));
+      const cheia=!!(mn[2]&&m[2]===mn[2]);
+      lupa.classList.toggle('completa',cheia);
+      ['[data-lupa-txt]','[data-lupa-p]'].forEach(q=>{
+        const e=lupa.querySelector(q);if(!e)return;
+        if(!e.dataset.inicial)e.dataset.inicial=e.textContent;
+        e.textContent=cheia?e.dataset.completo:e.dataset.inicial;
+      });
+    }
     const c=document.getElementById('trilhacount');
     c.querySelector('b').textContent=tot;
     c.querySelector('.total').textContent=rooms.length; /* .total, não 'span': o primeiro span do contador é a estrela */
     c.classList.toggle('lit',tot>0);
 
-    /* continuar ou bloco completo */
+    /* continuar ou trilha completa */
     const total=rooms.length,completo=total>0&&tot===total;
     if(goBtn)goBtn.classList.toggle('hidden',completo);
-    if(constel)constel.classList.toggle('hidden',!completo);
+    if(fimTrilha)fimTrilha.classList.toggle('hidden',!completo);
     if(goBtn&&!completo){
       const next=rooms.find(r=>!lidos[r.dataset.id]);
       const soon=next.classList.contains('soon');
       goBtn.href=next.querySelector('.card').getAttribute('href');
-      goBtn.querySelector('b').textContent=next.querySelector('.rn').textContent+' · '+next.querySelector('h4').textContent;
+      goBtn.querySelector('b').textContent='sala '+String(next.dataset.mod).padStart(2,'0')+' · bloco '+next.querySelector('.rn').textContent+' · '+next.querySelector('h4').textContent;
       goBtn.querySelector('.mono').textContent=soon?'em breve ›':'continuar ›';
       goBtn.classList.toggle('soon',soon);
       goBtn.setAttribute('aria-disabled',soon?'true':'false');
