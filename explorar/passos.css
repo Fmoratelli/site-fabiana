@@ -123,9 +123,9 @@ button{font:inherit;color:inherit}
 .passo[data-tipo="revelar"].open [data-reveal]{display:none}
 
 /* ---------- tarefa (faça agora) ---------- */
-.passo[data-tipo="tarefa"] [data-feito]{margin-top:1.2rem;border-color:var(--amarelo);color:var(--texto-claro)}
+.passo[data-tipo="tarefa"] [data-feito]{margin-top:1.2rem;border-color:var(--agua-saturada);color:var(--texto-claro)}
 .passo[data-tipo="tarefa"] [data-feito]:hover{background:rgba(244,213,74,.08)}
-.passo[data-tipo="tarefa"].done [data-feito]{background:var(--amarelo);border-color:var(--amarelo);color:var(--chumbo-profundo)}
+.passo[data-tipo="tarefa"].done [data-feito]{background:var(--agua-saturada);border-color:var(--agua-saturada);color:var(--chumbo-profundo)}
 
 /* ---------- decisão (e aí, o que você faz?) ---------- */
 .outcome{font-size:.98rem;color:var(--texto-soft);border-left:2px solid var(--chumbo-carvao);padding:.6rem 0 .6rem 1rem;margin-top:1.1rem;display:none}
