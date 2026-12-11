@@ -29,13 +29,14 @@
                30 dias
      leilao    leilão relâmpago animado; TRAVA até ver uma vez
      painel    checklist que acende luzes; avançar livre
+     medidor   medidor de senha, tudo local; avançar livre
      vitoria   tela final: grava a conclusão, acende a estrela e
                troca o avançar pelos botões de saída
 
    Progresso: mesma chave e mesmo formato da HUB (textos.trilha.v1,
    {s1:true,...}). A identidade vem do data-sala do <body>: s1 a s9
    são os blocos da sala 1 (ids antigos, não mudam), s2b1 a s2b6 os
-   da sala 2.
+   da sala 2, s3b1 a s3b10 os da sala 3.
    ============================================================ */
 (function(){
   'use strict';
@@ -518,6 +519,98 @@
       });
     });
     pinta();
+  });
+
+  /* ---------- medidor de senha ----------
+     Tudo aqui dentro: nada do que se digita é salvo, enviado ou registrado.
+     A conta é uma estimativa grosseira, de propósito em faixas:
+       - quebra a senha em pedaços (letras, números, símbolos, espaços);
+       - palavra que parece palavra vale ~14 bits (um dicionário de ~20 mil),
+         não o tamanho dela; ano (19xx/20xx) e sequência (123, 4321) valem pouco;
+       - senha ou palavra da lista das mais usadas vale quase nada;
+       - tempo = 2^bits tentativas a 10 mil por segundo (um site que guarda
+         senha do jeito certo; um site que guarda mal é bem mais rápido).
+     Não trava o avançar. */
+  var COMUNS = ('123456 123456789 12345678 1234567 12345 1234567890 123123 111111 000000 '+
+    '654321 102030 112233 121212 123321 senha senha123 senha1234 mudar mudar123 admin '+
+    'administrador qwerty abc123 abcd1234 password iloveyou teamo amor deus jesus brasil '+
+    'flamengo corinthians palmeiras saopaulo gremio internacional vasco cruzeiro santos '+
+    'batata familia welcome qwe123 asdfgh 1q2w3e4r q1w2e3r4 a1b2c3d4 102030405060').split(' ');
+  function bitsDaSenha(s){
+    var info = {bits: 0, comum: false};
+    if(!s) return info;
+    var limpo = s.toLowerCase().replace(/\s+/g, '');
+    if(COMUNS.indexOf(limpo) >= 0){ info.comum = true; info.bits = 4; return info; }
+    var pedacos = s.match(/\p{L}+|\d+|\s+|[^\p{L}\d\s]+/gu) || [];
+    pedacos.forEach(function(p){
+      if(/^\s+$/.test(p)) return;
+      if(/^\d+$/.test(p)){
+        var seq = true, d1 = +p[1] - +p[0];
+        for(var i = 1; i < p.length; i++){ if(+p[i] - +p[i-1] !== d1 || Math.abs(d1) > 1) seq = false; }
+        if(p.length > 1 && seq) info.bits += 3 + Math.log2(p.length);
+        else if(/^(19|20)\d\d$/.test(p)) info.bits += 7;
+        else info.bits += p.length * 3.32;
+        return;
+      }
+      if(/^\p{L}+$/u.test(p)){
+        var baixo = p.toLowerCase();
+        if(COMUNS.indexOf(baixo) >= 0){ info.comum = true; info.bits += 4; return; }
+        if(/^(.)\1*$/.test(baixo)){ info.bits += 3; return; }
+        var maiusc = p !== baixo ? 1 : 0;
+        if(p.length > 3 && p.length <= 14 && /[aeiouáéíóúâêôãõ]/i.test(p)) info.bits += Math.min(p.length * 4.7, 14.3) + maiusc;
+        else info.bits += p.length * 4.7 + maiusc;
+        return;
+      }
+      info.bits += p.length * 5;
+    });
+    return info;
+  }
+  function faixa(bits){
+    var seg = Math.pow(2, bits) / 1e4, ano = 31557600;
+    if(seg < 1) return 'menos de um segundo';
+    if(seg < 60) return 'alguns segundos';
+    if(seg < 3600) return 'alguns minutos';
+    if(seg < 86400) return 'algumas horas';
+    if(seg < 30 * 86400) return 'alguns dias';
+    if(seg < ano) return 'alguns meses';
+    if(seg < 100 * ano) return 'alguns anos';
+    if(seg < 10000 * ano) return 'séculos';
+    return 'milhares de anos ou mais';
+  }
+  passos.forEach(function(p){
+    if(tipo(p) !== 'medidor') return;
+    var campo = p.querySelector('[data-medidor-campo]');
+    if(!campo) return;
+    var barraM = p.querySelector('[data-medidor-barra]');
+    var tam = p.querySelector('[data-medidor-tam]');
+    var tempo = p.querySelector('[data-medidor-tempo]');
+    var aviso = p.querySelector('[data-medidor-aviso]');
+    var voz = p.querySelector('[data-medidor-voz]');
+    var espera;
+    function mede(){
+      var s = campo.value;
+      var n = [].slice.call(s).length;
+      var r = bitsDaSenha(s);
+      var t = n ? faixa(r.bits) : 'digite pra ver';
+      if(tam) tam.textContent = n === 1 ? '1 caractere' : n + ' caracteres';
+      if(tempo) tempo.textContent = t;
+      if(barraM){
+        barraM.style.width = (n ? Math.max(4, Math.min(100, r.bits / 70 * 100)) : 0) + '%';
+        barraM.className = r.bits < 30 ? 'fraca' : (r.bits < 50 ? 'media' : 'forte');
+      }
+      var msgs = [];
+      if(r.comum) msgs.push('Está na lista das senhas mais usadas: é das primeiras que um golpista tenta.');
+      if(n && n < 15) msgs.push('Tem menos de 15 caracteres, o mínimo que o NIST pede quando a senha é a única proteção.');
+      if(aviso){ aviso.hidden = !msgs.length; aviso.textContent = msgs.join(' '); }
+      /* leitor de tela: fala o resultado quando a pessoa para de digitar */
+      clearTimeout(espera);
+      if(voz) espera = setTimeout(function(){ voz.textContent = n ? (n + ' caracteres, pra adivinhar: ' + t + '. ' + msgs.join(' ')) : ''; }, 700);
+    }
+    campo.addEventListener('input', mede);
+    p.querySelectorAll('[data-exemplo]').forEach(function(b){
+      b.addEventListener('click', function(){ campo.value = b.getAttribute('data-exemplo'); mede(); campo.focus(); });
+    });
+    mede();
   });
 
   /* ---------- conclusão ----------

@@ -271,6 +271,39 @@ code{font-family:'JetBrains Mono',monospace;font-size:.92em;color:var(--agua-sua
 .painel .conta{margin-top:1rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--texto-dim)}
 .painel .conta b{color:var(--agua-saturada);font-weight:500}
 
+/* ---------- sala 3: "e na empresa?", dica do golpe, foto clicável ---------- */
+.rotulo-empresa{font-size:.72rem;letter-spacing:.06em;color:var(--agua-saturada);margin-bottom:.9rem}
+.dica{font-size:.68rem;letter-spacing:.05em;color:var(--texto-dim);margin:-.4rem 0 1rem}
+.golpe .bar .av-flag{border:0;border-radius:50%;padding:0;line-height:0;outline-offset:3px;box-shadow:0 0 0 1.5px var(--agua-suave)}
+.golpe .bar .av-flag.got{background:none;padding:0;box-shadow:0 0 0 2px var(--erro)}
+.golpe .bar .av-flag .av{display:block}
+/* pista longa dentro do balão: alinhada com o texto, não centralizada */
+.golpe .bubble .flag{text-align:left}
+
+/* ---------- medidor de senha ---------- */
+.compare{margin:.2rem 0 1.1rem 1.1rem;color:var(--texto-soft);font-size:.96rem}
+.compare li{margin:.2rem 0}
+.medidor{background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:10px;padding:1rem 1.05rem 1.1rem}
+.medidor label{display:block;font-size:.66rem;letter-spacing:.06em;color:var(--texto-dim);margin-bottom:.5rem}
+.medidor input{width:100%;min-height:48px;background:var(--chumbo-profundo);border:1px solid #75757b;border-radius:8px;color:var(--texto-claro);font-family:'JetBrains Mono',monospace;font-size:1rem;padding:.7rem .8rem}
+.medidor input:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
+.medidor .exemplos{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.75rem 0 1rem}
+.medidor .exemplos .mono{font-size:.64rem;color:var(--texto-dim)}
+.medidor .exemplos button{min-height:40px;background:none;border:1px solid var(--chumbo-carvao);border-radius:20px;color:var(--texto-soft);font:inherit;font-size:.85rem;padding:.35rem .85rem;cursor:pointer}
+.medidor .exemplos button:hover,.medidor .exemplos button:focus-visible{border-color:var(--agua-suave);color:var(--texto-claro);outline:none}
+.medidor .regua{height:6px;background:var(--chumbo-carvao);border-radius:6px;overflow:hidden;margin-bottom:.8rem}
+.medidor .regua i{display:block;height:100%;width:0;border-radius:6px;transition:width .35s var(--ease),background-color .35s var(--ease)}
+.medidor .regua i.fraca{background:var(--erro)}
+.medidor .regua i.media{background:var(--roxo-vibrante)}
+.medidor .regua i.forte{background:var(--agua-saturada)}
+.medidor .medida{display:grid;grid-template-columns:auto 1fr;gap:.3rem .9rem;align-items:baseline}
+.medidor dt{font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.05em;color:var(--texto-dim)}
+.medidor dd{font-size:1rem;color:var(--texto-claro)}
+.medidor .aviso{margin-top:.8rem;border-left:2px solid var(--erro);padding:.5rem 0 .5rem .8rem;font-size:.9rem;color:#f2b79a}
+.medidor .nota{margin-top:.8rem;font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--texto-dim)}
+.nota-medidor{margin-top:1rem;font-size:.92rem;color:var(--texto-soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 /* ---------- fontes do bloco: discretas, depois da vitória ---------- */
 .fontes{margin-top:2.2rem;padding-top:1rem;border-top:1px solid var(--chumbo-carvao);text-align:left;width:100%;max-width:34rem}
 .fontes .mono{display:block;margin-bottom:.4rem}
@@ -321,7 +354,8 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
   }
   .passo[data-tipo="texto"]{font-size:1.28rem}
   .opt,.passo[data-tipo="revelar"] .body,.golpe .phone,.url{background:var(--chumbo-profundo)}
-  .golpe .ficha,.site,.navegador,.post,.visita,.lance,.luz-item{background:var(--chumbo-profundo)}
+  .golpe .ficha,.site,.navegador,.post,.visita,.lance,.luz-item,.medidor{background:var(--chumbo-profundo)}
+  .medidor input{background:var(--chumbo-elevado)}
   .cracha{background:var(--chumbo-elevado)}
   .rodape .in{max-width:var(--leitura);margin:0 auto;width:100%}
 }
@@ -329,5 +363,5 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
 /* ---------- quem prefere menos movimento ---------- */
 @media (prefers-reduced-motion:reduce){
   .passo.entra,.passo.entra-volta,.estrela.ignite,.peca .chega{animation:none}
-  .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post{transition:none}
+  .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post,.medidor .regua i{transition:none}
 }

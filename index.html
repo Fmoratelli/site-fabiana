@@ -841,9 +841,9 @@
     <div class="portas-hero">
       <div class="porta aprender reveal-blur" style="animation-delay:1.1s">
         <div class="rotulo">porta 01 // aprender</div>
-        <h2>Quero entender sozinho</h2>
+        <h2>Quero entender no meu ritmo</h2>
         <p>A Trilha é gratuita e no seu ritmo. Blocos curtos, uma ideia por vez, com prática no seu próprio celular.</p>
-        <div class="meta">2 salas abertas · 15 blocos · sem cadastro</div>
+        <div class="meta">3 salas abertas · 25 blocos · sem cadastro</div>
         <a class="cta verde" data-magnet href="#trilha">Começar a Trilha</a>
       </div>
       <div class="porta resolver reveal-blur" style="animation-delay:1.2s">
@@ -867,7 +867,7 @@
         <h2 class="reveal-mask">Aprender no seu tempo.</h2>
         <p class="sec-intro reveal-blur">Portais pra atravessar, uma ideia por vez. Cada bloco concluído acende uma luz, e o progresso fica salvo no seu navegador.</p>
       </div>
-      <p class="luzes reveal-blur" aria-live="polite"><span class="estrela" aria-hidden="true">✦</span><span id="luzesN">0</span> de <span id="luzesTotal">15</span> luzes acesas</p>
+      <p class="luzes reveal-blur" aria-live="polite"><span class="estrela" aria-hidden="true">✦</span><span id="luzesN">0</span> de <span id="luzesTotal">25</span> luzes acesas</p>
     </div>
 
     <div class="portais">
@@ -912,19 +912,28 @@
         <a class="entrar" href="/explorar/#sala-02">Entrar no portal →</a>
       </article>
 
-      <article class="portal breve reveal-blur" style="animation-delay:.2s">
-        <!-- escudo com um check dentro -->
+      <article class="portal aberto reveal-blur" style="animation-delay:.2s">
+        <!-- escudo com um check dentro: 10 pontos, um por bloco da sala 03 (s3b1 a s3b10).
+             Os 6 cantos são os blocos 1 a 6, o check são os blocos 7 a 10. Acendem com o progresso -->
         <svg class="constelacao" viewBox="0 0 200 120" aria-hidden="true">
           <polygon class="linha" points="100,16 140,29 137,68 100,104 63,68 60,29"/>
-          <polyline class="linha" points="81,60 95,74 121,45"/>
-          <circle cx="100" cy="16" r="2.6"/><circle cx="140" cy="29" r="2.6"/><circle cx="137" cy="68" r="2.6"/>
-          <circle cx="100" cy="104" r="2.6"/><circle cx="63" cy="68" r="2.6"/><circle cx="60" cy="29" r="2.6"/>
-          <circle cx="81" cy="60" r="3"/><circle cx="95" cy="74" r="3"/><circle cx="121" cy="45" r="3"/>
+          <polyline class="linha" points="81,60 95,74 108,60 121,45"/>
+          <circle class="sala" data-sala="s3b1" cx="100" cy="16" r="3.2"/>
+          <circle class="sala" data-sala="s3b2" cx="140" cy="29" r="3.2"/>
+          <circle class="sala" data-sala="s3b3" cx="137" cy="68" r="3.2"/>
+          <circle class="sala" data-sala="s3b4" cx="100" cy="104" r="3.2"/>
+          <circle class="sala" data-sala="s3b5" cx="63" cy="68" r="3.2"/>
+          <circle class="sala" data-sala="s3b6" cx="60" cy="29" r="3.2"/>
+          <circle class="sala" data-sala="s3b7" cx="81" cy="60" r="3.2"/>
+          <circle class="sala" data-sala="s3b8" cx="95" cy="74" r="3.2"/>
+          <circle class="sala" data-sala="s3b9" cx="108" cy="60" r="3.2"/>
+          <circle class="sala" data-sala="s3b10" cx="121" cy="45" r="3.2"/>
         </svg>
-        <div class="rotulo">sala 03 · em breve</div>
+        <div class="rotulo">sala 03 · aberta</div>
         <h3>Se proteger</h3>
         <p>Senha e segundo fator, golpe no WhatsApp e no Pix, voz clonada, e o que fazer se vazou.</p>
-        <div class="meta">em breve</div>
+        <div class="meta">10 blocos · ~68 min</div>
+        <a class="entrar" href="/explorar/#sala-03">Entrar no portal →</a>
       </article>
 
       <article class="portal breve reveal-blur" style="animation-delay:.3s">
@@ -1567,7 +1576,8 @@ document.addEventListener('touchstart', function(){}, {passive:true});
 /* ---------- Trilha: luzes acesas ----------
    Lê o progresso que os blocos gravam em /explorar/ (mesma origem, mesma chave
    e formato: {s1:true,...,s2b1:true}). Cada ponto .sala dos portais abertos é
-   um bloco publicado (s1 a s9 na montanha, s2b1 a s2b6 na lupa): acende o que
+   um bloco publicado (s1 a s9 na montanha, s2b1 a s2b6 na lupa, s3b1 a s3b10
+   no escudo): acende o que
    foi concluído. O total sai da contagem de pontos. */
 (function(){
   let lidos = {};

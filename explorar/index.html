@@ -153,7 +153,8 @@
   .constel .cl{fill:none;stroke:var(--amarelo);stroke-opacity:.35;stroke-width:1;stroke-dasharray:800;stroke-dashoffset:800;animation:traca 1.6s var(--ease) 1.3s forwards}
   .constel .mono{color:var(--agua-saturada);display:block;margin-bottom:.3rem}
   .constel p{color:var(--texto-soft);font-size:.95rem;max-width:56ch}
-  /* lupa da sala 02: estrelas apagadas no aro, cada bloco concluído acende uma */
+  /* constelação de cada sala (lupa da 02, escudo da 03): estrelas apagadas no
+     desenho, cada bloco concluído acende uma */
   .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
   .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
   .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
@@ -524,6 +525,113 @@
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
     </div>
+
+    <!-- ===== sala 03 ===== -->
+    <div class="module" id="sala-03" data-mod="3">
+      <div class="mhead"><span class="mn">sala 03 //</span><h3>Se proteger</h3></div>
+      <p class="intro-sala">Senha e segundo fator, golpe no WhatsApp e no Pix, voz clonada, e o que fazer se vazou.</p>
+      <div class="didatic">
+        <span>nível: <b>começando</b></span>
+        <span>pré-requisito: <b>salas 01 e 02</b></span>
+        <span>tempo total: <b>~68 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- o escudo: uma estrela por bloco da sala 03 (data-lupa = data-id).
+           Os 6 cantos são os blocos 1 a 6, o check dentro são os blocos 7 a 10. -->
+      <div class="lupa" data-lupa-mod="3" aria-live="polite">
+        <svg viewBox="0 0 140 120" role="img" aria-label="Constelação do escudo: uma estrela por bloco da sala 03">
+          <polygon class="aro" points="70,16 110,29 107,68 70,104 33,68 30,29"/>
+          <polyline class="aro" points="49,58 65,74 80,58 94,43"/>
+          <g transform="translate(70 16)"><path class="ls" data-lupa="s3b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(110 29)"><path class="ls" data-lupa="s3b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(107 68)"><path class="ls" data-lupa="s3b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 104)"><path class="ls" data-lupa="s3b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(33 68)"><path class="ls" data-lupa="s3b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(30 29)"><path class="ls" data-lupa="s3b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(49 58)"><path class="ls" data-lupa="s3b7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(65 74)"><path class="ls" data-lupa="s3b8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(80 58)"><path class="ls" data-lupa="s3b9" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(94 43)"><path class="ls" data-lupa="s3b10" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 03 completa · 10 de 10 luzes acesas">// o escudo acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Agora você sabe se proteger.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <div class="mcount"><b>0</b> de <span class="total">10</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s3b1" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/como-golpe-funciona.html"><div class="top"><span class="rn">01</span><span class="tag">O vigarista</span></div>
+          <h4>Como golpe funciona</h4>
+          <p class="dek">Quase ninguém é hackeado no sentido de filme. A maioria das pessoas é convencida. E convencer tem receita.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b2" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/senha-repetida.html"><div class="top"><span class="rn">02</span><span class="tag">A chave mestra</span></div>
+          <h4>Senha: o problema não é ser fraca, é ser repetida</h4>
+          <p class="dek">Se você usa a mesma senha em vários lugares, você não tem várias senhas. Tem uma chave que abre tudo.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b3" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/verificacao-em-duas-etapas.html"><div class="top"><span class="rn">03</span><span class="tag">A segunda tranca</span></div>
+          <h4>Verificação em duas etapas</h4>
+          <p class="dek">Mesmo que alguém descubra a sua senha, uma segunda tranca impede que ele entre. É o hábito que mais protege, e leva dois minutos.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b4" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/o-email-e-a-chave.html"><div class="top"><span class="rn">04</span><span class="tag">O chaveiro</span></div>
+          <h4>O e-mail é a chave de todas as chaves</h4>
+          <p class="dek">Quase toda conta tem um botão "esqueci minha senha". E quase todos mandam o link pro mesmo lugar: o seu e-mail.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b5" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/whatsapp-clonado.html"><div class="top"><span class="rn">05</span><span class="tag">O número emprestado</span></div>
+          <h4>WhatsApp clonado e o "oi, troquei de número"</h4>
+          <p class="dek">O golpe mais comum do WhatsApp não clona o aplicativo. Ele pega o seu número emprestado, ou finge ser o de alguém.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b6" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/pix-e-falsa-central.html"><div class="top"><span class="rn">06</span><span class="tag">O telefonema</span></div>
+          <h4>Pix, falsa central e o que o banco não pede</h4>
+          <p class="dek">O telefone toca, é o "banco", e eles já sabem seu nome, seu CPF e os últimos números do seu cartão. Parece verdade. Não é.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b7" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/voz-clonada.html"><div class="top"><span class="rn">07</span><span class="tag">A voz conhecida</span></div>
+          <h4>Voz clonada e vídeo falso</h4>
+          <p class="dek">A voz é da sua mãe. O jeito de falar é dela. Mesmo assim, pode não ser ela.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b8" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/atualizar-e-trancar-a-porta.html"><div class="top"><span class="rn">08</span><span class="tag">O robô que bate na porta</span></div>
+          <h4>Ataque automático e por que atualizar é trancar a porta</h4>
+          <p class="dek">"Ninguém vai querer atacar o meu celular." Pode até ser. Mas tem um robô que bate em todas as portas, sem escolher.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b9" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/backup.html"><div class="top"><span class="rn">09</span><span class="tag">O cofre fora de casa</span></div>
+          <h4>Backup: a única saída quando tudo falha</h4>
+          <p class="dek">Celular roubado, computador queimado, arquivos sequestrados. Em todos esses casos, quem tem cópia em outro lugar perde um aparelho. Quem não tem, perde as fotos de anos.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s3b10" data-mod="3"><span class="dot"></span>
+        <a class="card" href="/explorar/cai-num-golpe.html"><div class="top"><span class="rn">10</span><span class="tag">A primeira hora</span></div>
+          <h4>Caí num golpe. E agora?</h4>
+          <p class="dek">Acontece com gente esperta, cuidadosa, que sabia de tudo. O que faz diferença é a primeira hora.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
   </section>
 
   <!-- ============ REFLEXÕES ============ -->
@@ -675,7 +783,7 @@
   const goBtn=document.getElementById('continuar');
   const constel=document.getElementById('constel');
   const fimTrilha=document.getElementById('trilhafim');
-  const lupa=document.querySelector('.lupa');
+  const lupas=[...document.querySelectorAll('.lupa[data-lupa-mod]')];
 
   /* acende a estrela com um pulso, só quando muda por clique */
   function acende(el){
@@ -705,17 +813,18 @@
     });
     /* sala 01 completa: constelação */
     if(constel)constel.classList.toggle('hidden',!(mn[1]&&m[1]===mn[1]));
-    /* sala 02: a lupa acende um bloco por estrela */
-    if(lupa){
+    /* constelação de cada sala (lupa da 02, escudo da 03): uma estrela por bloco */
+    lupas.forEach(lupa=>{
+      const k=lupa.dataset.lupaMod;
       lupa.querySelectorAll('[data-lupa]').forEach(e=>e.classList.toggle('on',!!lidos[e.dataset.lupa]));
-      const cheia=!!(mn[2]&&m[2]===mn[2]);
+      const cheia=!!(mn[k]&&m[k]===mn[k]);
       lupa.classList.toggle('completa',cheia);
       ['[data-lupa-txt]','[data-lupa-p]'].forEach(q=>{
         const e=lupa.querySelector(q);if(!e)return;
         if(!e.dataset.inicial)e.dataset.inicial=e.textContent;
         e.textContent=cheia?e.dataset.completo:e.dataset.inicial;
       });
-    }
+    });
     const c=document.getElementById('trilhacount');
     c.querySelector('b').textContent=tot;
     c.querySelector('.total').textContent=rooms.length; /* .total, não 'span': o primeiro span do contador é a estrela */
