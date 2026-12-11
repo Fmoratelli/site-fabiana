@@ -146,15 +146,8 @@
   .continuar.soon .mono{color:var(--texto-dim)}
   .continuar.soon b{color:var(--texto-soft)}
 
-  /* sala 01 completa: as 9 estrelas formam uma constelação */
-  .constel{margin-top:1.4rem;border:1px solid var(--chumbo-carvao);border-left:2px solid var(--amarelo);border-radius:3px;padding:1.2rem 1.4rem 1rem;background:var(--chumbo-elevado)}
-  .constel svg{display:block;width:100%;max-width:340px;height:auto;margin:.2rem 0 .9rem;overflow:visible}
-  .constel .cs{fill:var(--amarelo);opacity:0;transform-origin:center;transform-box:fill-box;animation:nasce .5s var(--ease) forwards;animation-delay:calc(var(--i) * .13s)}
-  .constel .cl{fill:none;stroke:var(--amarelo);stroke-opacity:.35;stroke-width:1;stroke-dasharray:800;stroke-dashoffset:800;animation:traca 1.6s var(--ease) 1.3s forwards}
-  .constel .mono{color:var(--agua-saturada);display:block;margin-bottom:.3rem}
-  .constel p{color:var(--texto-soft);font-size:.95rem;max-width:56ch}
-  /* constelação de cada sala (lupa da 02, escudo da 03, engrenagem da 04, robô
-     da 05): estrelas apagadas no desenho, cada bloco concluído acende uma */
+  /* constelação de cada sala (montanha da 01, lupa da 02, escudo da 03,
+     engrenagem da 04, robô da 05): estrelas apagadas no desenho, cada bloco concluído acende uma */
   .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
   .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
   .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
@@ -164,8 +157,6 @@
   .lupa .mono{display:block;color:var(--texto-dim);margin-bottom:.25rem}
   .lupa.completa .mono{color:var(--agua-saturada)}
   .lupa p{color:var(--texto-soft);font-size:.92rem}
-  @keyframes nasce{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}
-  @keyframes traca{to{stroke-dashoffset:0}}
 
   .room{position:relative;padding:.95rem 0 .95rem 2rem;border-bottom:1px solid rgba(47,47,51,.55)}
   .room:last-child{border-bottom:none}
@@ -289,8 +280,6 @@
     .bv-in{animation:none}
     html{scroll-behavior:auto}
     .room .dot.ignite{animation:none}
-    .constel .cs{animation:none;opacity:1}
-    .constel .cl{animation:none;stroke-dashoffset:0}
     .modbar i{transition:none}
     .lupa .ls,.lupa .aro{transition:none}
   }
@@ -364,6 +353,26 @@
         <span>tempo total: <b>~45 min</b></span>
         <span>como fazer: <b>na ordem</b></span>
       </div>
+      <!-- a montanha: uma estrela por bloco da sala 01 (data-lupa = data-id).
+           Acende uma a uma com o progresso; completa, o traço se fecha. -->
+      <div class="lupa" data-lupa-mod="1" aria-live="polite">
+        <svg viewBox="0 0 140 90" role="img" aria-label="Constelação da montanha: uma estrela por bloco da sala 01">
+          <polyline class="aro" points="17.5,78 28,66.8 38.5,55.6 52.5,64 70,29 82.6,44.4 92.4,38.8 105,57 122.5,78"/>
+          <g transform="translate(17.5 78)"><path class="ls" data-lupa="s1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(28 66.8)"><path class="ls" data-lupa="s2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38.5 55.6)"><path class="ls" data-lupa="s3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(52.5 64)"><path class="ls" data-lupa="s4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 29)"><path class="ls" data-lupa="s5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(82.6 44.4)"><path class="ls" data-lupa="s6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(92.4 38.8)"><path class="ls" data-lupa="s7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(105 57)"><path class="ls" data-lupa="s8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(122.5 78)"><path class="ls" data-lupa="s9" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 01 completa · 9 de 9 luzes acesas">// a montanha acende um bloco por vez</span>
+          <p data-lupa-p data-completo="O terreno está mapeado.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
       <p class="out">O que você sai sabendo: o que é a internet de verdade, o que são seus dados e quanto valem, onde suas coisas ficam guardadas, e como ler um site antes de confiar nele.</p>
       <div class="mcount"><b>0</b> de <span class="total">9</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
@@ -431,24 +440,6 @@
         <div class="meta"><span>5 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
 
-      <!-- sala 01 completa: as 9 estrelas formam uma constelação. O script da
-           HUB mostra quando os 9 blocos da sala acendem. -->
-      <div class="constel hidden" id="constel" data-constel-mod="1" aria-live="polite">
-        <svg viewBox="0 0 320 110" role="img" aria-label="Nove estrelas acesas, ligadas numa constelação">
-          <polyline class="cl" points="20,88 56,58 94,74 130,38 166,54 202,28 238,50 272,70 302,42"/>
-          <g transform="translate(20 88)"><path class="cs" style="--i:0" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(56 58)"><path class="cs" style="--i:1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(94 74)"><path class="cs" style="--i:2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(130 38)"><path class="cs" style="--i:3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(166 54)"><path class="cs" style="--i:4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(202 28)"><path class="cs" style="--i:5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(238 50)"><path class="cs" style="--i:6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(272 70)"><path class="cs" style="--i:7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-          <g transform="translate(302 42)"><path class="cs" style="--i:8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
-        </svg>
-        <span class="mono">// sala 01 completa · 9 de 9 luzes acesas</span>
-        <p>O terreno está mapeado.</p>
-      </div>
     </div>
 
     <!-- ===== sala 02 ===== -->
@@ -480,6 +471,7 @@
           <p data-lupa-p data-completo="Você viu o que tem por trás da tela.">Cada bloco concluído acende uma estrela.</p>
         </div>
       </div>
+      <p class="out">O que você sai sabendo: como os sites te reconhecem, por que o seu feed é do jeito que é, como funciona o anúncio que te segue, o que é mito e o que é real sobre o microfone, e onde ficam os botões pra controlar tudo isso.</p>
       <div class="mcount"><b>0</b> de <span class="total">6</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
 
@@ -559,6 +551,7 @@
           <p data-lupa-p data-completo="Agora você sabe se proteger.">Cada bloco concluído acende uma estrela.</p>
         </div>
       </div>
+      <p class="out">O que você sai sabendo: como golpe funciona, como criar senhas que protegem de verdade, como trancar o e-mail e o WhatsApp, como reconhecer a falsa central e a voz clonada, por que atualizar e fazer backup, e o que fazer na primeira hora se cair num golpe.</p>
       <div class="mcount"><b>0</b> de <span class="total">10</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
 
@@ -671,6 +664,7 @@
           <p data-lupa-p data-completo="Agora você sabe de que peças as coisas são feitas.">Cada bloco concluído acende uma estrela.</p>
         </div>
       </div>
+      <p class="out">O que você sai sabendo: como um computador segue instruções, como o nome de um site vira endereço, o que são API, servidor e banco de dados, de que peças os apps são feitos, e como montar uma automação simples.</p>
       <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
 
@@ -764,6 +758,7 @@
           <p data-lupa-p data-completo="Agora você sabe o que a IA é, e o que ela não é.">Cada bloco concluído acende uma estrela.</p>
         </div>
       </div>
+      <p class="out">O que você sai sabendo: o que a IA faz por dentro, de onde ela veio, por que ela inventa com convicção, o que acontece com o que você digita, onde ela ajuda e onde não, e como usar a seu favor sem perder o que é seu.</p>
       <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
       <div class="modbar"><i></i></div>
 
@@ -972,7 +967,6 @@
   const rooms=[...document.querySelectorAll('.room')];
   const modules=[...document.querySelectorAll('.module[data-mod]')];
   const goBtn=document.getElementById('continuar');
-  const constel=document.getElementById('constel');
   const fimTrilha=document.getElementById('trilhafim');
   const lupas=[...document.querySelectorAll('.lupa[data-lupa-mod]')];
 
@@ -1002,9 +996,7 @@
       if(fill)fill.style.width=((m[k]||0)/(mn[k]||1)*100)+'%';
       if(mc){mc.querySelector('b').textContent=m[k]||0;mc.querySelector('.total').textContent=mn[k]||0}
     });
-    /* sala 01 completa: constelação */
-    if(constel)constel.classList.toggle('hidden',!(mn[1]&&m[1]===mn[1]));
-    /* constelação de cada sala (da 02 à 05): uma estrela por bloco */
+    /* constelação de cada sala: uma estrela por bloco */
     lupas.forEach(lupa=>{
       const k=lupa.dataset.lupaMod;
       lupa.querySelectorAll('[data-lupa]').forEach(e=>e.classList.toggle('on',!!lidos[e.dataset.lupa]));
