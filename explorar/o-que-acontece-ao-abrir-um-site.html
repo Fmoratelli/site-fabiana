@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>O que acontece quando você abre um site | fab[IA]na</title>
+<meta name="description" content="Abrir um site é fazer um pedido. Do outro lado, um computador recebe, prepara e devolve. Às vezes devolve &quot;não achei&quot;.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="O que acontece quando você abre um site">
+<meta property="og:description" content="Abrir um site é fazer um pedido. Do outro lado, um computador recebe, prepara e devolve. Às vezes devolve &quot;não achei&quot;.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 4 DA TRILHA (como se constrói), BLOCO 3 (o pedido e a resposta). 12 passos.
+  Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s4b3" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s4b3">
+
+<header class="topo">
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <div class="mono">// trilha · sala 4 · bloco 3</div>
+    <h1>O que acontece quando você abre um site</h1>
+    <p class="dek">Abrir um site é fazer um pedido. Do outro lado, um computador recebe, prepara e devolve. Às vezes devolve "não achei".</p>
+    <div class="meta">6 min · nível começando · o pedido e a resposta</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>Depois que o DNS achou o endereço, o seu aparelho faz um pedido pro computador do site. Esse computador do outro lado tem nome: servidor. Ele serve as páginas. O seu aparelho, que pede, é o cliente.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>Pensa num restaurante. Você, o cliente, faz o pedido pro garçom. A cozinha, o servidor, prepara e devolve o prato. Na internet, o pedido e a resposta seguem um combinado com nome de sigla: HTTP. É o mesmo do "https" do começo dos links, aquele do cadeado da sala 1.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="pedido">
+    <p class="q">Toque em "abrir a página" e acompanhe: o pedido sai do celular, passa pelo DNS, chega ao servidor, o servidor responde, e a página aparece. Depois, toque em "abrir uma página que não existe" e veja a resposta voltar com o número 404.</p>
+    <div class="pedido peca" data-pedido>
+      <div class="botoes">
+        <button class="btn secundario" data-pedido-play="200">abrir a página</button>
+        <button class="btn secundario" data-pedido-play="404">abrir uma página que não existe</button>
+      </div>
+      <ol class="rota">
+        <li class="etapa"><span class="quem">seu celular</span><span class="st" data-200="pede: fabianamoratelli.com.br/explorar" data-404="pede: fabianamoratelli.com.br/pagina-que-nao-existe"></span></li>
+        <li class="etapa"><span class="quem">DNS</span><span class="st" data-200="traduz o nome pro endereço do servidor" data-404="traduz o nome pro endereço do servidor"></span></li>
+        <li class="etapa"><span class="quem">servidor</span><span class="st" data-200="recebe o pedido e acha a página" data-404="recebe o pedido, procura e não acha"></span></li>
+        <li class="etapa"><span class="quem">resposta</span><span class="st" data-200="200 · deu certo, aqui está" data-404="404 · não achei essa página"></span></li>
+        <li class="etapa"><span class="quem">seu celular</span><span class="st" data-200="a página aparece" data-404="aparece o aviso de erro"></span></li>
+      </ol>
+      <div class="tela" data-pedido-tela aria-live="polite">
+        <div class="vazia" data-tela="vazia">a tela está em branco</div>
+        <div class="pagina" data-tela="200" hidden><span class="mono">200</span><b>Uma trilha pra entender.</b><i></i><i></i><i class="curta"></i></div>
+        <div class="erro" data-tela="404" hidden><span class="mono">404</span><b>Página não encontrada.</b><p>O servidor respondeu. O que não existe é a página.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Toda resposta vem com um número que diz como foi. 200 quer dizer "deu certo, aqui está". 404 quer dizer "não achei essa página". 500 quer dizer "deu problema aqui na cozinha". Você já viu o 404 por aí: agora sabe que é o servidor dizendo que o prato não existe no cardápio.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Você abre um link e aparece "Erro 404". O que aconteceu?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>A sua internet caiu</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>O servidor respondeu, mas a página pedida não existe mais, ou o endereço está errado</button>
+    </div>
+    <div class="exp" data-quando="certo">Isso. Se o servidor respondeu 404, a conexão funcionou. O que não existe é a página.</div>
+    <div class="exp" data-quando="errado">Se a internet tivesse caído, nem resposta viria. O 404 é o servidor respondendo que a página não existe.</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>Uma página não chega num pedido só. Pra montar a tela, o aparelho faz dezenas de pedidos: o texto, cada imagem, o estilo, os anúncios, os crachás de terceiros da sala 2. Cada pedido é uma ida e volta. Por isso página cheia de coisa demora.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Por que alguns sites abrem rápido e outros demoram?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Depende de quanta coisa a página pede, de quão longe o servidor está e de quão ocupado ele está. Lembra da sala 1, quando a mensagem dava a volta por outra cidade? Um servidor do outro lado do mundo responde mais devagar. Por isso grandes sites espalham cópias em vários lugares, pra ficar perto de quem pede.</p></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Veja um 404 de propósito. Abra qualquer site que você conhece e, no fim do endereço, acrescente uma palavra inventada, como "/pagina-que-nao-existe". Muitos sites têm uma página de 404 com humor: veja como é a desse.</p>
+    <button class="btn secundario" data-feito>Vi um 404 ao vivo.</button>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>Na empresa, o 404 é cliente perdido. Link antigo divulgado no Instagram que leva a uma página que não existe mais, cardápio que mudou de endereço, botão que não leva a lugar nenhum. Vale revisar os links que você divulga e, se mudar uma página de lugar, deixar um redirecionamento do endereço antigo pro novo.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Qual número indica que o pedido deu certo?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">404</button>
+      <button class="opt" data-correct="0">500</button>
+      <button class="opt" data-correct="1">200</button>
+      <button class="opt" data-correct="0">0</button>
+    </div>
+    <div class="exp">200 é "aqui está". 404 é "não achei". 500 é "deu problema no servidor".</div>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Luz acesa. Agora você vê o pedido e a resposta.</h2>
+    <p class="fica">// abrir um site é fazer pedidos a um servidor. Ele responde com a página, ou com um número dizendo o que deu errado.</p>
+    <div class="fontes">
+      <span class="mono">// fontes</span>
+      <ul>
+        <li>Códigos de status do HTTP, IETF RFC 9110</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
+    <button class="btn primario" data-avancar>começar</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/explorar/api.html"><span>próximo bloco: API: quando um programa pede ajuda a outro</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

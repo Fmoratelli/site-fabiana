@@ -30,13 +30,18 @@
      leilao    leilão relâmpago animado; TRAVA até ver uma vez
      painel    checklist que acende luzes; avançar livre
      medidor   medidor de senha, tudo local; avançar livre
+     pedido    ida e volta de um pedido ao servidor (200 ou 404);
+               TRAVA até ver um dos dois
+     palpite   a próxima palavra; TRAVA até tocar numa palavra ou
+               ver como a IA faria
      vitoria   tela final: grava a conclusão, acende a estrela e
                troca o avançar pelos botões de saída
 
    Progresso: mesma chave e mesmo formato da HUB (textos.trilha.v1,
    {s1:true,...}). A identidade vem do data-sala do <body>: s1 a s9
    são os blocos da sala 1 (ids antigos, não mudam), s2b1 a s2b6 os
-   da sala 2, s3b1 a s3b10 os da sala 3.
+   da sala 2, s3b1 a s3b10 os da sala 3, s4b1 a s4b8 e s5b1 a s5b8 os
+   das salas 4 e 5.
    ============================================================ */
 (function(){
   'use strict';
@@ -59,7 +64,7 @@
 
   var atual = -1;
   var liberado = Object.create(null);   /* índice -> true quando o passo travado foi cumprido */
-  var TRAVA = {pergunta:1, revelar:1, decisao:1, golpe:1, catraca:1, feed:1, leilao:1};
+  var TRAVA = {pergunta:1, revelar:1, decisao:1, golpe:1, catraca:1, feed:1, leilao:1, pedido:1, palpite:1};
   var reduzMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function tipo(p){ return p.getAttribute('data-tipo') || 'texto'; }
@@ -519,6 +524,121 @@
       });
     });
     pinta();
+  });
+
+  /* ---------- o pedido (sala 4) ----------
+     Ida e volta de um pedido: cada .etapa acende na ordem e mostra o texto
+     do caminho escolhido (data-200 ou data-404 no .st). Dois botões
+     ([data-pedido-play="200"|"404"]); no fim, a telinha [data-pedido-tela]
+     mostra a página ou o erro. Ver um dos dois libera. Mesma lógica do
+     leilão; com menos movimento, o resultado aparece direto. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'pedido') return;
+    var bloco = p.querySelector('[data-pedido]') || p;
+    var botoes = [].slice.call(bloco.querySelectorAll('[data-pedido-play]'));
+    var etapas = [].slice.call(bloco.querySelectorAll('.etapa'));
+    var telas = [].slice.call(bloco.querySelectorAll('[data-tela]'));
+    var timers = [];
+    function tela(qual){ telas.forEach(function(t){ t.hidden = t.getAttribute('data-tela') !== qual; }); }
+    function acende(e, codigo){
+      e.classList.add('foi');
+      var st = e.querySelector('.st');
+      if(st) st.textContent = st.getAttribute('data-' + codigo) || '';
+    }
+    function roda(codigo){
+      timers.forEach(clearTimeout); timers = [];
+      bloco.classList.remove('ok', 'erro');
+      etapas.forEach(function(e){ e.classList.remove('foi'); var st = e.querySelector('.st'); if(st) st.textContent = ''; });
+      tela('vazia');
+      function fim(){
+        bloco.classList.add(codigo === '200' ? 'ok' : 'erro');
+        tela(codigo);
+        botoes.forEach(function(b){ b.disabled = false; });
+        /* no celular a resposta fica abaixo da dobra: traz pra vista */
+        var caixa = bloco.querySelector("[data-pedido-tela]");
+        if(caixa && caixa.scrollIntoView) caixa.scrollIntoView({ block: "nearest", behavior: reduzMovimento ? "auto" : "smooth" });
+        libera(p);
+      }
+      if(reduzMovimento){ etapas.forEach(function(e){ acende(e, codigo); }); fim(); return; }
+      botoes.forEach(function(b){ b.disabled = true; });
+      etapas.forEach(function(e, i){ timers.push(setTimeout(function(){ acende(e, codigo); }, 200 + i * 550)); });
+      timers.push(setTimeout(fim, 200 + etapas.length * 550));
+    }
+    botoes.forEach(function(b){
+      b.addEventListener('click', function(){ roda(b.getAttribute('data-pedido-play')); });
+    });
+  });
+
+  /* ---------- a próxima palavra (sala 5) ----------
+     Uma frase com lacuna ([data-palpite-texto]) e rodadas de três palavras
+     com barrinha de chance (.chance[data-palavra][data-nivel]). Na primeira
+     rodada a pessoa toca e completa a frase. O botão [data-palpite-ia]
+     mostra "como a IA faria": a cada rodada marca a palavra de
+     data-escolha e junta na frase. Texto fixo na marcação: sem IA de
+     verdade, sem rede. Tocar numa palavra ou ver a IA libera. */
+  passos.forEach(function(p){
+    if(tipo(p) !== 'palpite') return;
+    var bloco = p.querySelector('[data-palpite]') || p;
+    var texto = bloco.querySelector('[data-palpite-texto]');
+    var rodadas = [].slice.call(bloco.querySelectorAll('[data-rodada]'));
+    var botaoIA = bloco.querySelector('[data-palpite-ia]');
+    var done = bloco.querySelector('.done');
+    if(!texto || !rodadas.length) return;
+    var vazio = texto.getAttribute('data-vazio') || '';
+    var timers = [];
+    function limpa(){
+      timers.forEach(clearTimeout); timers = [];
+      rodadas.forEach(function(r, i){
+        r.hidden = i > 0;
+        r.querySelectorAll('.chance').forEach(function(c){ c.classList.remove('escolhida'); c.setAttribute('aria-pressed', 'false'); });
+      });
+      texto.textContent = vazio;
+      texto.classList.remove('cheia');
+      if(done) done.classList.remove('show');
+    }
+    function marca(r, palavra){
+      r.querySelectorAll('.chance').forEach(function(c){
+        var on = c.getAttribute('data-palavra') === palavra;
+        c.classList.toggle('escolhida', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    /* a pessoa completa a frase na primeira rodada */
+    rodadas[0].querySelectorAll('.chance').forEach(function(c){
+      c.setAttribute('aria-pressed', 'false');
+      c.addEventListener('click', function(){
+        limpa();
+        marca(rodadas[0], c.getAttribute('data-palavra'));
+        texto.textContent = c.getAttribute('data-palavra') + '.';
+        texto.classList.add('cheia');
+        libera(p);
+      });
+    });
+    if(botaoIA){
+      botaoIA.addEventListener('click', function(){
+        limpa();
+        var palavras = [];
+        function passo(i){
+          var r = rodadas[i];
+          r.hidden = false;
+          var palavra = r.getAttribute('data-escolha');
+          marca(r, palavra);
+          palavras.push(palavra);
+          var ultima = i === rodadas.length - 1;
+          texto.textContent = palavras.join(' ') + (ultima ? '.' : ' ' + vazio);
+          texto.classList.add('cheia');
+          if(ultima){
+            if(done) done.classList.add('show');
+            botaoIA.disabled = false;
+            botaoIA.textContent = botaoIA.getAttribute('data-repetir') || botaoIA.textContent;
+            libera(p);
+          }
+        }
+        if(reduzMovimento){ rodadas.forEach(function(r, i){ passo(i); }); return; }
+        botaoIA.disabled = true;
+        rodadas.forEach(function(r, i){ timers.push(setTimeout(function(){ passo(i); }, 350 + i * 1100)); });
+      });
+    }
   });
 
   /* ---------- medidor de senha ----------

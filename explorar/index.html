@@ -153,8 +153,8 @@
   .constel .cl{fill:none;stroke:var(--amarelo);stroke-opacity:.35;stroke-width:1;stroke-dasharray:800;stroke-dashoffset:800;animation:traca 1.6s var(--ease) 1.3s forwards}
   .constel .mono{color:var(--agua-saturada);display:block;margin-bottom:.3rem}
   .constel p{color:var(--texto-soft);font-size:.95rem;max-width:56ch}
-  /* constelação de cada sala (lupa da 02, escudo da 03): estrelas apagadas no
-     desenho, cada bloco concluído acende uma */
+  /* constelação de cada sala (lupa da 02, escudo da 03, engrenagem da 04, robô
+     da 05): estrelas apagadas no desenho, cada bloco concluído acende uma */
   .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
   .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
   .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
@@ -347,7 +347,7 @@
          Sala é o conjunto grande (.module, data-mod = número da sala); bloco é
          a unidade dentro dela (<article class="room">). Cada bloco tem data-id
          (o mesmo id que a página do bloco grava no localStorage: s1..s9 na
-         sala 01, s2b1..s2b6 na sala 02) e data-mod (a sala a que pertence).
+         sala 01, s2b1..s2b6 na sala 02, e assim por diante até s5b8) e data-mod (a sala a que pertence).
          O href do card aponta pro arquivo final em /explorar/<slug>.html.
 
          Bloco ainda não escrito fica com a classe "soon": o card não abre, o
@@ -632,6 +632,197 @@
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
     </div>
+
+    <!-- ===== sala 04 ===== -->
+    <div class="module" id="sala-04" data-mod="4">
+      <div class="mhead"><span class="mn">sala 04 //</span><h3>Como se constrói</h3></div>
+      <p class="intro-sala">Como um computador funciona, e o que é IP, DNS, API e servidor.</p>
+      <div class="didatic">
+        <span>nível: <b>começando</b></span>
+        <span>pré-requisito: <b>salas 01 a 03</b></span>
+        <span>tempo total: <b>~51 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- a engrenagem: uma estrela por bloco da sala 04 (data-lupa = data-id), nos 8 dentes -->
+      <div class="lupa" data-lupa-mod="4" aria-live="polite">
+        <svg viewBox="0 0 140 120" role="img" aria-label="Constelação da engrenagem: uma estrela por bloco da sala 04">
+          <polygon class="aro" points="70,28 92.6,37.4 102,60 92.6,82.6 70,92 47.4,82.6 38,60 47.4,37.4"/>
+          <circle class="aro" cx="70" cy="60" r="12"/>
+          <line class="aro" x1="70" y1="28" x2="70" y2="16"/>
+          <line class="aro" x1="92.6" y1="37.4" x2="101.1" y2="28.9"/>
+          <line class="aro" x1="102" y1="60" x2="114" y2="60"/>
+          <line class="aro" x1="92.6" y1="82.6" x2="101.1" y2="91.1"/>
+          <line class="aro" x1="70" y1="92" x2="70" y2="104"/>
+          <line class="aro" x1="47.4" y1="82.6" x2="38.9" y2="91.1"/>
+          <line class="aro" x1="38" y1="60" x2="26" y2="60"/>
+          <line class="aro" x1="47.4" y1="37.4" x2="38.9" y2="28.9"/>
+          <g transform="translate(70 16)"><path class="ls" data-lupa="s4b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(101.1 28.9)"><path class="ls" data-lupa="s4b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(114 60)"><path class="ls" data-lupa="s4b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(101.1 91.1)"><path class="ls" data-lupa="s4b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 104)"><path class="ls" data-lupa="s4b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38.9 91.1)"><path class="ls" data-lupa="s4b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(26 60)"><path class="ls" data-lupa="s4b7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38.9 28.9)"><path class="ls" data-lupa="s4b8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 04 completa · 8 de 8 luzes acesas">// a engrenagem acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Agora você sabe de que peças as coisas são feitas.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s4b1" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/como-um-computador-funciona.html"><div class="top"><span class="rn">01</span><span class="tag">O cozinheiro obediente</span></div>
+          <h4>Como um computador funciona</h4>
+          <p class="dek">O computador mais potente do mundo não sabe fazer nada sozinho. Ele só segue receitas, com uma obediência que nenhum cozinheiro teria.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b2" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/ip-e-dns.html"><div class="top"><span class="rn">02</span><span class="tag">O endereço de verdade</span></div>
+          <h4>IP e DNS: a agenda de contatos da internet</h4>
+          <p class="dek">Você digita um nome de site. Mas computador não procura nome, procura número. Alguém faz essa tradução em milésimos de segundo.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b3" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/o-que-acontece-ao-abrir-um-site.html"><div class="top"><span class="rn">03</span><span class="tag">O pedido e a resposta</span></div>
+          <h4>O que acontece quando você abre um site</h4>
+          <p class="dek">Abrir um site é fazer um pedido. Do outro lado, um computador recebe, prepara e devolve. Às vezes devolve "não achei".</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b4" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/api.html"><div class="top"><span class="rn">04</span><span class="tag">O balcão</span></div>
+          <h4>API: quando um programa pede ajuda a outro</h4>
+          <p class="dek">O app de delivery mostra o mapa do Google, cobra pelo Pix do seu banco e te deixa entrar com o Facebook. Ele não fez nada disso sozinho.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b5" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/servidor-e-vps.html"><div class="top"><span class="rn">05</span><span class="tag">O computador alugado</span></div>
+          <h4>Servidor e VPS: onde as coisas ficam no ar</h4>
+          <p class="dek">Na sala 1, você descobriu que a nuvem é o computador de outra pessoa. Agora, o outro lado: como alugar um desses pra colocar a sua coisa no ar.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b6" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/banco-de-dados.html"><div class="top"><span class="rn">06</span><span class="tag">A planilha que nunca dorme</span></div>
+          <h4>Banco de dados: onde os apps guardam tudo</h4>
+          <p class="dek">Seu histórico de pedidos, seus contatos, seu saldo. Cada app guarda isso numa espécie de planilha gigante, que nunca fecha.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b7" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/pecas-dos-outros.html"><div class="top"><span class="rn">07</span><span class="tag">As peças dos outros</span></div>
+          <h4>Ninguém constrói do zero, e isso tem um preço</h4>
+          <p class="dek">O app que você usa foi montado com milhares de peças prontas, escritas por gente que nem trabalha na empresa. Quase sempre isso é ótimo. Às vezes, uma peça vem envenenada.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s4b8" data-mod="4"><span class="dot"></span>
+        <a class="card" href="/explorar/automacao.html"><div class="top"><span class="rn">08</span><span class="tag">A receita que roda sozinha</span></div>
+          <h4>Automação: "quando isso acontecer, faça aquilo"</h4>
+          <p class="dek">Você não precisa saber programar pra montar uma receita que roda sozinha. Precisa saber dizer, com clareza, quando ela começa e o que ela faz.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
+
+    <!-- ===== sala 05 ===== -->
+    <div class="module" id="sala-05" data-mod="5">
+      <div class="mhead"><span class="mn">sala 05 //</span><h3>IA</h3></div>
+      <p class="intro-sala">O que a IA faz bem, onde ela chuta, e o que você nunca devia mandar pra ela.</p>
+      <div class="didatic">
+        <span>nível: <b>começando</b></span>
+        <span>pré-requisito: <b>salas 01 a 04</b></span>
+        <span>tempo total: <b>~55 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- o rosto de robô: uma estrela por bloco da sala 05 (data-lupa = data-id):
+           antena, quatro cantos, dois olhos e a boca -->
+      <div class="lupa" data-lupa-mod="5" aria-live="polite">
+        <svg viewBox="0 0 140 120" role="img" aria-label="Constelação do robô: uma estrela por bloco da sala 05">
+          <polygon class="aro" points="38,42 102,42 102,96 38,96"/>
+          <line class="aro" x1="70" y1="42" x2="70" y2="20"/>
+          <line class="aro" x1="56" y1="62" x2="84" y2="62"/>
+          <polyline class="aro" points="54,80 70,84 86,80"/>
+          <g transform="translate(70 20)"><path class="ls" data-lupa="s5b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38 42)"><path class="ls" data-lupa="s5b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(102 42)"><path class="ls" data-lupa="s5b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(102 96)"><path class="ls" data-lupa="s5b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(38 96)"><path class="ls" data-lupa="s5b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(56 62)"><path class="ls" data-lupa="s5b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(84 62)"><path class="ls" data-lupa="s5b7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 84)"><path class="ls" data-lupa="s5b8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 05 completa · 8 de 8 luzes acesas">// o robô acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Agora você sabe o que a IA é, e o que ela não é.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s5b1" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/ia-e-palpite.html"><div class="top"><span class="rn">01</span><span class="tag">O palpite</span></div>
+          <h4>IA não é mágica, é palpite bem informado</h4>
+          <p class="dek">Ela escreve, responde e parece entender. Por dentro, está fazendo uma coisa muito mais simples, repetida bilhões de vezes.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b2" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/as-muitas-ias.html"><div class="top"><span class="rn">02</span><span class="tag">As muitas IAs</span></div>
+          <h4>IA não é uma coisa só</h4>
+          <p class="dek">O filtro de spam, o reconhecimento de rosto do celular, o feed do Instagram e o chat que escreve texto. Tudo isso já foi chamado de IA.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b3" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/linha-do-tempo-da-ia.html"><div class="top"><span class="rn">03</span><span class="tag">A linha do tempo</span></div>
+          <h4>De onde a IA veio, e por que o hype é agora</h4>
+          <p class="dek">Parece que a IA surgiu em 2022. A ideia tem mais de 80 anos.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b4" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/ia-inventa.html"><div class="top"><span class="rn">04</span><span class="tag">A invenção convicta</span></div>
+          <h4>Quando a IA inventa, com toda a certeza</h4>
+          <p class="dek">Ela não hesita, não gagueja e não diz "acho". Por isso, quando inventa, a invenção parece fato.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b5" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/o-que-voce-digita.html"><div class="top"><span class="rn">05</span><span class="tag">O que você digita</span></div>
+          <h4>O que a IA faz com o que você conta pra ela</h4>
+          <p class="dek">A conversa parece um diário. Mas ela acontece no computador de uma empresa, e pode ser guardada, lida e usada pra treinar.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b6" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/ia-nao-e-terapeuta.html"><div class="top"><span class="rn">06</span><span class="tag">Não é terapeuta</span></div>
+          <h4>IA como desabafo: onde ajuda e onde não</h4>
+          <p class="dek">Ela está acordada às três da manhã, não julga e responde sempre. Por isso muita gente desabafa com ela. Vale saber o que ela é, e o que não é.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b7" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/permissao-total.html"><div class="top"><span class="rn">07</span><span class="tag">A chave da casa</span></div>
+          <h4>Dar permissão total pra uma IA</h4>
+          <p class="dek">A IA nova não só conversa: ela lê seu e-mail, mexe na sua agenda, compra por você. Isso é útil. E muda a pergunta de "o que ela responde?" pra "o que ela pode fazer?".</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s5b8" data-mod="5"><span class="dot"></span>
+        <a class="card" href="/explorar/a-ferramenta-e-a-autoria.html"><div class="top"><span class="rn">08</span><span class="tag">A ferramenta e a autoria</span></div>
+          <h4>Como usar a IA a seu favor</h4>
+          <p class="dek">Depois de tudo isso, a pergunta não é se usar. É como usar sem perder o que é seu.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
   </section>
 
   <!-- ============ REFLEXÕES ============ -->
@@ -813,7 +1004,7 @@
     });
     /* sala 01 completa: constelação */
     if(constel)constel.classList.toggle('hidden',!(mn[1]&&m[1]===mn[1]));
-    /* constelação de cada sala (lupa da 02, escudo da 03): uma estrela por bloco */
+    /* constelação de cada sala (da 02 à 05): uma estrela por bloco */
     lupas.forEach(lupa=>{
       const k=lupa.dataset.lupaMod;
       lupa.querySelectorAll('[data-lupa]').forEach(e=>e.classList.toggle('on',!!lidos[e.dataset.lupa]));

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>API: quando um programa pede ajuda a outro | fab[IA]na</title>
+<meta name="description" content="O app de delivery mostra o mapa do Google, cobra pelo Pix do seu banco e te deixa entrar com o Facebook. Ele não fez nada disso sozinho.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/explorar/api.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="API: quando um programa pede ajuda a outro">
+<meta property="og:description" content="O app de delivery mostra o mapa do Google, cobra pelo Pix do seu banco e te deixa entrar com o Facebook. Ele não fez nada disso sozinho.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/explorar/api.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 4 DA TRILHA (como se constrói), BLOCO 4 (o balcão). 12 passos.
+  Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s4b4" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s4b4">
+
+<header class="topo">
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <div class="mono">// trilha · sala 4 · bloco 4</div>
+    <h1>API: quando um programa pede ajuda a outro</h1>
+    <p class="dek">O app de delivery mostra o mapa do Google, cobra pelo Pix do seu banco e te deixa entrar com o Facebook. Ele não fez nada disso sozinho.</p>
+    <div class="meta">7 min · nível começando · o balcão</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>No bloco passado, o seu aparelho pedia páginas a um servidor. Agora, programas pedindo coisas a outros programas. É assim que quase todo aplicativo moderno é construído: juntando serviços que já existem.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>Pensa num balcão de atendimento. Você não entra na cozinha do restaurante: você vai ao balcão, faz o pedido do jeito que o cardápio permite e recebe o que pediu. A API é esse balcão, só que entre programas. Ela diz o que pode ser pedido, como pedir, e o que volta.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">O app de delivery mostra o mapa do Google na tela. Como isso acontece?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>O app copiou o mapa inteiro pra dentro dele</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>O app pede o mapa ao Google pelo balcão do Google, a API</button>
+    </div>
+    <div class="exp" data-quando="certo">Isso. O app pede, o Google entrega o pedaço de mapa necessário, e o app mostra.</div>
+    <div class="exp" data-quando="errado">Copiar o mapa do mundo seria impossível. O app pede ao Google pelo balcão dele.</div>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Exemplos que você usa sem perceber: o Pix entre apps de bancos diferentes, o "entrar com Google" da sala 2, a previsão do tempo no celular, o frete calculado na loja, o bot que responde no WhatsApp de uma empresa. Em todos, um programa pede, pelo balcão, uma coisa que outro sabe fazer.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Por que todo mundo não faz tudo sozinho?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Porque seria caro, lento e pior. Uma loja pequena não precisa construir um sistema de pagamento nem um mapa: usa os balcões de quem já faz isso bem. É o que permite que uma pessoa sozinha construa hoje um serviço que dez anos atrás precisaria de uma equipe grande.</p></div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>O balcão também tem regra de quem pode pedir. Normalmente, quem pede precisa de uma chave de acesso, uma espécie de senha do programa. Com ela, o balcão sabe quem está pedindo e o que pode entregar. Se essa chave vaza, alguém de fora consegue pedir em nome do dono.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Veja quais programas têm chave do seu balcão. Na sua conta Google: myaccount.google.com, Segurança, e procure "Suas conexões com apps e serviços de terceiros". Cada item da lista é um app que pode pedir coisas da sua conta pelo balcão do Google. Remova os que você não usa mais.</p>
+    <button class="btn secundario" data-feito>Revisei quem pede pelo meu balcão.</button>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="decisao">
+    <p class="q">Um aplicativo de joguinho pede, ao entrar com Google, acesso pra "ler, enviar e apagar seus e-mails".</p>
+    <div class="opts">
+      <button class="opt" data-opt="a"><span class="k">A</span>Aceito, todo app pede isso</button>
+      <button class="opt" data-opt="b"><span class="k">B</span>Cancelo e entro de outro jeito, ou desisto do app</button>
+      <button class="opt" data-opt="c"><span class="k">C</span>Aceito e depois removo</button>
+    </div>
+    <div class="outcome bad" data-out="a">Não pede. Um jogo não precisa dos seus e-mails. Esse acesso deixaria o app pedir, pelo balcão, tudo que está na sua caixa.</div>
+    <div class="outcome good" data-out="b">Isso. Permissão tem que combinar com a função, a mesma regra da lanterna da sala 1.</div>
+    <div class="outcome bad" data-out="c">Entre aceitar e remover, ele já pode ter copiado o que quis.</div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>Na empresa, API é o que permite conectar o que já existe sem trocar tudo: o formulário do site que cai direto na planilha, o pedido do WhatsApp que vai pro sistema de agendamento, a nota fiscal que sai sozinha depois do pagamento. Antes de comprar um sistema novo, vale perguntar se os que você já usa têm balcão pra conversar entre si.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">O que é uma API, em uma frase?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">Um aplicativo de celular</button>
+      <button class="opt" data-correct="1">Um balcão combinado onde um programa pede coisas a outro</button>
+      <button class="opt" data-correct="0">Um tipo de vírus</button>
+      <button class="opt" data-correct="0">A senha do Wi-Fi</button>
+    </div>
+    <div class="exp">A API diz o que pode ser pedido, como pedir e o que volta. É o jeito de programas trabalharem juntos.</div>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Luz acesa. Agora você vê os balcões.</h2>
+    <p class="fica">// quase todo app é feito de pedidos a outros programas. A API é o balcão, e a chave dela precisa ser bem guardada.</p>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
+    <button class="btn primario" data-avancar>começar</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/explorar/servidor-e-vps.html"><span>próximo bloco: Servidor e VPS: onde as coisas ficam no ar</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

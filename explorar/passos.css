@@ -280,6 +280,61 @@ code{font-family:'JetBrains Mono',monospace;font-size:.92em;color:var(--agua-sua
 /* pista longa dentro do balão: alinhada com o texto, não centralizada */
 .golpe .bubble .flag{text-align:left}
 
+/* ---------- o pedido (sala 4): ida e volta até o servidor ---------- */
+.pedido .botoes{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.1rem}
+/* botões de ação das peças: mais presentes que o secundário de rodapé (borda 3:1) */
+.pedido .botoes .btn,.palpite [data-palpite-ia]{color:var(--texto-claro);border-color:#75757b}
+.pedido .botoes .btn:hover,.palpite [data-palpite-ia]:hover{border-color:var(--agua-suave)}
+.rota{list-style:none;display:flex;flex-direction:column;gap:.45rem;counter-reset:etapa}
+.etapa{display:grid;grid-template-columns:1.6rem 1fr;column-gap:.6rem;align-items:baseline;background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:8px;padding:.6rem .8rem;opacity:.5;transition:opacity .3s var(--ease),border-color .3s var(--ease)}
+.etapa::before{counter-increment:etapa;content:counter(etapa);grid-row:1 / span 2;font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--texto-dim)}
+.etapa .quem{font-weight:600;font-size:.95rem}
+.etapa .st{grid-column:2;font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--texto-dim);min-height:1.1em;overflow-wrap:anywhere}
+.etapa.foi{opacity:1;border-color:var(--agua-saturada)}
+.etapa.foi::before,.etapa.foi .st{color:var(--agua-saturada)}
+.pedido.erro .etapa.foi:nth-child(n+3){border-color:var(--erro)}
+.pedido.erro .etapa.foi:nth-child(n+3)::before,.pedido.erro .etapa.foi:nth-child(n+3) .st{color:#f2b79a}
+.pedido .tela{margin-top:1rem;border:1px solid var(--chumbo-carvao);border-radius:12px;padding:1rem 1.05rem;min-height:7.5rem;display:flex;flex-direction:column;justify-content:center;background:var(--chumbo-elevado)}
+.pedido .tela > div{display:flex;flex-direction:column;gap:.45rem}
+.pedido .tela .vazia{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--texto-dim);text-align:center}
+.pedido .tela .mono{font-size:.68rem;letter-spacing:.06em}
+.pedido .tela .pagina .mono{color:var(--agua-saturada)}
+.pedido .tela .pagina b{font-family:'Fraunces',serif;font-weight:420;font-size:1.15rem}
+.pedido .tela .pagina i{display:block;height:6px;border-radius:6px;background:var(--chumbo-carvao)}
+.pedido .tela .pagina i.curta{width:60%}
+.pedido .tela .erro .mono{color:#f2b79a}
+.pedido .tela .erro p{font-size:.9rem;color:var(--texto-soft)}
+.pedido.ok .tela{border-color:var(--agua-saturada)}
+.pedido.erro .tela{border-color:var(--erro)}
+.pedido .tela [hidden]{display:none}
+
+/* ---------- a próxima palavra (sala 5) ---------- */
+.palpite .frase{font-family:'Fraunces',serif;font-size:1.25rem;line-height:1.4;margin-bottom:1.1rem}
+.palpite .lacuna{color:var(--texto-dim)}
+.palpite .lacuna.cheia{color:var(--agua-suave)}
+.rodadas{display:flex;flex-direction:column;gap:.9rem;margin-bottom:1.1rem}
+.rodada{display:flex;flex-direction:column;gap:.45rem}
+.rodada[hidden]{display:none}
+.rodada + .rodada{border-top:1px dashed var(--chumbo-carvao);padding-top:.9rem}
+.chance{display:grid;grid-template-columns:5.2rem 1fr;gap:.2rem .8rem;align-items:center;min-height:52px;text-align:left;background:var(--chumbo-elevado);border:1px solid var(--chumbo-carvao);border-radius:8px;color:var(--texto-claro);font:inherit;padding:.5rem .8rem;cursor:pointer;transition:border-color .25s var(--ease)}
+.chance:disabled{cursor:default;color:var(--texto-soft)}
+.chance:not(:disabled):hover{border-color:var(--agua-suave)}
+.chance:focus-visible{outline:2px solid var(--agua-suave);outline-offset:2px}
+.chance .pal{font-weight:600;grid-row:1 / span 2}
+.chance .bar{height:6px;border-radius:6px;background:var(--chumbo-carvao);overflow:hidden}
+.chance .bar i{display:block;height:100%;border-radius:6px;background:var(--roxo-vibrante)}
+.chance[data-nivel="alta"] .bar i{width:78%}
+.chance[data-nivel="media"] .bar i{width:19%}
+.chance[data-nivel="baixa"] .bar i{width:3%}
+.chance .niv{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.04em;color:var(--texto-dim)}
+.chance.escolhida{border-color:var(--agua-saturada);color:var(--texto-claro)}
+.chance.escolhida .bar i{background:var(--agua-saturada)}
+
+/* ---------- sala 5: aviso de exercício e texto escondido no e-mail ---------- */
+.aviso-exercicio{font-size:.86rem;color:var(--texto-soft);border:1px dashed #75757b;border-radius:8px;padding:.55rem .8rem;margin:-.2rem 0 1rem}
+.golpe .invisivel{color:rgba(240,237,229,.32);font-size:.86rem}
+.golpe .invisivel .flag{border-bottom-color:rgba(155,214,209,.5)}
+
 /* ---------- medidor de senha ---------- */
 .compare{margin:.2rem 0 1.1rem 1.1rem;color:var(--texto-soft);font-size:.96rem}
 .compare li{margin:.2rem 0}
@@ -354,7 +409,7 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
   }
   .passo[data-tipo="texto"]{font-size:1.28rem}
   .opt,.passo[data-tipo="revelar"] .body,.golpe .phone,.url{background:var(--chumbo-profundo)}
-  .golpe .ficha,.site,.navegador,.post,.visita,.lance,.luz-item,.medidor{background:var(--chumbo-profundo)}
+  .golpe .ficha,.site,.navegador,.post,.visita,.lance,.luz-item,.medidor,.etapa,.pedido .tela,.chance{background:var(--chumbo-profundo)}
   .medidor input{background:var(--chumbo-elevado)}
   .cracha{background:var(--chumbo-elevado)}
   .rodape .in{max-width:var(--leitura);margin:0 auto;width:100%}
@@ -363,5 +418,5 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
 /* ---------- quem prefere menos movimento ---------- */
 @media (prefers-reduced-motion:reduce){
   .passo.entra,.passo.entra-volta,.estrela.ignite,.peca .chega{animation:none}
-  .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post,.medidor .regua i{transition:none}
+  .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post,.medidor .regua i,.etapa,.chance{transition:none}
 }
