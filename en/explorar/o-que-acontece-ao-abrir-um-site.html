@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>What happens when you open a website | fab[IA]na</title>
+<meta name="description" content="Opening a website is placing an order. On the other side, a computer receives it, prepares it and sends it back. Sometimes it sends back &quot;not found&quot;.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="What happens when you open a website">
+<meta property="og:description" content="Opening a website is placing an order. On the other side, a computer receives it, prepares it and sends it back. Sometimes it sends back &quot;not found&quot;.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 4 DA TRILHA (how things are built), BLOCO 3 (the order and the reply). 12 passos.
+  Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s4b3" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s4b3">
+
+<header class="topo">
+  <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/o-que-acontece-ao-abrir-um-site.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-acontece-ao-abrir-um-site.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <div class="mono">// trail · room 4 · block 3</div>
+    <h1>What happens when you open a website</h1>
+    <p class="dek">Opening a website is placing an order. On the other side, a computer receives it, prepares it and sends it back. Sometimes it sends back "not found".</p>
+    <div class="meta">6 min · beginner level · the order and the reply</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>Once DNS has found the address, your device sends an order to the website's computer. That computer on the other side has a name: server. It serves the pages. Your device, the one asking, is the client.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>Think of a restaurant. You, the customer, give your order to the waiter. The kitchen, the server, prepares the dish and sends it back. On the internet, the order and the reply follow an agreement with an acronym for a name: HTTP. It's the same one in the "https" at the start of links, the one with the padlock from room 1.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="pedido">
+    <p class="q">Tap "open the page" and follow along: the order leaves the phone, goes through DNS, reaches the server, the server replies, and the page appears. Then tap "open a page that doesn't exist" and watch the reply come back with the number 404.</p>
+    <div class="pedido peca" data-pedido>
+      <div class="botoes">
+        <button class="btn secundario" data-pedido-play="200">open the page</button>
+        <button class="btn secundario" data-pedido-play="404">open a page that doesn't exist</button>
+      </div>
+      <ol class="rota">
+        <li class="etapa"><span class="quem">your phone</span><span class="st" data-200="asks for: fabianamoratelli.com.br/en/explorar" data-404="asks for: fabianamoratelli.com.br/page-that-does-not-exist"></span></li>
+        <li class="etapa"><span class="quem">DNS</span><span class="st" data-200="translates the name into the server's address" data-404="translates the name into the server's address"></span></li>
+        <li class="etapa"><span class="quem">server</span><span class="st" data-200="receives the order and finds the page" data-404="receives the order, looks and doesn't find it"></span></li>
+        <li class="etapa"><span class="quem">reply</span><span class="st" data-200="200 · it worked, here you go" data-404="404 · I couldn't find that page"></span></li>
+        <li class="etapa"><span class="quem">your phone</span><span class="st" data-200="the page appears" data-404="the error message appears"></span></li>
+      </ol>
+      <div class="tela" data-pedido-tela aria-live="polite">
+        <div class="vazia" data-tela="vazia">the screen is blank</div>
+        <div class="pagina" data-tela="200" hidden><span class="mono">200</span><b>A trail for understanding.</b><i></i><i></i><i class="curta"></i></div>
+        <div class="erro" data-tela="404" hidden><span class="mono">404</span><b>Page not found.</b><p>The server replied. What doesn't exist is the page.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Every reply comes with a number that says how it went. 200 means "it worked, here you go". 404 is "I couldn't find that page". And 500 is the kitchen letting you know something went wrong in there. You've seen 404 around: now you know it's the server saying that dish isn't on the menu.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">You open a link and see "Error 404". What happened?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>Your internet went down</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>The server replied, but the page you asked for doesn't exist anymore, or the address is wrong</button>
+    </div>
+    <div class="exp" data-quando="certo">Right. If the server replied 404, the connection worked. What doesn't exist is the page.</div>
+    <div class="exp" data-quando="errado">If your internet had gone down, no reply would have come at all. 404 is the server replying that the page doesn't exist.</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>A page doesn't arrive in a single order. To put the screen together, the device sends dozens of orders: the text, each image, the styling, the ads, the third-party badges from room 2. Each order is a round trip. That's why a page packed with stuff takes longer.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Why do some websites open fast and others take a while?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>It depends on how much the page asks for, how far away the server is and how busy it is. Remember room 1, when the message went the long way through another city? A server on the other side of the world replies more slowly. That's why big websites spread copies around many places, to be close to whoever is asking.</p></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>See a 404 on purpose. Open any website you know and, at the end of the address, add a made-up word, like "/page-that-does-not-exist". Many websites have a funny 404 page: see what this one looks like.</p>
+    <button class="btn secundario" data-feito>I saw a 404 live.</button>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>At a business, a 404 is a lost customer. An old link shared on Instagram that leads to a page that no longer exists, a menu that moved to another address, a button that goes nowhere. It's worth reviewing the links you share and, if you move a page, setting up a redirect from the old address to the new one.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Which number means the order went through?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">404</button>
+      <button class="opt" data-correct="0">500</button>
+      <button class="opt" data-correct="1">200</button>
+      <button class="opt" data-correct="0">0</button>
+    </div>
+    <div class="exp">200 is the "here you go". The other two say something went wrong: 404, page not found, and 500, a problem on the server.</div>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Light on. Now you can see the order and the reply.</h2>
+    <p class="fica">// opening a website is sending orders to a server. It replies with the page, or with a number saying what went wrong.</p>
+    <div class="fontes">
+      <span class="mono">// sources</span>
+      <ul>
+        <li>HTTP status codes, IETF RFC 9110</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ back one step</button>
+    <button class="btn primario" data-avancar>start</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/en/explorar/api.html"><span>next block: API: when one program asks another for help</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/en/explorar/">back to the trail</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -9,6 +9,9 @@
 <title>fab[IA]na · Automação que devolve tempo | Agentes de IA</title>
 <meta name="description" content="Diagnóstico, segurança digital, automação e sistemas sob medida pra pessoas e pequenas empresas. Trilha gratuita pra entender tecnologia no seu ritmo.">
 <link rel="canonical" href="https://www.fabianamoratelli.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="fab[IA]na · Automação que devolve tempo">
@@ -787,6 +790,17 @@
     h1{max-width:none}
     h2{margin-bottom:1.5rem}
   }
+
+/* botão de idioma PT · EN, no fim do menu: mono, pequeno e neutro (sem amarelo nem dourado).
+     O idioma atual fica claro, o outro fica no cinza dos demais itens. */
+  nav ul li.idioma{display:flex;align-items:center;gap:.4rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.07em;color:var(--texto-dim)}
+  nav ul li.idioma a{font-family:inherit;font-size:inherit;font-weight:400;letter-spacing:inherit;color:var(--texto-soft)}
+  nav ul li.idioma a[aria-current="true"],nav ul li.idioma a:hover{color:var(--texto-claro)}
+  @media (max-width:720px){
+    nav ul.mobile-open li.idioma{gap:.7rem;font-size:1rem}
+    nav ul.mobile-open li.idioma a{font-family:'JetBrains Mono',monospace;font-size:1rem;color:var(--texto-soft);padding:.6rem .4rem}
+    nav ul.mobile-open li.idioma a[aria-current="true"]{color:var(--texto-claro)}
+  }
 </style>
 </head>
 <body>
@@ -812,6 +826,7 @@
     <li><a href="#processo">Processo</a></li>
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#conversar">Conversar</a></li>
+    <li class="idioma" data-idioma><a href="/" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/" lang="en" hreflang="en" aria-label="Read in English">EN</a></li>
   </ul>
   <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </nav>
@@ -1814,6 +1829,14 @@ if(!reduced){
     el.appendChild(s);
   }
 })();
+</script>
+<script>
+/* botão de idioma: leva a âncora atual junto (/#servicos <-> /en/#servicos) */
+document.querySelectorAll('[data-idioma] a').forEach(function(a){
+  a.addEventListener('click', function(){
+    if(location.hash) a.href = a.getAttribute('href').split('#')[0] + location.hash;
+  });
+});
 </script>
 </body>
 </html>

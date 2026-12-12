@@ -46,6 +46,39 @@
 (function(){
   'use strict';
 
+  /* ---------- idioma ----------
+     Os textos que o script escreve na tela ficam aqui, por idioma. Quem
+     escolhe é o lang do <html>: "en" nas páginas de /en/, português no
+     resto. O progresso (localStorage) é o mesmo nos dois. */
+  var TXT = {
+    pt: {
+      passo: 'passo {i} de {n}', comecar: 'começar', avancar: 'avançar',
+      lugar: '1 lugar', lugares: '{n} lugares',
+      parei: '✓ parei', subiu: 'Subiu: {tema}.',
+      tempos: ['menos de um segundo', 'alguns segundos', 'alguns minutos', 'algumas horas', 'alguns dias', 'alguns meses', 'alguns anos', 'séculos', 'milhares de anos ou mais'],
+      digite: 'digite pra ver', caractere: '1 caractere', caracteres: '{n} caracteres',
+      comum: 'Está na lista das senhas mais usadas: é das primeiras que um golpista tenta.',
+      curta: 'Tem menos de 15 caracteres, o mínimo que o NIST pede quando a senha é a única proteção.',
+      voz: '{n} caracteres, pra adivinhar: {t}. ',
+      embreve: 'em breve'
+    },
+    en: {
+      passo: 'step {i} of {n}', comecar: 'start', avancar: 'next',
+      lugar: '1 place', lugares: '{n} places',
+      parei: '✓ stopped', subiu: 'Moved up: {tema}.',
+      tempos: ['less than a second', 'a few seconds', 'a few minutes', 'a few hours', 'a few days', 'a few months', 'a few years', 'centuries', 'thousands of years or more'],
+      digite: 'type to see', caractere: '1 character', caracteres: '{n} characters',
+      comum: "It's on the list of most-used passwords: it's one of the first a scammer tries.",
+      curta: 'It has fewer than 15 characters, the minimum NIST asks for when the password is the only protection.',
+      voz: '{n} characters, to guess: {t}. ',
+      embreve: 'coming soon'
+    }
+  };
+  var L = TXT[(document.documentElement.lang || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'pt'];
+  function diz(molde, dados){
+    return molde.replace(/\{(\w+)\}/g, function(m, k){ return dados[k]; });
+  }
+
   /* com JS ligado, o CSS esconde tudo que não é o passo ativo.
      Sem JS, a sala aparece inteira, empilhada, e ainda se lê. */
   document.documentElement.classList.add('js');
@@ -94,7 +127,7 @@
     if(barraFill) barraFill.style.width = pct + '%';
     if(barra){
       barra.setAttribute('aria-valuenow', i + 1);
-      barra.setAttribute('aria-valuetext', 'passo ' + (i + 1) + ' de ' + n);
+      barra.setAttribute('aria-valuetext', diz(L.passo, {i: i + 1, n: n}));
     }
     if(contagem) contagem.textContent = (i + 1) + ' / ' + n;
 
@@ -103,7 +136,7 @@
     avancar.hidden = ultimo;
     if(voltar) voltar.hidden = (i === 0) || ultimo;
     if(fim) fim.hidden = !ultimo;
-    avancar.textContent = p.getAttribute('data-rotulo') || (t === 'entrada' ? 'começar' : 'avançar');
+    avancar.textContent = p.getAttribute('data-rotulo') || (t === 'entrada' ? L.comecar : L.avancar);
     pintaAvancar();
 
     /* leitor de tela e teclado começam no passo, não perdidos na página */
@@ -290,7 +323,7 @@
     var conta = bloco.querySelector('[data-catraca-conta]');
     var done = bloco.querySelector('.done');
     var visitados = [];
-    function lugares(n){ return n === 1 ? '1 lugar' : n + ' lugares'; }
+    function lugares(n){ return n === 1 ? L.lugar : diz(L.lugares, {n: n}); }
     sites.forEach(function(b){
       b.setAttribute('aria-pressed', 'false');
       b.addEventListener('click', function(){
@@ -395,10 +428,10 @@
         if(escolhidos.indexOf(tema) >= 0 || escolhidos.length >= MAX) return;
         escolhidos.push(tema);
         b.setAttribute('aria-pressed', 'true');
-        b.textContent = '✓ parei';
+        b.textContent = L.parei;
         post.classList.add('subiu');
         reordena();
-        var molde = bloco.getAttribute('data-linha') || 'Subiu: {tema}.';
+        var molde = bloco.getAttribute('data-linha') || L.subiu;
         escreve(molde.split('{tema}').join(nome(tema)));
         if(escolhidos.length >= MAX){
           lista.querySelectorAll('[data-parei][aria-pressed="false"]').forEach(function(x){ x.disabled = true; });
@@ -655,7 +688,9 @@
     '654321 102030 112233 121212 123321 senha senha123 senha1234 mudar mudar123 admin '+
     'administrador qwerty abc123 abcd1234 password iloveyou teamo amor deus jesus brasil '+
     'flamengo corinthians palmeiras saopaulo gremio internacional vasco cruzeiro santos '+
-    'batata familia welcome qwe123 asdfgh 1q2w3e4r q1w2e3r4 a1b2c3d4 102030405060').split(' ');
+    'batata familia welcome qwe123 asdfgh 1q2w3e4r q1w2e3r4 a1b2c3d4 102030405060 '+
+    /* as mais comuns em inglês */
+    'password1 letmein monkey dragon football baseball sunshine princess admin123').split(' ');
   function bitsDaSenha(s){
     var info = {bits: 0, comum: false};
     if(!s) return info;
@@ -687,15 +722,16 @@
   }
   function faixa(bits){
     var seg = Math.pow(2, bits) / 1e4, ano = 31557600;
-    if(seg < 1) return 'menos de um segundo';
-    if(seg < 60) return 'alguns segundos';
-    if(seg < 3600) return 'alguns minutos';
-    if(seg < 86400) return 'algumas horas';
-    if(seg < 30 * 86400) return 'alguns dias';
-    if(seg < ano) return 'alguns meses';
-    if(seg < 100 * ano) return 'alguns anos';
-    if(seg < 10000 * ano) return 'séculos';
-    return 'milhares de anos ou mais';
+    var T = L.tempos;
+    if(seg < 1) return T[0];
+    if(seg < 60) return T[1];
+    if(seg < 3600) return T[2];
+    if(seg < 86400) return T[3];
+    if(seg < 30 * 86400) return T[4];
+    if(seg < ano) return T[5];
+    if(seg < 100 * ano) return T[6];
+    if(seg < 10000 * ano) return T[7];
+    return T[8];
   }
   passos.forEach(function(p){
     if(tipo(p) !== 'medidor') return;
@@ -711,20 +747,20 @@
       var s = campo.value;
       var n = [].slice.call(s).length;
       var r = bitsDaSenha(s);
-      var t = n ? faixa(r.bits) : 'digite pra ver';
-      if(tam) tam.textContent = n === 1 ? '1 caractere' : n + ' caracteres';
+      var t = n ? faixa(r.bits) : L.digite;
+      if(tam) tam.textContent = n === 1 ? L.caractere : diz(L.caracteres, {n: n});
       if(tempo) tempo.textContent = t;
       if(barraM){
         barraM.style.width = (n ? Math.max(4, Math.min(100, r.bits / 70 * 100)) : 0) + '%';
         barraM.className = r.bits < 30 ? 'fraca' : (r.bits < 50 ? 'media' : 'forte');
       }
       var msgs = [];
-      if(r.comum) msgs.push('Está na lista das senhas mais usadas: é das primeiras que um golpista tenta.');
-      if(n && n < 15) msgs.push('Tem menos de 15 caracteres, o mínimo que o NIST pede quando a senha é a única proteção.');
+      if(r.comum) msgs.push(L.comum);
+      if(n && n < 15) msgs.push(L.curta);
       if(aviso){ aviso.hidden = !msgs.length; aviso.textContent = msgs.join(' '); }
       /* leitor de tela: fala o resultado quando a pessoa para de digitar */
       clearTimeout(espera);
-      if(voz) espera = setTimeout(function(){ voz.textContent = n ? (n + ' caracteres, pra adivinhar: ' + t + '. ' + msgs.join(' ')) : ''; }, 700);
+      if(voz) espera = setTimeout(function(){ voz.textContent = n ? (diz(L.voz, {n: n, t: t}) + msgs.join(' ')) : ''; }, 700);
     }
     campo.addEventListener('input', mede);
     p.querySelectorAll('[data-exemplo]').forEach(function(b){
@@ -778,7 +814,7 @@
       prox.setAttribute('aria-disabled', 'true');
       prox.removeAttribute('href');
       var tag = prox.querySelector('.tag');
-      if(tag) tag.textContent = 'em breve';
+      if(tag) tag.textContent = L.embreve;
     }).catch(function(){});
   }
 

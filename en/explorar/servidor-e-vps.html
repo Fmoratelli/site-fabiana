@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Servers and VPS: where things stay online | fab[IA]na</title>
+<meta name="description" content="In room 1, you found out the cloud is someone else's computer. Now the other side: how to rent one of those to put your own thing online.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Servers and VPS: where things stay online">
+<meta property="og:description" content="In room 1, you found out the cloud is someone else's computer. Now the other side: how to rent one of those to put your own thing online.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 4 DA TRILHA (how things are built), BLOCO 5 (the rented computer). 12 passos.
+  Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s4b5" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s4b5">
+
+<header class="topo">
+  <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/servidor-e-vps.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/servidor-e-vps.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <div class="mono">// trail · room 4 · block 5</div>
+    <h1>Servers and VPS: where things stay online</h1>
+    <p class="dek">In room 1, you found out the cloud is someone else's computer. Now the other side: how to rent one of those to put your own thing online.</p>
+    <div class="meta">6 min · beginner level · the rented computer</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>Every website, every bot and every app has to be running on some computer that's always on and connected to the internet. It can't be your laptop, which you close at night. That's why servers exist: computers built to stay on all the time, in buildings full of them, the data centers.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>You don't have to buy one. You can rent it. A VPS, short for virtual private server, is a slice of a big computer, rented by the month, that works as if it were a computer all your own. You install whatever you want and it stays online.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>A real example, from right here: fab[IA]na's WhatsApp bots run on a VPS, a rented server, switched on 24 hours a day. It's a computer that answers messages while I sleep.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Why doesn't a WhatsApp bot run on the laptop of whoever built it?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>Because a laptop can't run a bot</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>Because it needs to stay on and connected all the time, and a laptop shuts down, travels, loses internet</button>
+    </div>
+    <div class="exp" data-quando="certo">Right. A server exists to stay on all the time. The laptop is for you.</div>
+    <div class="exp" data-quando="errado">It can, actually, but it shuts down when you close the lid. A server exists to stay on all the time.</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Is renting a server different from using Google Drive's cloud?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>It's the same world, seen from different spots. On Google Drive, you're a tenant of a ready-made service: you only store files. On a VPS, you rent the computer and decide what runs on it. More freedom, and more responsibility: updating, backing up and protecting it becomes your job.</p></div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>And here the earlier rooms come back. A server that's online is a door for the robot from room 3 to test. It needs updates, a strong password, a second lock and backup. A forgotten server, without care, is a common way into company break-ins.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Find out where a website lives. Search Google for "who is hosting" followed by the name of a website you use. Lots of free services show which server company it's on. Notice how a few names show up a lot.</p>
+    <button class="btn secundario" data-feito>I found out where a website lives.</button>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="decisao">
+    <p class="q">A small shop wants to put a booking system online.</p>
+    <div class="opts">
+      <button class="opt" data-opt="a"><span class="k">A</span>It installs it on the computer at the counter and leaves it on</button>
+      <button class="opt" data-opt="b"><span class="k">B</span>It uses a ready-made service or a rented server, with backup and updates up to date</button>
+      <button class="opt" data-opt="c"><span class="k">C</span>It asks a nephew to host it on his laptop</button>
+    </div>
+    <div class="outcome bad" data-out="a">It works until the first power cut, Windows update or cleaning day that pulls the plug.</div>
+    <div class="outcome good" data-out="b">Right. It stays online all the time, and looking after it becomes routine, not an emergency.</div>
+    <div class="outcome bad" data-out="c">The shop's system ends up depending on the laptop and on someone's goodwill.</div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>At a business, before "do we need a server?" comes "who's going to look after it?". A ready-made service (like an online spreadsheet or a subscription booking system) looks after it for you. Your own server gives you freedom, but someone needs to update it, back it up and keep an eye on it. It's worth choosing based on the care you can keep up day to day.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">What's a VPS?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">A kind of phone</button>
+      <button class="opt" data-correct="1">A slice of a rented computer, on all the time, where you run whatever you want</button>
+      <button class="opt" data-correct="0">An antivirus</button>
+      <button class="opt" data-correct="0">A public Wi-Fi network</button>
+    </div>
+    <div class="exp">It's the cloud's rented computer, seen from the side of whoever builds.</div>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Light on. You saw the other side of the cloud.</h2>
+    <p class="fica">// to stay online, everything needs a computer that's always on. You can rent one, and looking after it comes with it.</p>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ back one step</button>
+    <button class="btn primario" data-avancar>start</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/en/explorar/banco-de-dados.html"><span>next block: Databases: where apps keep everything</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/en/explorar/">back to the trail</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -53,6 +53,11 @@ button{font:inherit;color:inherit}
   color:var(--texto-soft);text-decoration:none;font-size:1.6rem;line-height:1;border-radius:8px;
 }
 .sair:hover,.sair:focus-visible{color:var(--texto-claro);outline:none;background:var(--chumbo-elevado)}
+/* botão de idioma PT · EN: discreto, ao lado do ×. Neutro, sem amarelo nem dourado */
+.idioma{flex:none;display:flex;align-items:center;gap:.1rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--texto-dim)}
+.idioma a{display:flex;align-items:center;justify-content:center;min-width:28px;height:44px;color:var(--texto-soft);text-decoration:none;border-radius:6px}
+.idioma a[aria-current="true"]{color:var(--texto-claro)}
+.idioma a:hover,.idioma a:focus-visible{color:var(--texto-claro);outline:none;background:var(--chumbo-elevado)}
 .barra{flex:1;height:10px;background:var(--chumbo-carvao);border-radius:10px;overflow:hidden}
 .barra i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--roxo-profundo),var(--roxo-vibrante));transition:width .4s var(--ease)}
 .contagem{flex:none;font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--texto-dim);letter-spacing:.04em;min-width:3.4em;text-align:right}

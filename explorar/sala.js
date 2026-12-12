@@ -201,7 +201,9 @@
     function pinta(feita){
       document.body.classList.toggle('concluida', feita);
       btn.setAttribute('aria-pressed', feita ? 'true' : 'false');
-      btn.textContent = feita ? '✦ bloco concluído' : '✦ concluir bloco';
+      /* texto por idioma, escolhido pelo lang do <html> (português é o padrão) */
+      var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+      btn.textContent = feita ? (en ? '✦ block complete' : '✦ bloco concluído') : (en ? '✦ complete block' : '✦ concluir bloco');
     }
     /* microfeedback: a estrela do fecho pulsa e o botão emite um anel.
        Só no clique que conclui; abrir uma sala já concluída não anima. */
