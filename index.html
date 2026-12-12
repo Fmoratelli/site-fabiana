@@ -408,7 +408,7 @@
   .dot{width:10px;height:10px;border-radius:50%}
   .dot:nth-child(1){background:var(--roxo-profundo)}
   .dot:nth-child(2){background:var(--agua-saturada)}
-  .dot:nth-child(3){background:var(--amarelo);opacity:.7}
+  .dot:nth-child(3){background:var(--amarelo-suave);opacity:.7}
   .term-bar .mono{margin-left:.5rem;color:var(--texto-soft);text-transform:none}
   .sec-intro{color:var(--texto-soft);font-size:1.05rem;max-width:44rem}
 
@@ -664,7 +664,7 @@
      coluna, e o roxo do RANDON quebra o par */
   .traj-hoje    {border-left-color:var(--agua-saturada)}
   .traj-randon  {border-left-color:var(--roxo-vibrante)}
-  .traj-bradesco{border-left-color:var(--amarelo)}
+  .traj-bradesco{border-left-color:var(--amarelo-suave)}
   .traj-2022    {border-left-color:var(--agua-saturada)}
 
   .traj-nome{
@@ -675,7 +675,7 @@
   }
   .traj-hoje     .traj-nome{color:var(--agua-saturada)}
   .traj-randon   .traj-nome{color:var(--roxo-vibrante)}
-  .traj-bradesco .traj-nome{color:var(--amarelo)}
+  .traj-bradesco .traj-nome{color:var(--amarelo-suave)}
   .traj-2022     .traj-nome{color:var(--agua-saturada)}
   /* nota ao lado do título, sem o peso dele */
   .traj-data{
@@ -1237,7 +1237,7 @@ const isMobile = innerWidth < 900;
     {t:'> iniciando fab[IA]na v2', c:''},
     {t:'> carregando: automação, foresight, café', c:'dim'},
     {t:'> pensamento crítico ................. obrigatório', c:''},
-    {t:'> luna.star ✦ ........................ sempre', c:'gold'},
+    {t:'> luna.star <span class="gold">✦</span> ........................ sempre', c:''},
     {t:'> pronto.', c:''}
   ];
   const el = document.getElementById('bootText');
