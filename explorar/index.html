@@ -17,7 +17,7 @@
   :root{
     --chumbo-profundo:#1c1c1f;--chumbo-elevado:#26262a;--chumbo-carvao:#2f2f33;
     --roxo-profundo:#642ba0;--roxo-vibrante:#ae30f2;
-    --agua-saturada:#49c6bc;--agua-suave:#9bd6d1;--amarelo:#f4d54a;
+    --agua-saturada:#49c6bc;--agua-suave:#9bd6d1;--amarelo:#f4d54a;--amarelo-suave:#f4ee7c;
     --texto-claro:#f0ede5;--texto-soft:rgba(240,237,229,.55);--texto-dim:rgba(240,237,229,.32);
     --ease:cubic-bezier(.65,0,.35,1);
   }
@@ -51,9 +51,9 @@
   nav ul{display:flex;gap:2rem;list-style:none}
   nav ul a{color:var(--texto-soft);text-decoration:none;font-size:.9rem;font-weight:500;transition:color .3s var(--ease)}
   nav ul a:hover,nav ul a.here{color:var(--texto-claro)}
-  /* "Explorar": o único item em mono e dourado, o acento do menu (o amarelo é raro na marca, e aqui é de propósito) */
-  nav ul a.explorar{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--amarelo)}
-  nav ul a.explorar:hover{color:#f8e27a}
+  /* "Explorar": o único item em mono e amarelo-suave (#f4ee7c), o acento do menu. Não é o dourado, que é só da estrela */
+  nav ul a.explorar{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--amarelo-suave)}
+  nav ul a.explorar:hover{color:#faf6b4}
   .menu-btn{
     display:none;background:none;border:none;cursor:pointer;padding:.4rem;
     width:38px;height:38px;position:relative;z-index:82;
@@ -79,7 +79,7 @@
       gap:2.5rem;z-index:99;
     }
     nav ul.mobile-open a{font-family:'Fraunces',serif;font-size:1.8rem;color:var(--texto-claro);text-decoration:none}
-    nav ul.mobile-open a.explorar{font-family:'JetBrains Mono',monospace;font-size:1.25rem;color:var(--amarelo)}
+    nav ul.mobile-open a.explorar{font-family:'JetBrains Mono',monospace;font-size:1.25rem;color:var(--amarelo-suave)}
     /* botao hamburguer precisa ficar por cima do proprio menu quando aberto */
     .menu-btn{z-index:100}
   }
@@ -198,7 +198,7 @@
   .cell:hover h4{color:var(--agua-suave)}
   .cell .dek{color:var(--texto-soft);font-size:.9rem}
   .cell .meta{font-family:'JetBrains Mono',monospace;font-size:.64rem;color:var(--texto-dim);letter-spacing:.04em;margin-top:auto}
-  .tag.src{color:var(--amarelo);opacity:.8;border-color:rgba(244,213,74,.3)}
+  .tag.src{color:var(--agua-suave);opacity:.8;border-color:rgba(155,214,209,.3)}
   .tag.news{color:var(--roxo-vibrante);border-color:rgba(174,48,242,.3)}
   /* prévia "em breve": o card mostra o que vem, mas não é link. Sem hover,
      tudo um tom mais apagado, e o mesmo selo tracejado que os blocos usam. */
@@ -257,7 +257,7 @@
   .bv-jeitos li.pronta{border-color:var(--agua-saturada)}
   .bv-jeitos li.pronta .bv-rotulo{color:var(--agua-saturada)}
   .bv-jeitos li.pronta .bv-rotulo em{border:0;background:var(--agua-saturada);color:var(--chumbo-profundo)}
-  .bv-ponto{width:7px;height:7px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 6px rgba(244,213,74,.55);flex:none}
+  .bv-ponto{width:7px;height:7px;border-radius:50%;background:var(--agua-saturada);box-shadow:0 0 6px rgba(73,198,188,.55);flex:none}
   .bv-corpo .bv-fecho{color:var(--texto-claro);font-weight:500;font-size:1.02rem;margin-bottom:.3rem}
   .bv-rodape{flex:none;padding:.9rem 1.4rem;border-top:1px solid var(--chumbo-carvao)}
   .bv-cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;background:var(--agua-saturada);color:var(--chumbo-profundo);border:0;border-radius:8px;font:inherit;font-weight:600;font-size:1rem;cursor:pointer;transition:background-color .25s var(--ease)}
@@ -564,7 +564,7 @@
 
       <article class="room" data-id="s3b2" data-mod="3"><span class="dot"></span>
         <a class="card" href="/explorar/senha-repetida.html"><div class="top"><span class="rn">02</span><span class="tag">A chave mestra</span></div>
-          <h4>Senha: o problema não é ser fraca, é ser repetida</h4>
+          <h4>A senha que você repete em todo lugar</h4>
           <p class="dek">Se você usa a mesma senha em vários lugares, você não tem várias senhas. Tem uma chave que abre tudo.</p></a>
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
@@ -572,7 +572,7 @@
       <article class="room" data-id="s3b3" data-mod="3"><span class="dot"></span>
         <a class="card" href="/explorar/verificacao-em-duas-etapas.html"><div class="top"><span class="rn">03</span><span class="tag">A segunda tranca</span></div>
           <h4>Verificação em duas etapas</h4>
-          <p class="dek">Mesmo que alguém descubra a sua senha, uma segunda tranca impede que ele entre. É o hábito que mais protege, e leva dois minutos.</p></a>
+          <p class="dek">Mesmo que alguém descubra a sua senha, uma segunda tranca impede que ele entre. Leva dois minutos pra ligar e está entre os hábitos que mais protegem.</p></a>
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
 
@@ -600,7 +600,7 @@
       <article class="room" data-id="s3b7" data-mod="3"><span class="dot"></span>
         <a class="card" href="/explorar/voz-clonada.html"><div class="top"><span class="rn">07</span><span class="tag">A voz conhecida</span></div>
           <h4>Voz clonada e vídeo falso</h4>
-          <p class="dek">A voz é da sua mãe. O jeito de falar é dela. Mesmo assim, pode não ser ela.</p></a>
+          <p class="dek">A voz é da sua mãe, o jeito de falar é dela. Mesmo assim, pode não ser ela.</p></a>
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
 
@@ -613,7 +613,7 @@
 
       <article class="room" data-id="s3b9" data-mod="3"><span class="dot"></span>
         <a class="card" href="/explorar/backup.html"><div class="top"><span class="rn">09</span><span class="tag">O cofre fora de casa</span></div>
-          <h4>Backup: a única saída quando tudo falha</h4>
+          <h4>Backup: a cópia que salva quando tudo dá errado</h4>
           <p class="dek">Celular roubado, computador queimado, arquivos sequestrados. Em todos esses casos, quem tem cópia em outro lugar perde um aparelho. Quem não tem, perde as fotos de anos.</p></a>
         <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
@@ -814,7 +814,7 @@
       <article class="room" data-id="s5b8" data-mod="5"><span class="dot"></span>
         <a class="card" href="/explorar/a-ferramenta-e-a-autoria.html"><div class="top"><span class="rn">08</span><span class="tag">A ferramenta e a autoria</span></div>
           <h4>Como usar a IA a seu favor</h4>
-          <p class="dek">Depois de tudo isso, a pergunta não é se usar. É como usar sem perder o que é seu.</p></a>
+          <p class="dek">Depois de tudo isso, sobra a pergunta que interessa: como usar sem perder o que é seu.</p></a>
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
     </div>

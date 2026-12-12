@@ -124,7 +124,7 @@ button{font:inherit;color:inherit}
 
 /* ---------- tarefa (faça agora) ---------- */
 .passo[data-tipo="tarefa"] [data-feito]{margin-top:1.2rem;border-color:var(--agua-saturada);color:var(--texto-claro)}
-.passo[data-tipo="tarefa"] [data-feito]:hover{background:rgba(244,213,74,.08)}
+.passo[data-tipo="tarefa"] [data-feito]:hover{background:rgba(73,198,188,.08)}
 .passo[data-tipo="tarefa"].done [data-feito]{background:var(--agua-saturada);border-color:var(--agua-saturada);color:var(--chumbo-profundo)}
 
 /* ---------- decisão (e aí, o que você faz?) ---------- */
