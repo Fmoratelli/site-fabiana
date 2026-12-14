@@ -59,6 +59,9 @@ button{font:inherit;color:inherit}
 .passo.ativo .ilustra{animation:ilu .6s ease both}
 @keyframes ilu{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.passo.ativo .ilustra{animation:none}}
+/* capa do bloco (no passo de entrada) e desenho dentro da resposta do revelar */
+.ilustra.capa{max-width:320px;margin:0 auto 1.2rem}
+.passo[data-tipo="revelar"] .body .ilustra{max-width:320px;margin:.2rem auto 1rem}
 /* botão de idioma PT · EN: discreto, ao lado do ×. Neutro, sem amarelo nem dourado */
 .idioma{flex:none;display:flex;align-items:center;gap:.1rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--texto-dim)}
 .idioma a{display:flex;align-items:center;justify-content:center;min-width:28px;height:44px;color:var(--texto-soft);text-decoration:none;border-radius:6px}
