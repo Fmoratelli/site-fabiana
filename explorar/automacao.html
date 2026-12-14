@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 8 (a receita que roda sozinha). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 8 (a receita que roda sozinha). 15 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/automacao.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/automacao.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,6 +54,7 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um gatilho, uma mensagem que chegou, dispara três ações em sequência: salvar na planilha, responder e avisar."><rect x="30" y="52" width="70" height="46" rx="8" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1"/><path d="M44 66 L65 80 L86 66" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M108 75 H150" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 75 C162 75 162 40 176 40 M150 75 H176 M150 75 C162 75 162 110 176 110" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 34 L178 40 L170 46" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="27" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">salvar</text><path d="M170 69 L178 75 L170 81" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="62" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="79" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">responder</text><path d="M170 104 L178 110 L170 116" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="97" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="114" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">avisar</text><text x="65" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">gatilho</text><text x="236" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">ações</text></svg>
     <p>Toda automação tem a mesma forma. Um gatilho: "quando chegar uma mensagem", "toda segunda às 9h", "quando alguém preencher o formulário". E ações: "salve na planilha", "mande uma resposta", "me avise". Quando isso acontecer, faça aquilo.</p>
   </section>
 
@@ -81,17 +82,27 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>Nas empresas, ferramentas de automação ligam os balcões de vários serviços: o formulário com a planilha, o WhatsApp com a agenda, o pagamento com a nota fiscal. Os bots de WhatsApp da fab[IA]na são exatamente isso: gatilho (mensagem chegou), ações (consultar agenda, responder, salvar na planilha), rodando no computador alugado do bloco 5.</p>
+    <p>Nas empresas, ferramentas de automação ligam os balcões de vários serviços: o formulário com a planilha, o WhatsApp com a agenda, o pagamento com a nota fiscal.</p>
   </section>
 
   <!-- 8 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Automação e IA são a mesma coisa?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Não, e essa é a diferença que fecha esta sala. Automação é o cozinheiro obediente: faz sempre igual, do mesmo jeito. IA é a que chuta o provável: lê uma mensagem escrita de qualquer jeito e tenta entender. Muitas soluções juntam as duas: a IA entende o que o cliente quis dizer, e a automação faz o passo certo, sempre igual. É o assunto da próxima e última sala.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Os bots de WhatsApp da fab[IA]na são exatamente isso: gatilho (mensagem chegou), ações (consultar agenda, responder, salvar na planilha), rodando no computador alugado do bloco 5.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Automação e IA são a mesma coisa?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Não, e essa é a diferença que fecha esta sala. Automação é o cozinheiro obediente: faz sempre igual. IA é a que chuta o provável: lê uma mensagem escrita de qualquer jeito e tenta entender.</p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Muitas soluções juntam as duas: a IA entende o que o cliente quis dizer, e a automação faz o passo certo, sempre igual. É o assunto da próxima e última sala.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Uma clínica quer automatizar a confirmação de consultas.</p>
     <div class="opts">
@@ -104,13 +115,18 @@
     <div class="outcome bad" data-out="c">A equipe continua perdendo horas com tarefa repetitiva que uma receita simples resolveria.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, a melhor automação começa com uma pergunta simples: "o que a gente faz igual, toda semana, que toma tempo?". Copiar dados de um lugar pro outro, mandar o mesmo lembrete, montar o mesmo relatório. Isso é do robô. Atender quem está com problema, decidir preço, cuidar da relação com o cliente: isso fica com gente.</p>
+    <p>Na empresa, a melhor automação começa com uma pergunta simples: "o que a gente faz igual, toda semana, que toma tempo?". Copiar dados de um lugar pro outro, mandar o mesmo lembrete, montar o mesmo relatório.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>Isso é do robô. Atender quem está com problema, decidir preço, cuidar da relação com o cliente: isso fica com gente.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas tarefas é a melhor candidata a automação?</p>
     <div class="opts">
@@ -122,7 +138,7 @@
     <div class="exp">Repetitivo, previsível e sempre igual: é a cara de uma receita que roda sozinha.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>A sala 4 está iluminada.</h2>

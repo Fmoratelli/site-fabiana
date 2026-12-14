@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 2 (o endereço de verdade). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 2 (o endereço de verdade). 15 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/ip-e-dns.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/ip-e-dns.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -59,7 +59,8 @@
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Por isso existe o DNS, que funciona como a agenda de contatos da internet. Você digita "fabianamoratelli.com.br", o seu aparelho pergunta pra agenda "qual é o número desse nome?", recebe o IP e vai até lá. Tudo isso antes da página começar a aparecer.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um celular pergunta o número de um nome a uma agenda, que responde com o endereço IP, e o celular segue até lá."><rect x="30" y="38" width="44" height="78" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M44 48 H60" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><text x="52" y="84" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="16" fill="#49c6bc">?</text><path d="M84 70 H118 M110 63 L119 70 L110 77" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="128" y="34" width="72" height="86" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 34 V120" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><path d="M150 54 H188 M150 70 H180 M150 86 H188 M150 102 H176" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><path d="M150 70 H180" stroke="#49c6bc" stroke-width="2"/><path d="M210 70 H244 M236 63 L245 70 L236 77" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M256 70 L276 52 L296 70 V100 H256 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="270" y="80" width="12" height="20" rx="2" stroke="#49c6bc" stroke-width="2" fill="none"/><text x="52" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">nome</text><text x="164" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">agenda (dns)</text><text x="276" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">número (ip)</text></svg>
+    <p>Por isso existe uma agenda de contatos da internet. Você digita "fabianamoratelli.com.br", o seu aparelho pergunta "qual é o número desse nome?", recebe o IP e vai até lá, antes da página começar a aparecer. Essa agenda se chama <b>DNS</b>.</p>
   </section>
 
   <!-- 5 -->
@@ -77,32 +78,47 @@
   <section class="passo" data-tipo="revelar">
     <p class="q">Se alguém mexer na agenda, o que acontece?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Você digita o nome certo e vai parar no lugar errado. É como trocar o número de um contato na sua agenda: você liga pro nome de sempre e quem atende é outra pessoa. Golpistas tentam isso, por exemplo invadindo roteadores com senha de fábrica, aquele da sala 3. Mais um motivo pra trocar a senha do roteador.</p></div>
+    <div class="body"><p>Você digita o nome certo e vai parar no lugar errado. É como trocar o número de um contato na sua agenda: você liga pro nome de sempre e quem atende é outra pessoa.</p></div>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>O seu IP também conta algo sobre você: a região aproximada e a operadora de internet. É uma das pistas que entram naquela descrição do leilão, na sala 2. Ele não diz o seu endereço de casa, mas diz mais ou menos onde você está.</p>
+    <p>Golpistas tentam isso, por exemplo invadindo roteadores com senha de fábrica, aquele da sala 3. Mais um motivo pra trocar a senha do roteador.</p>
   </section>
 
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>E o seu IP muda. Em casa, ele é o do roteador, compartilhado por todo mundo no Wi-Fi. Na rua, com 4G ou 5G, é outro, da operadora. Por isso, numa rede, todos os aparelhos parecem vir do mesmo lugar, lembra da cafeteira da sala 2?</p>
+    <p>O seu IP também conta algo sobre você: a região aproximada e a operadora de internet. É uma das pistas do leilão da sala 2. Ele não diz o seu endereço de casa, só mais ou menos onde você está.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>E o seu IP muda. Em casa, ele é o do roteador, compartilhado por todo mundo no Wi-Fi. Na rua, com 4G ou 5G, é outro, da operadora.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Por isso, numa rede, todos os aparelhos parecem vir do mesmo lugar. Lembra da cafeteira da sala 2?</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja o seu endereço. Pesquise no Google "qual é o meu IP". O número que aparece é o endereço com que a internet te vê agora. Depois, desligue o Wi-Fi, use os dados móveis e pesquise de novo: o número muda.</p>
     <button class="btn secundario" data-feito>Vi meu IP mudar.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, o DNS é o que liga o nome do site e do e-mail ao lugar onde eles moram. Quem controla o domínio controla tudo isso. Se o domínio foi registrado no CPF de um ex-funcionário ou de uma agência que sumiu, a empresa pode perder o site e o e-mail de um dia pro outro. Saiba em nome de quem está o seu domínio e quem tem a senha.</p>
+    <p>Na empresa, o DNS é o que liga o nome do site e do e-mail ao lugar onde eles moram. Quem controla o domínio controla tudo isso.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>Se o domínio está no CPF de alguém que já saiu ou de uma agência que sumiu, dá pra perder site e e-mail de um dia pro outro. Saiba em nome de quem ele está e quem tem a senha.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você digitou o nome certo de um site e caiu numa página estranha. Qual pode ser a causa?</p>
     <div class="opts">
@@ -114,7 +130,7 @@
     <div class="exp">Se a tradução do DNS for alterada, o nome certo leva ao lugar errado. Por isso importa proteger o roteador e o domínio.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você sabe como o nome vira endereço.</h2>

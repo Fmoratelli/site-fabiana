@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 4 (o balcão). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 4 (o balcão). 17 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/api.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/api.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Pensa num balcão de atendimento. Você não entra na cozinha do restaurante: você vai ao balcão, faz o pedido do jeito que o cardápio permite e recebe o que pediu. A API é esse balcão, só que entre programas. Ela diz o que pode ser pedido, como pedir, e o que volta.</p>
+    <p>Pensa num balcão de atendimento. Você não entra na cozinha do restaurante: vai ao balcão, faz o pedido do jeito que o cardápio permite e recebe o que pediu.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um aplicativo faz um pedido num balcão, que leva até outro sistema e devolve a resposta, sem que um entre na cozinha do outro."><rect x="24" y="44" width="70" height="60" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><path d="M38 60 H80 M38 74 H70" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><path d="M102 66 H128 M120 59 L129 66 L120 73" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M128 86 H102 M110 79 L101 86 L110 93" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 40 H196 M136 40 V112 M196 40 V112 M130 112 H202" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="148" y="58" width="36" height="30" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M204 66 H222 M214 59 L223 66 L214 73" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 86 H204 M212 79 L203 86 L212 93" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="230" y="36" width="70" height="76" rx="6" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><circle cx="265" cy="64" r="10" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M250 94 H280" stroke="#ae30f2" stroke-width="2" stroke-opacity=".6"/><text x="59" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">seu app</text><text x="166" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">balcão (api)</text><text x="265" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">outro sistema</text></svg>
+    <p>Entre programas, esse balcão diz o que pode ser pedido, como pedir, e o que volta. Ele se chama <b>API</b>.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O app de delivery mostra o mapa do Google na tela. Como isso acontece?</p>
     <div class="opts">
@@ -68,30 +74,45 @@
     <div class="exp" data-quando="errado">Copiar o mapa do mundo seria impossível. O app pede ao Google pelo balcão dele.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>Exemplos que você usa sem perceber: o Pix entre apps de bancos diferentes, o "entrar com Google" da sala 2, a previsão do tempo no celular, o frete calculado na loja, o bot que responde no WhatsApp de uma empresa. Em todos, um programa pede, pelo balcão, uma coisa que outro sabe fazer.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Por que todo mundo não faz tudo sozinho?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Porque seria caro, lento e pior. Uma loja pequena não precisa construir um sistema de pagamento nem um mapa: usa os balcões de quem já faz isso bem. É o que permite que uma pessoa sozinha construa hoje um serviço que dez anos atrás precisaria de uma equipe grande.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Exemplos que você usa sem perceber: o Pix entre apps de bancos diferentes, o "entrar com Google" da sala 2, a previsão do tempo no celular, o frete calculado na loja, o bot que responde no WhatsApp de uma empresa.</p>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>O balcão também tem regra de quem pode pedir. Normalmente, quem pede precisa de uma chave de acesso, uma espécie de senha do programa. Com ela, o balcão sabe quem está pedindo e o que pode entregar. Se essa chave vaza, alguém de fora consegue pedir em nome do dono.</p>
+    <p>Em todos, um programa pede, pelo balcão, uma coisa que outro sabe fazer.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Por que todo mundo não faz tudo sozinho?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Porque seria caro, lento e pior. Uma loja pequena não precisa construir um sistema de pagamento nem um mapa: usa os balcões de quem já faz isso bem.</p></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>É o que permite que uma pessoa sozinha construa hoje um serviço que dez anos atrás precisaria de uma equipe grande.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>O balcão também tem regra de quem pode pedir. Normalmente, quem pede precisa de uma chave de acesso, uma espécie de senha do programa.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>Com ela, o balcão sabe quem está pedindo e o que pode entregar. Se essa chave vaza, alguém de fora consegue pedir em nome do dono.</p>
+  </section>
+
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja quais programas têm chave do seu balcão. Na sua conta Google: myaccount.google.com, Segurança, e procure "Suas conexões com apps e serviços de terceiros". Cada item da lista é um app que pode pedir coisas da sua conta pelo balcão do Google. Remova os que você não usa mais.</p>
     <button class="btn secundario" data-feito>Revisei quem pede pelo meu balcão.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Um aplicativo de joguinho pede, ao entrar com Google, acesso pra "ler, enviar e apagar seus e-mails".</p>
     <div class="opts">
@@ -104,13 +125,18 @@
     <div class="outcome bad" data-out="c">Entre aceitar e remover, ele já pode ter copiado o que quis.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, API é o que permite conectar o que já existe sem trocar tudo: o formulário do site que cai direto na planilha, o pedido do WhatsApp que vai pro sistema de agendamento, a nota fiscal que sai sozinha depois do pagamento. Antes de comprar um sistema novo, vale perguntar se os que você já usa têm balcão pra conversar entre si.</p>
+    <p>Na empresa, a API conecta o que já existe sem trocar tudo: o formulário do site que cai direto na planilha, o pedido do WhatsApp que vai pro sistema de agendamento, a nota fiscal que sai sozinha depois do pagamento.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>Antes de comprar um sistema novo, vale perguntar se os que você já usa têm balcão pra conversar entre si.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que é uma API, em uma frase?</p>
     <div class="opts">
@@ -122,7 +148,7 @@
     <div class="exp">A API diz o que pode ser pedido, como pedir e o que volta. É o jeito de programas trabalharem juntos.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você vê os balcões.</h2>

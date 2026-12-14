@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 1 (o cozinheiro obediente). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 1 (o cozinheiro obediente). 18 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/como-um-computador-funciona.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/como-um-computador-funciona.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,20 +49,31 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Nas salas anteriores, você entendeu o terreno, o que acontece por trás da tela e como se proteger. Agora a gente abre a cozinha: como as coisas que você usa todo dia são construídas. A ideia é saber o que cada peça é e pra que serve, sem precisar aprender a programar.</p>
+    <p>Nas salas anteriores, você entendeu o terreno, o que acontece por trás da tela e como se proteger. Agora a gente abre a cozinha: como as coisas que você usa todo dia são construídas.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Pensa num cozinheiro que segue a receita ao pé da letra. Se a receita diz "coloque 2 ovos", ele coloca 2 ovos. Se a receita esqueceu de dizer "quebre os ovos", ele coloca os ovos inteiros, com casca. Esse é o computador: rápido, incansável e completamente literal.</p>
+    <p>A ideia é saber o que cada peça é e pra que serve, sem precisar aprender a programar.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>A receita se chama programa, ou código. São instruções escritas numa linguagem que o computador entende, passo a passo: se acontecer isso, faça aquilo; repita até terminar; guarde o resultado ali. Um aplicativo é um monte de receitas trabalhando juntas.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma receita que diz &quot;coloque 2 ovos&quot; e, ao lado, uma tigela com dois ovos inteiros, ainda com casca."><rect x="36" y="26" width="86" height="100" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="50" y="54" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">coloque</text><text x="50" y="70" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">2 ovos</text><path d="M50 90 H106 M50 104 H94" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M140 76 H178 M170 69 L179 76 L170 83" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="236" cy="78" rx="13" ry="17" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12"/><ellipse cx="262" cy="80" rx="13" ry="17" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12"/><path d="M200 90 H298 Q294 128 249 128 Q204 128 200 90 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="79" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">receita</text><text x="249" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">ovos com casca</text></svg>
+    <p>Pensa num cozinheiro que segue a receita ao pé da letra. Se a receita diz "coloque 2 ovos", vão 2 ovos. Se ela esqueceu de dizer "quebre os ovos", os ovos vão inteiros, com casca.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Esse é o computador: rápido, incansável e completamente literal.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>A receita se chama programa, ou código. São instruções escritas numa linguagem que o computador entende, passo a passo: se acontecer isso, faça aquilo; repita até terminar; guarde o resultado ali. Um aplicativo é um monte de receitas trabalhando juntas.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Um aplicativo de banco mostrou o saldo errado por causa de um erro no código. Quem errou?</p>
     <div class="opts">
@@ -73,36 +84,57 @@
     <div class="exp" data-quando="errado">O computador não decide nada. Ele seguiu a receita, e o erro estava nela.</div>
   </section>
 
-  <!-- 6 -->
-  <section class="passo" data-tipo="texto">
-    <p>Por baixo de tudo, o computador só entende dois estados: ligado e desligado, que a gente escreve como 1 e 0. Cada um desses é um bit. Letras, fotos, músicas e vídeos são, no fundo, sequências enormes de 1 e 0. A tela que você vê é a tradução disso pra gente.</p>
-  </section>
-
-  <!-- 7 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Se o computador só segue receitas, como a IA parece "pensar"?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Boa pergunta, e ela é a ponte pra última sala da trilha. A IA também roda em computador e também segue instruções. A diferença é que, em vez de uma receita fixa, ela aprendeu padrões a partir de muitos exemplos e chuta a resposta mais provável. Enquanto o cozinheiro obediente segue o passo, a IA aposta no provável. Guarda essa diferença, ela volta na sala 5.</p></div>
-  </section>
-
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>Tem também a diferença entre a máquina e o que roda nela. O hardware é o que dá pra tocar: o processador, a memória, a tela. O software é a receita: o sistema do celular, os aplicativos. Quando você atualiza o celular, como na sala 3, você troca as receitas, não a máquina.</p>
+    <p>Por baixo de tudo, o computador só entende dois estados: ligado e desligado, que a gente escreve como 1 e 0. Cada um desses é um <b>bit</b>.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma fileira de uns e zeros que, traduzida, vira a foto de uma montanha numa tela."><rect x="22" y="42" width="24" height="28" rx="4" stroke="#49c6bc" stroke-opacity="1" stroke-width="2" fill="none"/><text x="34" y="61" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#49c6bc" fill-opacity="1">1</text><rect x="52" y="42" width="24" height="28" rx="4" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none"/><text x="64" y="61" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#f0ede5" fill-opacity="0.45">0</text><rect x="82" y="42" width="24" height="28" rx="4" stroke="#49c6bc" stroke-opacity="1" stroke-width="2" fill="none"/><text x="94" y="61" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#49c6bc" fill-opacity="1">1</text><rect x="112" y="42" width="24" height="28" rx="4" stroke="#49c6bc" stroke-opacity="1" stroke-width="2" fill="none"/><text x="124" y="61" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#49c6bc" fill-opacity="1">1</text><rect x="22" y="78" width="24" height="28" rx="4" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none"/><text x="34" y="97" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#f0ede5" fill-opacity="0.45">0</text><rect x="52" y="78" width="24" height="28" rx="4" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none"/><text x="64" y="97" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#f0ede5" fill-opacity="0.45">0</text><rect x="82" y="78" width="24" height="28" rx="4" stroke="#49c6bc" stroke-opacity="1" stroke-width="2" fill="none"/><text x="94" y="97" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#49c6bc" fill-opacity="1">1</text><rect x="112" y="78" width="24" height="28" rx="4" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none"/><text x="124" y="97" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#f0ede5" fill-opacity="0.45">0</text><path d="M150 76 H186 M178 69 L187 76 L178 83" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="200" y="36" width="96" height="76" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 100 L238 70 L254 86 L266 74 L286 100 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12" stroke-linejoin="round"/><circle cx="276" cy="54" r="6" stroke="#49c6bc" stroke-width="2" fill="none"/><text x="79" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">bits</text><text x="248" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">na tela</text></svg>
+    <p>Letras, fotos, músicas e vídeos são, no fundo, sequências enormes de 1 e 0. A tela que você vê é a tradução disso pra gente.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Se o computador só segue receitas, como a IA parece "pensar"?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Boa pergunta, e ela é a ponte pra última sala da trilha. A IA também roda em computador e segue instruções, mas, em vez de uma receita fixa, ela aprendeu padrões e chuta a resposta mais provável.</p></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>Ela aprendeu esses padrões a partir de muitos exemplos. Enquanto o cozinheiro obediente segue o passo, a IA aposta no provável. Guarda essa diferença, ela volta na sala 5.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>Tem também a diferença entre a máquina e o que roda nela. O que dá pra tocar (o processador, a memória, a tela) é o <b>hardware</b>.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>A receita (o sistema do celular, os aplicativos) é o <b>software</b>. Quando você atualiza o celular, como na sala 3, você troca as receitas, não a máquina.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja a receita principal do seu celular. No iPhone: Ajustes, Geral, Sobre, e procure a versão do iOS. No Android: Configurações, Sobre o telefone, e procure a versão do Android. Esse é o software que coordena todos os outros. Aproveite e confira se ele está atualizado.</p>
     <button class="btn secundario" data-feito>Vi a versão do sistema do meu celular.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, entender que o computador é literal ajuda a pedir as coisas certas. "Quero um sistema que organize meus clientes" é um desejo. "Quero que, quando um cliente novo mandar mensagem, os dados dele entrem numa planilha com data e telefone" é uma receita. Quanto mais clara a receita, mais barato e certeiro fica o que for construído.</p>
+    <p>Na empresa, entender que o computador é literal ajuda a pedir as coisas certas. "Quero um sistema que organize meus clientes" é um desejo.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 16 -->
+  <section class="passo" data-tipo="texto">
+    <p>"Quero que, quando um cliente novo mandar mensagem, os dados dele entrem numa planilha com data e telefone" é uma receita. Quanto mais clara a receita, mais barato e certeiro fica o que for construído.</p>
+  </section>
+
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual frase descreve melhor um computador comum?</p>
     <div class="opts">
@@ -114,7 +146,7 @@
     <div class="exp">O computador comum é o cozinheiro obediente: literal e rápido. Quem aprende padrões é a IA, que é outro jeito de usar o computador.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Você abriu a cozinha.</h2>

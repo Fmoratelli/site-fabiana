@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (how things are built), BLOCO 7 (other people's parts). 12 passos.
+  SALA 4 DA TRILHA (how things are built), BLOCO 7 (other people's parts). 16 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/pecas-dos-outros.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/pecas-dos-outros.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,20 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>In the counter block, you saw programs asking other programs for things. Here it goes even deeper: inside the app itself, much of the code was taken ready-made. These are libraries, packages of code that solve common things, like handling dates, showing a calendar or sending a form.</p>
+    <p>In the counter block, you saw programs asking other programs for things. Here it goes even deeper: inside the app itself, much of the code was taken ready-made.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Many of these parts are open source: anyone can read, use and improve them. It's an enormous shared work, kept up by volunteers and companies all over the world. It's thanks to it that an app can be built in weeks, not years.</p>
+    <p>These are packages of code that solve common things, like handling dates, showing a calendar or sending a form. They're called <b>libraries</b>.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Many of these parts are open source: anyone can read, use and improve them. It's an enormous shared work, kept up by volunteers and companies all over the world. Thanks to it, an app gets built in weeks, not years.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">How is an ordinary app made?</p>
     <div class="opts">
@@ -68,24 +73,35 @@
     <div class="exp" data-quando="errado">Hardly ever. Most of it usually comes from ready-made parts, made by other people.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>The risk is this: if someone breaks into the account of whoever maintains a popular part and slips malicious code into an update, that poisoned part goes into every project that updates. This has a name: a supply chain attack.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Has this really happened?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Several times. In September 2025, a piece of code called Shai-Hulud spread on its own through packages on one of the biggest code libraries in the world, npm. It stole the passwords of the people publishing the packages and used them to inject itself into others. In a few days, hundreds of packages were infected. And the waves kept coming in 2026.</p></div>
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="An app built from several ready-made parts, and one of them arrives through a poisoned update, marked in purple."><rect x="30" y="32" width="150" height="102" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="44" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="88" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="132" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="44" y="86" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="88" y="86" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="132" y="86" width="34" height="30" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".2"/><path d="M276 72 Q240 72 224 92 Q214 104 196 104" stroke="#ae30f2" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M204 98 L195 104 L204 110" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="262" y="52" width="30" height="28" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".12"/><text x="105" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your app</text><text x="105" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">outside parts</text><text x="262" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">poisoned</text><text x="262" y="135" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">update</text></svg>
+    <p>The risk is this: if someone breaks into the account of whoever maintains a popular part and slips malicious code into an update, that poisoned part goes into every project that updates. This has a name: a <b>supply chain attack</b>.</p>
   </section>
 
   <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>There's an irony here: the advice to update, from room 3, still stands. Most updates fix flaws. What changes is that whoever builds needs to look at what they're updating, prefer well-maintained parts and not install parts they don't need. Fewer parts, fewer doors.</p>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Has this really happened?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>Several times. In September 2025, a piece of code called Shai-Hulud spread on its own through packages on npm, one of the biggest code libraries in the world.</p></div>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>It stole the passwords of the people publishing the packages and used them to inject itself into others. In a few days, hundreds of packages were infected. And the waves kept coming in 2026.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>There's an irony here: the advice to update, from room 3, still stands. Most updates fix flaws.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>What changes is that whoever builds needs to look at what they're updating, prefer well-maintained parts and not install parts they don't need. Fewer parts, fewer doors.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">You want a decoration on your website: a pretty animation. There's a ready-made part that does it, but hardly anyone uses it and it hasn't been updated in years.</p>
     <div class="opts">
@@ -98,19 +114,24 @@
     <div class="outcome bad" data-out="c">Each one adds risk and weight, without adding any security.</div>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
-    <p>This is a block for builders, so the task is to look. Open your phone's app store, go to an app you use and find the privacy section or "data collected". Notice how many third-party companies and services show up there: many of them are other people's parts and counters inside the app.</p>
+    <p>Here the task is just to look. Open your phone's app store, go to an app you use and find the privacy section or "data collected". Notice how many third-party companies and services show up there: many of them are other people's parts and counters inside the app.</p>
     <button class="btn secundario" data-feito>I looked at the outside parts of an app.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the question for whoever builds your website or system is: "how many outside parts are you using, and who updates them?". A website built with dozens of forgotten plugins is the house with the most doors on the street. Fewer parts, well-maintained parts and someone in charge of updating make more difference than it seems.</p>
+    <p>At a business, ask whoever builds your website or system: "how many outside parts are you using, and who updates them?". A website with dozens of forgotten plugins is the house with the most doors on the street.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>Fewer parts, well-maintained parts and someone in charge of updating make more difference than it seems.</p>
+  </section>
+
+  <!-- 15 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What's a supply chain attack?</p>
     <div class="opts">
@@ -122,7 +143,7 @@
     <div class="exp">The target isn't you or the company directly: it's the part everyone uses.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. You saw what parts things are made of.</h2>

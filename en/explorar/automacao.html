@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (how things are built), BLOCO 8 (the recipe that runs by itself). 12 passos.
+  SALA 4 DA TRILHA (how things are built), BLOCO 8 (the recipe that runs by itself). 15 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/automacao.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/automacao.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,6 +54,7 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A trigger, a message that arrived, sets off three actions in a row: save to the spreadsheet, reply and notify."><rect x="30" y="52" width="70" height="46" rx="8" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1"/><path d="M44 66 L65 80 L86 66" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M108 75 H150" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 75 C162 75 162 40 176 40 M150 75 H176 M150 75 C162 75 162 110 176 110" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 34 L178 40 L170 46" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="27" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">save</text><path d="M170 69 L178 75 L170 81" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="62" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="79" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">reply</text><path d="M170 104 L178 110 L170 116" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="184" y="97" width="104" height="26" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="114" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill-opacity=".8">notify</text><text x="65" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">trigger</text><text x="236" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">actions</text></svg>
     <p>Every automation has the same shape. A trigger: "when a message arrives", "every Monday at 9am", "when someone fills in the form". And actions: "save it to the spreadsheet", "send a reply", "let me know". When this happens, do that.</p>
   </section>
 
@@ -81,17 +82,27 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>At businesses, automation tools connect the counters of several services: the form with the spreadsheet, WhatsApp with the calendar, the payment with the invoice. fab[IA]na's WhatsApp bots are exactly that: a trigger (a message arrived), actions (check the calendar, reply, save to the spreadsheet), running on the rented computer from block 5.</p>
+    <p>At businesses, automation tools connect the counters of several services: the form with the spreadsheet, WhatsApp with the calendar, the payment with the invoice.</p>
   </section>
 
   <!-- 8 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Are automation and AI the same thing?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>No, and that's the difference that closes this room. Automation is the obedient cook: it does the same thing every time, the same way. AI is the one that guesses what's likely: it reads a message written any old way and tries to understand it. Many solutions combine the two: AI understands what the customer meant, and automation does the right step, the same way every time. That's the subject of the next and last room.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>fab[IA]na's WhatsApp bots are exactly that: a trigger (a message arrived), actions (check the calendar, reply, save to the spreadsheet), running on the rented computer from block 5.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Are automation and AI the same thing?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>No, and that's the difference that closes this room. Automation is the obedient cook: it does the same thing every time. AI is the one that guesses what's likely: it reads a message written any old way and tries to understand it.</p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Many solutions combine the two: AI understands what the customer meant, and automation does the right step, the same way every time. That's the subject of the next and last room.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">A clinic wants to automate appointment confirmations.</p>
     <div class="opts">
@@ -104,13 +115,18 @@
     <div class="outcome bad" data-out="c">The team keeps losing hours on repetitive tasks that a simple recipe would solve.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the best automation starts with a simple question: "what do we do the same way, every week, that eats up time?". Copying data from one place to another, sending the same reminder, putting together the same report. That belongs to the robot. Helping someone with a problem, deciding prices, taking care of the relationship with the customer: that stays with people.</p>
+    <p>At a business, the best automation starts with a simple question: "what do we do the same way, every week, that eats up time?". Copying data from one place to another, sending the same reminder, putting together the same report.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>That belongs to the robot. Helping someone with a problem, deciding prices, taking care of the relationship with the customer: that stays with people.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these tasks is the best candidate for automation?</p>
     <div class="opts">
@@ -122,7 +138,7 @@
     <div class="exp">Repetitive, predictable and always the same: that's what a recipe that runs by itself looks like.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Room 4 is lit up.</h2>

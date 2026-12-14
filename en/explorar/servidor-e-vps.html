@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (how things are built), BLOCO 5 (the rented computer). 12 passos.
+  SALA 4 DA TRILHA (how things are built), BLOCO 5 (the rented computer). 15 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/servidor-e-vps.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/servidor-e-vps.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,20 +49,31 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Every website, every bot and every app has to be running on some computer that's always on and connected to the internet. It can't be your laptop, which you close at night. That's why servers exist: computers built to stay on all the time, in buildings full of them, the data centers.</p>
+    <p>Every website, every bot and every app has to be running on some computer that's always on and connected to the internet. It can't be your laptop, which you close at night.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>You don't have to buy one. You can rent it. A VPS, short for virtual private server, is a slice of a big computer, rented by the month, that works as if it were a computer all your own. You install whatever you want and it stays online.</p>
+    <p>That's why servers exist: computers built to stay on all the time, in buildings full of them, the <b>data centers</b>.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>A real example, from right here: fab[IA]na's WhatsApp bots run on a VPS, a rented server, switched on 24 hours a day. It's a computer that answers messages while I sleep.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A big computer split into drawers, one of them highlighted as the slice rented just for you, with its power light on."><rect x="40" y="24" width="120" height="104" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="50" y="34" width="100" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="138" cy="42" r="2.5" fill="#f0ede5" fill-opacity=".35"/><rect x="50" y="56" width="100" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="138" cy="64" r="2.5" fill="#f0ede5" fill-opacity=".35"/><rect x="50" y="78" width="100" height="16" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><circle cx="138" cy="86" r="3" fill="#49c6bc"/><rect x="50" y="100" width="100" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="138" cy="108" r="2.5" fill="#f0ede5" fill-opacity=".35"/><path d="M166 86 H196" stroke="#49c6bc" stroke-width="2" stroke-dasharray="4 4"/><text x="204" y="90" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your slice</text><circle cx="180" cy="46" r="4" fill="#49c6bc"/><text x="192" y="50" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">always on</text><text x="100" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">big computer</text></svg>
+    <p>You don't have to buy one. You can rent, by the month, a slice of a big computer that works as if it were a computer all your own. You install whatever you want and it stays online.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>That rental is called a <b>VPS</b>, short for virtual private server.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>A real example, from right here: fab[IA]na's WhatsApp bots run on a VPS, a rented server, switched on 24 hours a day. It's a computer that answers messages while I sleep.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Why doesn't a WhatsApp bot run on the laptop of whoever built it?</p>
     <div class="opts">
@@ -73,25 +84,25 @@
     <div class="exp" data-quando="errado">It can, actually, but it shuts down when you close the lid. A server exists to stay on all the time.</div>
   </section>
 
-  <!-- 6 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Is renting a server different from using Google Drive's cloud?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>It's the same world, seen from different spots. On Google Drive, you're a tenant of a ready-made service: you only store files. On a VPS, you rent the computer and decide what runs on it. More freedom, and more responsibility: updating, backing up and protecting it becomes your job.</p></div>
+    <div class="body"><p>It's the same world, seen from different spots. On Google Drive, you use a ready-made service: you only store files. On a VPS, you rent the computer and decide what runs on it. More freedom, and more responsibility: updating, backing up and protecting it becomes your job.</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>And here the earlier rooms come back. A server that's online is a door for the robot from room 3 to test. It needs updates, a strong password, a second lock and backup. A forgotten server, without care, is a common way into company break-ins.</p>
+    <p>The earlier rooms come back here. A server that's online is a door for room 3's robot to test. It needs updates, a strong password, a second lock and backup. A forgotten server is a common way into company break-ins.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="tarefa">
     <p>Find out where a website lives. Search Google for "who is hosting" followed by the name of a website you use. Lots of free services show which server company it's on. Notice how a few names show up a lot.</p>
     <button class="btn secundario" data-feito>I found out where a website lives.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">A small shop wants to put a booking system online.</p>
     <div class="opts">
@@ -104,13 +115,18 @@
     <div class="outcome bad" data-out="c">The shop's system ends up depending on the laptop and on someone's goodwill.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, before "do we need a server?" comes "who's going to look after it?". A ready-made service (like an online spreadsheet or a subscription booking system) looks after it for you. Your own server gives you freedom, but someone needs to update it, back it up and keep an eye on it. It's worth choosing based on the care you can keep up day to day.</p>
+    <p>At a business, before "do we need a server?" comes "who's going to look after it?". A ready-made service (like an online spreadsheet or a subscription booking system) looks after it for you.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>Your own server gives you freedom, but someone needs to update it, back it up and keep an eye on it. It's worth choosing based on the care you can keep up day to day.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What's a VPS?</p>
     <div class="opts">
@@ -122,7 +138,7 @@
     <div class="exp">It's the cloud's rented computer, seen from the side of whoever builds.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. You saw the other side of the cloud.</h2>

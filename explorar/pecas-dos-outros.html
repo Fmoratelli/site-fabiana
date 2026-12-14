@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 7 (as peças dos outros). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 7 (as peças dos outros). 16 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/pecas-dos-outros.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/pecas-dos-outros.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,20 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>No bloco do balcão, você viu programas pedindo coisas a outros. Aqui é ainda mais fundo: dentro do próprio app, boa parte do código foi pega pronta. São bibliotecas, pacotes de código que resolvem coisas comuns, como mexer com datas, mostrar um calendário ou enviar um formulário.</p>
+    <p>No bloco do balcão, você viu programas pedindo coisas a outros. Aqui é ainda mais fundo: dentro do próprio app, boa parte do código foi pega pronta.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Muitas dessas peças são de código aberto: qualquer pessoa pode ler, usar e melhorar. É uma obra coletiva enorme, mantida por voluntários e empresas do mundo todo. É graças a ela que um app pode ser feito em semanas, e não em anos.</p>
+    <p>São pacotes de código que resolvem coisas comuns, como mexer com datas, mostrar um calendário ou enviar um formulário. Eles se chamam <b>bibliotecas</b>.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Muitas dessas peças são de código aberto: qualquer pessoa pode ler, usar e melhorar. É uma obra coletiva enorme, mantida por voluntários e empresas do mundo todo. Graças a ela, um app sai em semanas, e não em anos.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Um app comum é feito como?</p>
     <div class="opts">
@@ -68,24 +73,35 @@
     <div class="exp" data-quando="errado">Quase nunca. A maior parte costuma vir de peças prontas, feitas por outras pessoas.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>O risco é o seguinte: se alguém invade a conta de quem mantém uma peça popular e coloca código malicioso numa atualização, essa peça envenenada entra em todos os projetos que atualizarem. Isso tem nome: ataque à cadeia de suprimentos.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Isso já aconteceu de verdade?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Várias vezes. Em setembro de 2025, um código chamado Shai-Hulud se espalhou sozinho por pacotes de uma das maiores bibliotecas de código do mundo, o npm. Ele roubava as senhas de quem publicava os pacotes e usava pra se injetar em outros. Em poucos dias, centenas de pacotes foram contaminados. E as ondas continuaram em 2026.</p></div>
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um aplicativo montado com várias peças prontas, e uma delas chega por uma atualização envenenada, marcada em roxo."><rect x="30" y="32" width="150" height="102" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="44" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="88" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="132" y="46" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="44" y="86" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="88" y="86" width="34" height="30" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="132" y="86" width="34" height="30" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".2"/><path d="M276 72 Q240 72 224 92 Q214 104 196 104" stroke="#ae30f2" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M204 98 L195 104 L204 110" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="262" y="52" width="30" height="28" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".12"/><text x="105" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">seu app</text><text x="105" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">peças de fora</text><text x="262" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">atualização</text><text x="262" y="135" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">envenenada</text></svg>
+    <p>O risco é o seguinte: se alguém invade a conta de quem mantém uma peça popular e coloca código malicioso numa atualização, essa peça envenenada entra em todos os projetos que atualizarem. Isso tem nome: <b>ataque à cadeia de suprimentos</b>.</p>
   </section>
 
   <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>Tem uma ironia aqui: o conselho de atualizar, da sala 3, continua valendo. A maioria das atualizações corrige falhas. O que muda é que quem constrói precisa olhar o que está atualizando, preferir peças bem mantidas e não instalar peça que não precisa. Menos peças, menos portas.</p>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Isso já aconteceu de verdade?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Várias vezes. Em setembro de 2025, um código chamado Shai-Hulud se espalhou sozinho por pacotes do npm, uma das maiores bibliotecas de código do mundo.</p></div>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>Ele roubava as senhas de quem publicava os pacotes e usava pra se injetar em outros. Em poucos dias, centenas de pacotes foram contaminados. E as ondas continuaram em 2026.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>Tem uma ironia aqui: o conselho de atualizar, da sala 3, continua valendo. A maioria das atualizações corrige falhas.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>O que muda é que quem constrói precisa olhar o que está atualizando, preferir peças bem mantidas e não instalar peça que não precisa. Menos peças, menos portas.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Você quer um enfeite no seu site: uma animação bonita. Existe uma peça pronta que faz isso, mas ela é pouco usada e não é atualizada há anos.</p>
     <div class="opts">
@@ -98,19 +114,24 @@
     <div class="outcome bad" data-out="c">Cada uma soma risco e peso, sem somar segurança.</div>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Esse é um bloco de quem constrói, então a tarefa é de olhar. Abra a loja de apps do seu celular, entre num app que você usa e procure a seção de privacidade ou "dados coletados". Repare em quantas empresas e serviços de terceiros aparecem ali: muitas são peças e balcões dos outros dentro do app.</p>
+    <p>Aqui a tarefa é só olhar. Abra a loja de apps, entre num app que você usa e procure a seção de privacidade ou "dados coletados". Repare em quantas empresas e serviços de terceiros aparecem ali: muitas são peças e balcões dos outros dentro do app.</p>
     <button class="btn secundario" data-feito>Olhei as peças de fora de um app.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, a pergunta pra quem constrói o seu site ou sistema é: "quantas peças de fora você está usando, e quem atualiza?". Site feito com dezenas de plugins esquecidos é a casa com mais portas da rua. Menos peças, peças bem mantidas e alguém responsável por atualizar fazem mais diferença do que parece.</p>
+    <p>Na empresa, a pergunta pra quem constrói o seu site ou sistema é: "quantas peças de fora você está usando, e quem atualiza?". Site feito com dezenas de plugins esquecidos é a casa com mais portas da rua.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>Menos peças, peças bem mantidas e alguém responsável por atualizar fazem mais diferença do que parece.</p>
+  </section>
+
+  <!-- 15 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que é um ataque à cadeia de suprimentos?</p>
     <div class="opts">
@@ -122,7 +143,7 @@
     <div class="exp">O alvo não é você nem a empresa diretamente: é a peça que todo mundo usa.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Você viu de que peças as coisas são feitas.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (how things are built), BLOCO 6 (the spreadsheet that never sleeps). 12 passos.
+  SALA 4 DA TRILHA (how things are built), BLOCO 6 (the spreadsheet that never sleeps). 16 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/banco-de-dados.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/banco-de-dados.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>The easiest way to picture it is a spreadsheet. A customers table, with one row per person and columns for name, phone, e-mail. Another table for orders, linked to the customers one. A real app has dozens of these tables talking to each other.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Two tables side by side, one of customers and one of orders, with a line linking an order to the customer who placed it."><rect x="24" y="40" width="110" height="88" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 58 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 80 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M24 102 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M64 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M100 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><rect x="190" y="40" width="106" height="88" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 58 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 80 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M190 102 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M226 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M262 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><rect x="25" y="81" width="108" height="20" fill="#49c6bc" fill-opacity=".15"/><rect x="191" y="103" width="104" height="24" fill="#49c6bc" fill-opacity=".15"/><path d="M134 91 C162 91 162 115 190 115" stroke="#49c6bc" stroke-width="2" fill="none"/><circle cx="134" cy="91" r="3" fill="#49c6bc"/><circle cx="190" cy="115" r="3" fill="#49c6bc"/><text x="79" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">customers</text><text x="243" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">orders</text></svg>
+    <p>The easiest way to picture it is a spreadsheet. A customers table, with one row per person and columns for name, phone, e-mail. Another table for orders, linked to the customers one.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>A real app has dozens of these tables talking to each other.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">When you open an app and see your old orders, where do they come from?</p>
     <div class="opts">
@@ -68,30 +74,40 @@
     <div class="exp" data-quando="errado">No. If you switch phones, the orders are still there. They're in the company's database.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>That's why a leak happens in one place and hits millions. All the customers' data lives together, in the same giant spreadsheet. If someone gets into the database, they take everyone at once. Those password lists from room 3 were born that way.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">If the company keeps my password, can people who work there read it?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>They shouldn't. The right way is to store the password scrambled in a way that can't be undone: the system only checks whether what you typed produces the same scramble. If a website can e-mail you your old password when you forget it, it's a sign it stores the password in a readable way, and that's a bad sign.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>That's why one leak hits millions. All the customers' data lives together, in the same spreadsheet. Whoever gets into the database takes everyone at once. Those password lists from room 3 were born that way.</p>
   </section>
 
   <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>And a spreadsheet is a database too. Lots of small businesses run entirely on an online spreadsheet: customers, stock, schedule. It works, and works well. It just needs the same care: who has access, backup, and not letting an "anyone with the link can edit" link float around.</p>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">If the company keeps my password, can people who work there read it?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>They shouldn't. The right way is to store the password scrambled in a way that can't be undone: the system only checks whether what you typed produces the same scramble.</p></div>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>If a website can e-mail you your old password when you forget it, it stores the password in a readable way. And that's a bad sign.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>And a spreadsheet is a database too. Lots of small businesses run entirely on an online spreadsheet: customers, stock, schedule. It works, and works well.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>It just needs the same care: who has access, backup, and not letting an "anyone with the link can edit" link float around.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Check who has access to your spreadsheets. In Google Drive, open an important spreadsheet, tap Share and see who has access and whether the link is set to "Anyone with the link". If it's open without needing to be, switch it to "Restricted".</p>
     <button class="btn secundario" data-feito>I checked the sharing on one spreadsheet.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">A website e-mails you your old password when you click "forgot my password".</p>
     <div class="opts">
@@ -104,13 +120,18 @@
     <div class="outcome bad" data-out="c">If that password is repeated, a leak from this site opens other doors.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the customer list is personal data protected by the LGPD, Brasil's data protection law. That means: keeping only what's necessary, knowing who has access, having backup, and not leaving a customer spreadsheet open by link. If it leaks, the business is answerable for it. Organizing the "spreadsheet that never sleeps" is taking care of your customers and of the business itself.</p>
+    <p>At a business, the customer list is personal data protected by the LGPD, Brasil's data protection law. That means: keeping only what's necessary, knowing who has access, having backup, and no customer spreadsheet open by link.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>If it leaks, the business is answerable for it. Organizing the "spreadsheet that never sleeps" is taking care of your customers and of the business itself.</p>
+  </section>
+
+  <!-- 15 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Why does a leak usually hit millions of people at once?</p>
     <div class="opts">
@@ -122,7 +143,7 @@
     <div class="exp">A break-in at the database takes the whole spreadsheet, with every row.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. You saw where apps keep their memory.</h2>

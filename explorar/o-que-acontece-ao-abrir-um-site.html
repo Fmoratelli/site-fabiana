@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 3 (o pedido e a resposta). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 3 (o pedido e a resposta). 17 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-acontece-ao-abrir-um-site.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-acontece-ao-abrir-um-site.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Pensa num restaurante. Você, o cliente, faz o pedido pro garçom. A cozinha, o servidor, prepara e devolve o prato. Na internet, o pedido e a resposta seguem um combinado com nome de sigla: HTTP. É o mesmo do "https" do começo dos links, aquele do cadeado da sala 1.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma pessoa faz um pedido que segue até a cozinha, o servidor, e a resposta volta pelo mesmo caminho."><circle cx="52" cy="52" r="12" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M52 64 V96 M52 74 L36 86 M52 74 L68 86 M52 96 L40 118 M52 96 L64 118" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M90 58 H206 M198 51 L207 58 L198 65" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M206 96 H90 M98 89 L89 96 L98 103" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="222" y="34" width="76" height="86" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 56 H298" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><circle cx="246" cy="45" r="3" fill="#f0ede5" fill-opacity=".5"/><circle cx="260" cy="45" r="3" fill="#f0ede5" fill-opacity=".5"/><path d="M240 92 Q260 74 280 92 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12" stroke-linejoin="round"/><path d="M236 96 H284" stroke="#49c6bc" stroke-width="2"/><text x="148" y="46" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">pedido</text><text x="148" y="120" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">resposta</text><text x="52" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">você</text><text x="260" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">cozinha (servidor)</text></svg>
+    <p>Pensa num restaurante. Você, o cliente, faz o pedido pro garçom. A cozinha, o servidor, prepara e devolve o prato.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Na internet, o pedido e a resposta seguem um combinado, o mesmo do "https" do começo dos links, aquele do cadeado da sala 1. O nome dele é <b>HTTP</b>.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pedido">
     <p class="q">Toque em "abrir a página" e acompanhe: o pedido sai do celular, passa pelo DNS, chega ao servidor, o servidor responde, e a página aparece. Depois, toque em "abrir uma página que não existe" e veja a resposta voltar com o número 404.</p>
     <div class="pedido peca" data-pedido>
@@ -80,12 +86,17 @@
     </div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
-    <p>Toda resposta vem com um número que diz como foi. 200 quer dizer "deu certo, aqui está". 404 é "não achei essa página". E o 500 é a cozinha avisando que deu problema lá dentro. Você já viu o 404 por aí: agora sabe que é o servidor dizendo que o prato não existe no cardápio.</p>
+    <p>Toda resposta vem com um número que diz como foi. 200 quer dizer "deu certo, aqui está". 404 é "não achei essa página". E o 500 é a cozinha avisando que deu problema lá dentro.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>Você já viu o 404 por aí: agora sabe que é o servidor dizendo que o prato não existe no cardápio.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você abre um link e aparece "Erro 404". O que aconteceu?</p>
     <div class="opts">
@@ -96,31 +107,47 @@
     <div class="exp" data-quando="errado">Se a internet tivesse caído, nem resposta viria. O 404 é o servidor respondendo que a página não existe.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>Uma página não chega num pedido só. Pra montar a tela, o aparelho faz dezenas de pedidos: o texto, cada imagem, o estilo, os anúncios, os crachás de terceiros da sala 2. Cada pedido é uma ida e volta. Por isso página cheia de coisa demora.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um celular manda vários pedidos ao mesmo tempo: um pro texto, outros pras imagens e outros pros anúncios de empresas de fora."><rect x="30" y="40" width="48" height="84" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M44 52 H64" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><g stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"><path d="M86 82 L196 36"/><path d="M86 82 L196 62"/><path d="M86 82 L196 88"/></g><g stroke="#ae30f2" stroke-width="2" stroke-opacity=".7" fill="none"><path d="M86 82 L196 114"/><path d="M86 82 L196 138"/></g><rect x="204" y="28" width="28" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="204" y="54" width="28" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="204" y="80" width="28" height="16" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="204" y="106" width="28" height="16" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".12"/><rect x="204" y="130" width="28" height="16" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".12"/><text x="242" y="40" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">texto</text><text x="242" y="79" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">imagens</text><text x="242" y="130" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">anúncios</text><text x="54" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">uma página</text></svg>
+    <p>Uma página não chega num pedido só. Pra montar a tela, o aparelho faz dezenas de pedidos: o texto, cada imagem, o estilo, os anúncios, os crachás de terceiros da sala 2.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Cada pedido é uma ida e volta. Por isso página cheia de coisa demora.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Por que alguns sites abrem rápido e outros demoram?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Depende de quanta coisa a página pede, de quão longe o servidor está e de quão ocupado ele está. Lembra da sala 1, quando a mensagem dava a volta por outra cidade? Um servidor do outro lado do mundo responde mais devagar. Por isso grandes sites espalham cópias em vários lugares, pra ficar perto de quem pede.</p></div>
+    <div class="body"><p>Depende de quanta coisa a página pede, de quão longe o servidor está e de quão ocupado ele está. Um servidor do outro lado do mundo responde mais devagar.</p></div>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>Lembra da sala 1, quando a mensagem dava a volta por outra cidade? É por isso que grandes sites espalham cópias em vários lugares, pra ficar perto de quem pede.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja um 404 de propósito. Abra qualquer site que você conhece e, no fim do endereço, acrescente uma palavra inventada, como "/pagina-que-nao-existe". Muitos sites têm uma página de 404 com humor: veja como é a desse.</p>
     <button class="btn secundario" data-feito>Vi um 404 ao vivo.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, o 404 é cliente perdido. Link antigo divulgado no Instagram que leva a uma página que não existe mais, cardápio que mudou de endereço, botão que não leva a lugar nenhum. Vale revisar os links que você divulga e, se mudar uma página de lugar, deixar um redirecionamento do endereço antigo pro novo.</p>
+    <p>Na empresa, o 404 é cliente perdido: link antigo divulgado no Instagram que leva a uma página que não existe mais, cardápio que mudou de endereço, botão que não leva a lugar nenhum.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>Vale revisar os links que você divulga e, se mudar uma página de lugar, deixar um redirecionamento do endereço antigo pro novo.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual número indica que o pedido deu certo?</p>
     <div class="opts">
@@ -132,7 +159,7 @@
     <div class="exp">200 é o "aqui está". Os outros dois avisam que algo deu errado: 404, página não encontrada, e 500, problema no servidor.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você vê o pedido e a resposta.</h2>

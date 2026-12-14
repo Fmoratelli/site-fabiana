@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (how things are built), BLOCO 4 (the counter). 12 passos.
+  SALA 4 DA TRILHA (how things are built), BLOCO 4 (the counter). 17 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/api.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/api.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Think of a service counter. You don't walk into the restaurant's kitchen: you go to the counter, order the way the menu allows and get what you ordered. An API is that counter, only between programs. It says what can be ordered, how to order it, and what comes back.</p>
+    <p>Think of a service counter. You don't walk into the restaurant's kitchen: you go to the counter, order the way the menu allows and get what you ordered.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="An app places an order at a counter, which passes it to another system and hands back the reply, without either one going into the other's kitchen."><rect x="24" y="44" width="70" height="60" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><path d="M38 60 H80 M38 74 H70" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><path d="M102 66 H128 M120 59 L129 66 L120 73" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M128 86 H102 M110 79 L101 86 L110 93" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 40 H196 M136 40 V112 M196 40 V112 M130 112 H202" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="148" y="58" width="36" height="30" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M204 66 H222 M214 59 L223 66 L214 73" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 86 H204 M212 79 L203 86 L212 93" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="230" y="36" width="70" height="76" rx="6" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><circle cx="265" cy="64" r="10" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M250 94 H280" stroke="#ae30f2" stroke-width="2" stroke-opacity=".6"/><text x="59" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your app</text><text x="166" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">counter (api)</text><text x="265" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">other system</text></svg>
+    <p>Between programs, that counter says what can be ordered, how to order it, and what comes back. It's called an <b>API</b>.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">The delivery app shows a Google map on the screen. How does that happen?</p>
     <div class="opts">
@@ -68,30 +74,45 @@
     <div class="exp" data-quando="errado">Copying the map of the world would be impossible. The app asks Google through its counter.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>Examples you use without noticing: Pix between apps from different banks, the "sign in with Google" from room 2, the weather forecast on your phone, the shipping cost calculated at a shop, the bot that answers on a company's WhatsApp. In all of them, one program asks, through the counter, for something another one knows how to do.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Why doesn't everyone just do everything on their own?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Because it would be expensive, slow and worse. A small shop doesn't need to build a payment system or a map: it uses the counters of people who already do that well. That's what lets one person on their own build a service today that ten years ago would have needed a big team.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Examples you use without noticing: Pix between apps from different banks, the "sign in with Google" from room 2, the weather forecast on your phone, the shipping cost at a shop, the bot that answers on a company's WhatsApp.</p>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>The counter also has rules about who can order. Usually, whoever is asking needs an access key, a kind of password for the program. With it, the counter knows who's asking and what it can hand over. If that key leaks, someone from outside can order in the owner's name.</p>
+    <p>In all of them, one program asks, through the counter, for something another one knows how to do.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Why doesn't everyone just do everything on their own?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>Because it would be expensive, slow and worse. A small shop doesn't need to build a payment system or a map: it uses the counters of people who already do that well.</p></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>That's what lets one person on their own build a service today that ten years ago would have needed a big team.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>The counter also has rules about who can order. Usually, whoever is asking needs an access key, a kind of password for the program.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>With it, the counter knows who's asking and what it can hand over. If that key leaks, someone from outside can order in the owner's name.</p>
+  </section>
+
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
     <p>See which programs have a key to your counter. In your Google account: myaccount.google.com, Security, and look for "Your connections to third-party apps &amp; services". Each item on the list is an app that can ask for things from your account through Google's counter. Remove the ones you don't use anymore.</p>
     <button class="btn secundario" data-feito>I checked who orders through my counter.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">A game app asks, when you sign in with Google, for access to "read, send and delete your e-mails".</p>
     <div class="opts">
@@ -104,13 +125,18 @@
     <div class="outcome bad" data-out="c">Between accepting and removing, it may already have copied whatever it wanted.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, an API is what lets you connect what already exists without replacing everything: the website form that drops straight into the spreadsheet, the WhatsApp order that goes into the booking system, the invoice that goes out on its own after payment. Before buying a new system, it's worth asking whether the ones you already use have counters to talk to each other.</p>
+    <p>At a business, an API connects what already exists without replacing everything: the website form that drops straight into the spreadsheet, the WhatsApp order that goes into the booking system, the invoice that goes out on its own after payment.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>Before buying a new system, it's worth asking whether the ones you already use have counters to talk to each other.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What's an API, in one sentence?</p>
     <div class="opts">
@@ -122,7 +148,7 @@
     <div class="exp">An API says what can be ordered, how to order it and what comes back. It's how programs work together.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now you can see the counters.</h2>

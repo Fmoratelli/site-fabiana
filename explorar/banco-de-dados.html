@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 4 DA TRILHA (como se constrói), BLOCO 6 (a planilha que nunca dorme). 12 passos.
+  SALA 4 DA TRILHA (como se constrói), BLOCO 6 (a planilha que nunca dorme). 16 passos.
   Gerado dos .md de content/sala-4/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/banco-de-dados.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/banco-de-dados.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>O jeito mais fácil de imaginar é uma planilha. Uma tabela de clientes, com uma linha por pessoa e colunas pra nome, telefone, e-mail. Outra tabela de pedidos, ligada à de clientes. Um app de verdade tem dezenas dessas tabelas conversando entre si.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Duas tabelas lado a lado, uma de clientes e outra de pedidos, com uma linha ligando o pedido ao cliente que fez."><rect x="24" y="40" width="110" height="88" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 58 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 80 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M24 102 H134" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M64 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M100 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><rect x="190" y="40" width="106" height="88" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 58 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 80 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M190 102 H296" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M226 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M262 40 V128" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><rect x="25" y="81" width="108" height="20" fill="#49c6bc" fill-opacity=".15"/><rect x="191" y="103" width="104" height="24" fill="#49c6bc" fill-opacity=".15"/><path d="M134 91 C162 91 162 115 190 115" stroke="#49c6bc" stroke-width="2" fill="none"/><circle cx="134" cy="91" r="3" fill="#49c6bc"/><circle cx="190" cy="115" r="3" fill="#49c6bc"/><text x="79" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">clientes</text><text x="243" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">pedidos</text></svg>
+    <p>O jeito mais fácil de imaginar é uma planilha. Uma tabela de clientes, com uma linha por pessoa e colunas pra nome, telefone, e-mail. Outra tabela de pedidos, ligada à de clientes.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Um app de verdade tem dezenas dessas tabelas conversando entre si.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Quando você entra num app e vê seus pedidos antigos, de onde eles vêm?</p>
     <div class="opts">
@@ -68,30 +74,40 @@
     <div class="exp" data-quando="errado">Não. Se você trocar de celular, os pedidos continuam lá. Eles estão no banco de dados da empresa.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>É por isso que vazamento acontece num lugar e atinge milhões. Os dados de todos os clientes moram juntos, na mesma planilha gigante. Se alguém entra no banco de dados, leva todo mundo de uma vez. Aquelas listas de senhas da sala 3 nasceram assim.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Se a empresa guarda minha senha, quem trabalha lá consegue ler?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Não deveria. O jeito certo é guardar a senha embaralhada de um jeito que não dá pra desfazer: o sistema só confere se o que você digitou dá o mesmo embaralhado. Se um site consegue te mandar a sua senha antiga por e-mail quando você esquece, é sinal de que ele guarda a senha de um jeito que dá pra ler, e isso é um mau sinal.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Por isso um vazamento num lugar atinge milhões. Os dados de todos os clientes moram juntos, na mesma planilha. Quem entra no banco de dados leva todo mundo de uma vez. As listas de senhas da sala 3 nasceram assim.</p>
   </section>
 
   <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>E planilha também é banco de dados. Muita empresa pequena roda inteira numa planilha online: clientes, estoque, agenda. Funciona, e muito. Só pede os mesmos cuidados: quem tem acesso, backup, e não deixar o link "qualquer pessoa com o link pode editar" circulando por aí.</p>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Se a empresa guarda minha senha, quem trabalha lá consegue ler?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Não deveria. O jeito certo é guardar a senha embaralhada de um jeito que não dá pra desfazer: o sistema só confere se o que você digitou dá o mesmo embaralhado.</p></div>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>Se um site consegue te mandar a sua senha antiga por e-mail quando você esquece, ele guarda a senha de um jeito que dá pra ler. E isso é um mau sinal.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>E planilha também é banco de dados. Muita empresa pequena roda inteira numa planilha online: clientes, estoque, agenda. Funciona, e muito.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Só pede os mesmos cuidados: quem tem acesso, backup, e não deixar o link "qualquer pessoa com o link pode editar" circulando por aí.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Revise quem acessa suas planilhas. No Google Drive, abra uma planilha importante, toque em Compartilhar e veja quem tem acesso e se o link está como "Qualquer pessoa com o link". Se estiver aberto sem precisar, troque pra "Restrito".</p>
     <button class="btn secundario" data-feito>Revisei o compartilhamento de uma planilha.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Um site te manda, por e-mail, a sua senha antiga quando você clica em "esqueci minha senha".</p>
     <div class="opts">
@@ -104,13 +120,18 @@
     <div class="outcome bad" data-out="c">Se essa senha for repetida, um vazamento desse site abre outras portas.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, o cadastro de clientes é dado pessoal protegido pela LGPD. Isso quer dizer: guardar só o necessário, saber quem acessa, ter backup, e não deixar planilha de clientes aberta por link. Se vazar, a empresa responde por isso. Organizar a "planilha que nunca dorme" é cuidar dos clientes e da própria empresa.</p>
+    <p>Na empresa, o cadastro de clientes é dado pessoal protegido pela LGPD. Isso quer dizer: guardar só o necessário, saber quem acessa, ter backup, e não deixar planilha de clientes aberta por link.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>Se vazar, a empresa responde por isso. Organizar a "planilha que nunca dorme" é cuidar dos clientes e da própria empresa.</p>
+  </section>
+
+  <!-- 15 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Por que um vazamento costuma atingir milhões de pessoas de uma vez?</p>
     <div class="opts">
@@ -122,7 +143,7 @@
     <div class="exp">Uma invasão no banco de dados leva a planilha inteira, com todas as linhas.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Você viu onde os apps guardam a memória.</h2>
