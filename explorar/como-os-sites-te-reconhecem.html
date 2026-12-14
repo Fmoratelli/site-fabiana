@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA (por trás da tela), BLOCO 1 (o crachá). 26 passos.
+  SALA 2 DA TRILHA (por trás da tela), BLOCO 1 (o crachá). 28 passos.
   Gerado de content/sala-2/*.md pelo content/sala-2/gerar-blocos.js (a pasta
   content/ fica fora do git). Pra mudar texto, edite o .md e rode o script de
   novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/como-os-sites-te-reconhecem.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/como-os-sites-te-reconhecem.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="26" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="28" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -145,7 +145,7 @@
 
   <!-- 14 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Abra o navegador que você mais usa no celular. No Chrome: três pontinhos, Configurações, Privacidade e segurança, Cookies de terceiros, e escolha bloquear. No Safari do iPhone: Ajustes, Safari (nas versões novas, Ajustes, Apps, Safari), e confira se "Impedir Rastreamento entre Sites" está ligado. Os crachás dos sites que você visita continuam funcionando, e na maioria deles o login não cai.</p>
+    <p>Abra o navegador que você mais usa no celular. No Chrome: três pontinhos, Configurações, Privacidade e segurança, Cookies de terceiros, e escolha bloquear. No Safari do iPhone: Ajustes, Safari (nas versões novas, Ajustes, Apps, Safari), e ligue "Impedir Rastreamento entre Sites". O login dos sites continua funcionando.</p>
     <button class="btn secundario" data-feito>Bloqueei os crachás de terceiros.</button>
   </section>
 
@@ -164,7 +164,7 @@
   <section class="passo" data-tipo="revelar">
     <p class="q">Alguns aplicativos de e-mail perguntam se você quer "carregar imagens" ou "mostrar conteúdo externo". Por que essa pergunta existe?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Porque carregar a imagem é o que aciona o pixel. Se as imagens não carregam sozinhas, quem mandou fica sem saber se você abriu. Não resolve tudo, mas é a mesma lógica de não mostrar o crachá na catraca.</p></div>
+    <div class="body"><p>Porque carregar a imagem é o que aciona o pixel. Sem carregar, quem mandou não fica sabendo se você abriu. É como não mostrar o crachá na catraca.</p></div>
   </section>
 
   <!-- 18 -->
@@ -182,33 +182,43 @@
   <section class="passo" data-tipo="revelar">
     <p class="q">Quão rara é a impressão digital do seu navegador?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>A EFF, uma organização americana de direitos digitais, mantém um teste chamado Cover Your Tracks (coveryourtracks.eff.org). Ele compara o seu navegador com centenas de milhares de outros testados nos últimos 45 dias. É comum o resultado dizer que o seu é único entre todos eles. Se quiser, abra e teste o seu: leva um minuto e não pede cadastro.</p></div>
+    <div class="body"><p>A EFF, uma organização americana de direitos digitais, tem um teste que compara o seu navegador com centenas de milhares de outros. É comum o resultado dizer que o seu é único entre todos eles.</p></div>
   </section>
 
   <!-- 21 -->
   <section class="passo" data-tipo="texto">
-    <p>E tem um quarto e meio, que é você que entrega: o botão "entrar com Google" ou "entrar com Facebook". Você economiza uma senha, e a plataforma fica sabendo que você usa aquele site.</p>
+    <p>O teste se chama Cover Your Tracks (coveryourtracks.eff.org) e compara com os navegadores testados nos últimos 45 dias. Se quiser, abra e teste o seu: leva um minuto e não pede cadastro.</p>
   </section>
 
   <!-- 22 -->
   <section class="passo" data-tipo="texto">
-    <p>Muita loja também instala no próprio site um pixel da Meta ou do Google. Ele avisa o que você viu e comprou por lá, mesmo sem você clicar em nada.</p>
+    <p>E tem um quarto e meio, que é você que entrega: o botão "entrar com Google" ou "entrar com Facebook". Você economiza uma senha, e a plataforma fica sabendo que você usa aquele site.</p>
   </section>
 
   <!-- 23 -->
+  <section class="passo" data-tipo="texto">
+    <p>Muita loja também instala no próprio site um pixel da Meta ou do Google. Ele avisa o que você viu e comprou por lá, mesmo sem você clicar em nada.</p>
+  </section>
+
+  <!-- 24 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja o que a Meta recebeu sobre você de fora dela. No Instagram ou no Facebook: Central de Contas, Suas informações e permissões, Sua atividade fora das tecnologias da Meta. Olhe a lista de sites e apps que mandaram informação sobre você. Se quiser, desconecte a atividade e desligue as futuras.</p>
     <button class="btn secundario" data-feito>Vi a lista de quem contou sobre mim.</button>
   </section>
 
-  <!-- 24 -->
+  <!-- 25 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Aquele aviso "este site usa cookies" existe por quê? E aceitar tudo é obrigatório?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Por causa da LGPD, a lei brasileira de proteção de dados. A Autoridade Nacional de Proteção de Dados (ANPD) publicou em 2022 um guia sobre cookies: os que não são essenciais, como os de anúncio, não deveriam vir ligados por padrão, e recusar deveria ser tão fácil quanto aceitar. Na prática, muito site ainda esconde o "rejeitar". Procurar por ele é um direito seu.</p></div>
+    <div class="body"><p>Por causa da LGPD, a lei brasileira de proteção de dados. E aceitar tudo não é obrigatório. Na prática, muito site ainda esconde o "rejeitar", e procurar por ele é um direito seu.</p></div>
   </section>
 
-  <!-- 25 -->
+  <!-- 26 -->
+  <section class="passo" data-tipo="texto">
+    <p>Em 2022, a Autoridade Nacional de Proteção de Dados (ANPD) publicou um guia sobre cookies. Os que não são essenciais, como os de anúncio, não deveriam vir ligados por padrão, e recusar deveria ser tão fácil quanto aceitar.</p>
+  </section>
+
+  <!-- 27 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você apagou todos os cookies do celular, entrou de novo numa loja e ela ainda parece saber que é você. O que pode estar acontecendo?</p>
     <div class="opts">
@@ -220,7 +230,7 @@
     <div class="exp">Apagar cookies tira o crachá, mas não muda a impressão digital do navegador nem desconecta o "entrar com". Por isso proteção é camada sobre camada, e cada uma que você liga conta.</div>
   </section>
 
-  <!-- 26 -->
+  <!-- 28 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você sabe como te reconhecem.</h2>

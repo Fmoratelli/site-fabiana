@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA (por trás da tela), BLOCO 1 (o crachá). 26 passos.
+  SALA 2 DA TRILHA (por trás da tela), BLOCO 1 (o crachá). 28 passos.
   Gerado de content/sala-2/*.md pelo content/sala-2/gerar-blocos.js (a pasta
   content/ fica fora do git). Pra mudar texto, edite o .md e rode o script de
   novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/como-os-sites-te-reconhecem.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/como-os-sites-te-reconhecem.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="26" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="28" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -145,7 +145,7 @@
 
   <!-- 14 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Open the browser you use most on your phone. In Chrome: three dots, Settings, Privacy and security, Third-party cookies, and choose to block them. In Safari on iPhone: Settings, Safari (on newer versions, Settings, Apps, Safari), and check that "Prevent Cross-Site Tracking" is on. The badges from the sites you visit keep working, and on most of them you stay logged in.</p>
+    <p>Open the browser you use most on your phone. In Chrome: three dots, Settings, Privacy and security, Third-party cookies, and choose to block them. In Safari on iPhone: Settings, Safari (on newer versions, Settings, Apps, Safari), and turn on "Prevent Cross-Site Tracking". Your logins keep working.</p>
     <button class="btn secundario" data-feito>I blocked third-party badges.</button>
   </section>
 
@@ -164,7 +164,7 @@
   <section class="passo" data-tipo="revelar">
     <p class="q">Some e-mail apps ask whether you want to "load images" or "show external content". Why does that question exist?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Because loading the image is what triggers the pixel. If images don't load on their own, the sender can't tell whether you opened it. It doesn't solve everything, but it's the same logic as not showing your badge at the turnstile.</p></div>
+    <div class="body"><p>Because loading the image is what triggers the pixel. Without it, the sender can't tell whether you opened the e-mail. It's like not showing your badge at the turnstile.</p></div>
   </section>
 
   <!-- 18 -->
@@ -182,33 +182,43 @@
   <section class="passo" data-tipo="revelar">
     <p class="q">How rare is your browser's fingerprint?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>The EFF, an American digital rights organization, runs a test called Cover Your Tracks (coveryourtracks.eff.org). It compares your browser with hundreds of thousands of others tested in the last 45 days. It's common for the result to say yours is unique among all of them. If you want, open it and test yours: it takes a minute and doesn't ask you to sign up.</p></div>
+    <div class="body"><p>The EFF, an American digital rights organization, has a test that compares your browser with hundreds of thousands of others. It's common for the result to say yours is unique among all of them.</p></div>
   </section>
 
   <!-- 21 -->
   <section class="passo" data-tipo="texto">
-    <p>And there's a fourth and a half, which you hand over yourself: the "sign in with Google" or "sign in with Facebook" button. You save a password, and the platform learns that you use that site.</p>
+    <p>The test is called Cover Your Tracks (coveryourtracks.eff.org) and compares against browsers tested in the last 45 days. If you want, open it and test yours: it takes a minute and doesn't ask you to sign up.</p>
   </section>
 
   <!-- 22 -->
   <section class="passo" data-tipo="texto">
-    <p>Many shops also install a Meta or Google pixel on their own site. It reports what you looked at and bought there, even if you don't click anything.</p>
+    <p>And there's a fourth and a half, which you hand over yourself: the "sign in with Google" or "sign in with Facebook" button. You save a password, and the platform learns that you use that site.</p>
   </section>
 
   <!-- 23 -->
+  <section class="passo" data-tipo="texto">
+    <p>Many shops also install a Meta or Google pixel on their own site. It reports what you looked at and bought there, even if you don't click anything.</p>
+  </section>
+
+  <!-- 24 -->
   <section class="passo" data-tipo="tarefa">
     <p>See what Meta received about you from outside its apps. On Instagram or Facebook: Accounts Center, Your information and permissions, Your activity off Meta technologies. Look at the list of sites and apps that sent information about you. If you want, disconnect that activity and turn off future activity.</p>
     <button class="btn secundario" data-feito>I saw the list of who told on me.</button>
   </section>
 
-  <!-- 24 -->
+  <!-- 25 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Why does that "this site uses cookies" notice exist? And is accepting everything mandatory?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Because of the LGPD, Brasil's data protection law. In 2022, the national data protection authority (ANPD) published a guide on cookies: non-essential ones, like ad cookies, shouldn't be switched on by default, and refusing should be as easy as accepting. In practice, a lot of sites still hide the "reject" button. Looking for it is your right.</p></div>
+    <div class="body"><p>Because of the LGPD, Brasil's data protection law. And accepting everything isn't mandatory. In practice, a lot of sites still hide the "reject" button, and looking for it is your right.</p></div>
   </section>
 
-  <!-- 25 -->
+  <!-- 26 -->
+  <section class="passo" data-tipo="texto">
+    <p>In 2022, the national data protection authority (ANPD) published a guide on cookies. Non-essential ones, like ad cookies, shouldn't be switched on by default, and refusing should be as easy as accepting.</p>
+  </section>
+
+  <!-- 27 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You deleted all the cookies on your phone, went back to a shop and it still seems to know it's you. What could be going on?</p>
     <div class="opts">
@@ -220,7 +230,7 @@
     <div class="exp">Deleting cookies takes away the badge, but it doesn't change your browser's fingerprint or disconnect the "sign in with" button. That's why protection comes in layers, and every one you switch on counts.</div>
   </section>
 
-  <!-- 26 -->
+  <!-- 28 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now you know how they recognize you.</h2>
