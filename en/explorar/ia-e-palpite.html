@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (AI isn't magic), BLOCO 1 (the guess). 12 passos.
+  SALA 5 DA TRILHA (AI isn't magic), BLOCO 1 (the guess). 17 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/ia-e-palpite.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/ia-e-palpite.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,15 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Chat assistants, like ChatGPT and Gemini, are made of a kind of program called a language model. It was trained on an enormous amount of text. From that, it learned which words tend to come after which. And what it does, all the time, is predict the next piece of a word.</p>
+    <p>Chat assistants, like ChatGPT and Gemini, were trained on an enormous amount of text. From that, they learned which words tend to come after which.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>And what they do, all the time, is predict the next piece of a word. This kind of program is called a <b>language model</b>.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="palpite">
     <p class="q">Complete the sentence.</p>
     <div class="palpite peca" data-palpite>
@@ -84,7 +89,7 @@
     </div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What does a language model do, deep down?</p>
     <div class="opts">
@@ -95,36 +100,56 @@
     <div class="exp" data-quando="errado">It looks that way, but no. It predicts, piece by piece, what's most likely to come next.</div>
   </section>
 
-  <!-- 6 -->
-  <section class="passo" data-tipo="texto">
-    <p>That explains why it's so good at writing: it has seen a lot of well-written text. And it explains why it's sometimes wrong with all the confidence in the world: the most likely isn't always the true. A sentence can sound perfectly right and be wrong. That's the subject of block 4.</p>
-  </section>
-
   <!-- 7 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">So it doesn't understand anything?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>That's one of the most open debates in science today, and not even the people who build these models can fully explain what happens inside. What we can say with confidence is: it doesn't understand the way you understand. It has no experience, no body, no consequences. It has patterns. Sometimes that looks a lot like understanding. Sometimes it doesn't.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>That explains why it's so good at writing: it has seen a lot of well-written text. And it explains why it's sometimes wrong with all the confidence in the world.</p>
   </section>
 
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>That's why, more useful than asking whether AI is intelligent is asking what this guess is good for. It's very good for organizing, summarizing, rewriting, suggesting directions. It's bad at deciding on its own what's true or what's right for you.</p>
+    <p>The most likely isn't always the true. A sentence can sound perfectly right and be wrong. That's the subject of block 4.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">So it doesn't understand anything?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>That's one of the most open debates in science today, and not even the people who build these models can fully explain what happens inside.</p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>What we can say with confidence: it doesn't understand the way you understand. It has no experience, no body, no consequences. It has patterns. Sometimes that looks a lot like understanding. Sometimes it doesn't.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>That's why, more useful than asking whether AI is intelligent is asking what this guess is good for.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>It's very good for organizing, summarizing, rewriting, suggesting directions. It's bad at deciding on its own what's true or what's right for you.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>See the guess in action. Open an AI assistant and ask the same question twice, in different conversations. For example: "give me a name idea for a bakery". The answers change: it's the guess choosing among likely options, not a stored answer.</p>
     <button class="btn secundario" data-feito>I saw the guess change.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, understanding that AI is a guess changes how you use it. It's great for drafting a reply to a customer, organizing a list or summarizing a meeting. And it needs someone to check before it goes out: a well-written guess with a wrong price can cost a lot.</p>
+    <p>At a business, understanding that AI is a guess changes how you use it. It's great for drafting a reply to a customer, organizing a list or summarizing a meeting.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>And it needs someone to check before it goes out: a well-written guess with a wrong price can cost a lot.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these tasks fits AI's guess best?</p>
     <div class="opts">
@@ -136,7 +161,7 @@
     <div class="exp">Organizing what you already have is the guess's strong point. Deciding and guaranteeing the truth are still people's work.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now you know what's inside.</h2>

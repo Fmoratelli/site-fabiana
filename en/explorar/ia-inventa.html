@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (AI isn't magic), BLOCO 4 (the confident invention). 12 passos.
+  SALA 5 DA TRILHA (AI isn't magic), BLOCO 4 (the confident invention). 15 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/ia-inventa.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/ia-inventa.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,21 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>In block 1, you saw that AI bets on what's most likely. Sometimes, the most likely thing is to make something up: a book that doesn't exist, a law with the wrong number, a statistic that's suspiciously round. The technical name is hallucination. In practice, it's an invention said with conviction.</p>
+    <p>In block 1, you saw that AI bets on what's most likely. Sometimes, the most likely thing is to make something up: a book that doesn't exist, a law with the wrong number, a statistic that's suspiciously round.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A case that became famous: in 2023, in the US, lawyers submitted court decisions in a lawsuit that had been invented by an AI assistant. The decisions had names, numbers and citations, and didn't exist. The lawyers were fined by the judge.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A neatly written answer, with a citation and a number, points to a source that doesn't exist, drawn only as a dashed outline."><rect x="34" y="30" width="112" height="96" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><path d="M48 48 H132 M48 62 H124 M48 76 H130 M48 90 H104" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".45"/><text x="110" y="113" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity="1">[1]</text><path d="M150 104 Q190 104 206 86" stroke="#ae30f2" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M200 84 L208 84 L207 92" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 36 H284 V112 H222 Z M232 36 V112" stroke="#ae30f2" stroke-width="2" fill="none" stroke-dasharray="5 5" stroke-linejoin="round"/><text x="258" y="80" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="18" fill="#ae30f2">?</text><text x="90" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">looks right</text><text x="253" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">doesn't exist</text></svg>
+    <p>In practice, it's an invention said with conviction. The technical name is <b>hallucination</b>.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>A case that became famous: in 2023, in the US, lawyers submitted court decisions in a lawsuit that had been invented by an AI assistant. The decisions had names, numbers and citations, and didn't exist. The lawyers were fined.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Why does AI invent a source that doesn't exist?</p>
     <div class="opts">
@@ -68,12 +74,12 @@
     <div class="exp" data-quando="errado">It has no intention of deceiving. It generates what seems likely, and an invented citation can seem likely.</div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
     <p>Inventions show up more in some places: exact numbers, dates, names of little-known people, laws, references, links, and any very recent or very specific subject. Exactly the things that make a text look true.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
   <section class="passo" data-tipo="golpe">
     <p class="q">An assistant's answer.</p>
     <p class="aviso-exercicio">Exercise: the data in this answer is made up on purpose.</p>
@@ -105,31 +111,42 @@
     </div>
   </section>
 
-  <!-- 7 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>None of this is a reason to throw AI away. The trail's rule solves it: check the source. Ask for the links, open the links, see whether they say what the AI said. For serious matters, use AI to find the way, and the original source to confirm.</p>
+    <p>None of this is a reason to throw AI away. The trail's rule solves it: check the source. Ask for the links, open the links, see whether they say what the AI said.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="The AI's answer comes with a link, and the link leads to the original source, where the information gets checked."><path d="M24 40 H112 V96 H52 L38 110 V96 H24 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 56 H98 M38 70 H90 M38 84 H70" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><path d="M76 84 H96" stroke="#49c6bc" stroke-width="2"/><path d="M124 70 H150" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="152" y="62" width="18" height="12" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="164" y="62" width="18" height="12" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M186 70 H206 M198 63 L207 70 L198 77" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="216" y="32" width="80" height="80" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M228 48 H284 M228 60 H276 M228 72 H284" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><circle cx="270" cy="94" r="11" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><path d="M264 94 L268 98 L276 89" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="68" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">ai answer</text><text x="167" y="98" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">link</text><text x="256" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">original source</text></svg>
+    <p>For serious matters, use AI to find the way, and the original source to confirm.</p>
+  </section>
+
+  <!-- 10 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Do AIs that search the internet still make things up?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
     <div class="body"><p>They make things up less, but they still get things wrong. They can cite a real page and summarize it wrong, or mix two sources together. Having a link helps a lot, because you can check. It just doesn't replace opening the link.</p></div>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Test the conviction. Ask an AI assistant about something you know very well: the history of your city, your work, a book you read. Look for a mistake said with certainty. Often one turns up.</p>
     <button class="btn secundario" data-feito>I found a confident invention.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the confident invention is one of the biggest risks of using AI to talk to customers. A bot that invents a price, a deadline or a return policy speaks in the company's name. That's why a well-built bot has limits: it only answers from what the company provided, and hands over to a person when it doesn't know. fab[IA]na's bots follow that rule: never make up a price.</p>
+    <p>At a business, the confident invention is one of the biggest risks of using AI to talk to customers. A bot that invents a price, a deadline or a return policy speaks in the company's name.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>That's why a well-built bot has limits: it only answers from what the company provided, and hands over to a person when it doesn't know. fab[IA]na's bots follow that rule: never make up a price.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">An AI gave you a great figure to put in a presentation. What should you do first?</p>
     <div class="opts">
@@ -141,7 +158,7 @@
     <div class="exp">Asking the same AI checks nothing: it can confirm its own invention. The original source does the checking.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now you can recognize the confident invention.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (IA não é mágica), BLOCO 5 (o que você digita). 11 passos.
+  SALA 5 DA TRILHA (IA não é mágica), BLOCO 5 (o que você digita). 14 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-voce-digita.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-voce-digita.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="11" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,21 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Na sala 1, você viu que o que você manda vira cópia em algum computador do caminho. Com a IA, é igual. A conversa vai pro servidor da empresa que faz o assistente, é processada lá e, muitas vezes, fica guardada.</p>
+    <p>Na sala 1, você viu que o que você manda vira cópia em algum computador do caminho. Com a IA, é igual.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Em muitos assistentes, as conversas podem ser usadas pra treinar os próximos modelos, a menos que você desligue isso. No ChatGPT, por exemplo, nas contas pessoais, essa opção vem ligada por padrão, e dá pra desligar nas configurações.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma conversa sai do celular e vai pro servidor da empresa que faz o assistente, onde uma cópia fica guardada numa gaveta."><rect x="34" y="32" width="56" height="90" rx="8" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M44 50 H74 V66 H54 L48 72 V66 H44 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12" stroke-linejoin="round"/><path d="M80 80 H50 V96 H72 L78 102 V96 H80 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M100 70 H178 M170 63 L179 70 L170 77" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><rect x="194" y="28" width="96" height="96" rx="6" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".05"/><rect x="206" y="42" width="72" height="18" rx="3" stroke="#ae30f2" stroke-width="2" fill="none" stroke-opacity=".5"/><rect x="206" y="68" width="72" height="18" rx="3" stroke="#ae30f2" stroke-width="2" fill="none" stroke-opacity=".5"/><rect x="206" y="94" width="72" height="18" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><path d="M214 103 H234" stroke="#49c6bc" stroke-width="2"/><text x="62" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sua conversa</text><text x="242" y="18" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">servidor da empresa</text><text x="242" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">fica guardada</text></svg>
+    <p>A conversa vai pro servidor da empresa que faz o assistente, é processada lá e, muitas vezes, fica guardada.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Em muitos assistentes, as conversas podem ser usadas pra treinar os próximos modelos, a menos que você desligue isso. No ChatGPT, por exemplo, nas contas pessoais, essa opção vem ligada por padrão, e dá pra desligar nas configurações.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você colou o contrato de um cliente num assistente de IA pra resumir. Onde esse contrato está agora?</p>
     <div class="opts">
@@ -68,25 +74,30 @@
     <div class="exp" data-quando="errado">Pra resumir, o texto precisa ir pro servidor da empresa do assistente. Ele não fica só na sua tela.</div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
-    <p>Tem também quem lê. Em várias empresas, parte das conversas pode ser revisada por pessoas, pra melhorar o sistema ou checar abusos. E uma conversa com IA não tem o sigilo de uma consulta médica ou com advogado: ela pode ser pedida pela Justiça, como outros dados.</p>
+    <p>Tem também quem lê. Em várias empresas, parte das conversas pode ser revisada por pessoas, pra melhorar o sistema ou checar abusos.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>E uma conversa com IA não tem o sigilo de uma consulta médica ou jurídica: ela pode ser pedida pela Justiça, como outros dados.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Então o que dá pra mandar e o que não dá?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Uma régua simples. Dá pra mandar: ideias, rascunhos, textos públicos, dúvidas gerais, planilhas sem dados pessoais. Pense duas vezes antes de mandar: documentos com CPF, dados de clientes, senhas, contratos, exames, segredos da empresa. Se for mandar, tire o que identifica as pessoas antes.</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="tarefa">
     <p>Desligue o treino com as suas conversas. No ChatGPT: toque no seu perfil, Configurações, Controles de dados, e desative "Melhorar o modelo para todo mundo". No Gemini: procure "Atividade nos apps Gemini" nas configurações da conta Google. Se usar outro assistente, procure "privacidade" ou "controles de dados".</p>
     <button class="btn secundario" data-feito>Desliguei o treino com minhas conversas.</button>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Você quer ajuda pra escrever uma resposta a um cliente que reclamou, e tem o e-mail dele com nome, CPF e endereço.</p>
     <div class="opts">
@@ -99,13 +110,18 @@
     <div class="outcome bad" data-out="c">Dá pra usar com cuidado. A ajuda pode vir, os dados pessoais é que ficam de fora.</div>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, vazamento com IA nem precisa de hacker: basta alguém bem-intencionado colar a planilha de clientes num assistente gratuito pra "organizar". Vale ter uma regra escrita de uma linha: dado de cliente não entra em IA gratuita. E, se a empresa usa IA de verdade, contratar planos com cláusula de privacidade e treino desligado.</p>
+    <p>Na empresa, vazamento com IA nem precisa de hacker: basta alguém bem-intencionado colar a planilha de clientes num assistente gratuito pra "organizar".</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>Vale ter uma regra escrita de uma linha: dado de cliente não entra em IA gratuita. E, se a empresa usa IA de verdade, contratar planos com cláusula de privacidade e treino desligado.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas é mais segura de mandar pra uma IA?</p>
     <div class="opts">
@@ -117,7 +133,7 @@
     <div class="exp">Texto seu, sem dado pessoal de ninguém, é o uso tranquilo. Dados de terceiros e senhas ficam fora.</div>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você sabe pra onde vai o que você digita.</h2>

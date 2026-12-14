@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (IA não é mágica), BLOCO 2 (as muitas IAs). 11 passos.
+  SALA 5 DA TRILHA (IA não é mágica), BLOCO 2 (as muitas IAs). 14 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/as-muitas-ias.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/as-muitas-ias.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="11" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,39 +54,50 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Na sala 2, você conheceu a vitrine: o algoritmo que aprende com o que você para pra ver e decide o seu feed. Isso é um tipo de IA: aprende padrões com dados e faz previsões. O filtro de spam do e-mail, a sugestão de palavra no teclado e o desbloqueio pelo rosto também.</p>
+    <p>Na sala 2, você conheceu a vitrine: o algoritmo que aprende com o que você para pra ver e decide o seu feed.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Isso é um tipo de IA: aprende padrões com dados e faz previsões. O filtro de spam do e-mail, a sugestão de palavra no teclado e o desbloqueio pelo rosto também.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual destas coisas também é um tipo de IA?</p>
     <div class="opts">
       <button class="opt" data-correct="1"><span class="k">A</span>O feed do Instagram escolhendo o que você vê</button>
       <button class="opt" data-correct="0"><span class="k">B</span>Uma calculadora somando dois números</button>
     </div>
-    <div class="exp" data-quando="certo">Isso. O feed aprende padrões e aposta no que vai te prender. A calculadora segue uma regra fixa: é o cozinheiro obediente.</div>
-    <div class="exp" data-quando="errado">A calculadora segue regra fixa, é o cozinheiro obediente. O feed aprende padrões e aposta: isso é IA.</div>
-  </section>
-
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>Um jeito simples de separar. Automação: faz sempre igual, por regra fixa (sala 4, bloco 8). IA que classifica: olha uma coisa e diz o que é (spam ou não, rosto seu ou não). IA que recomenda: escolhe o que mostrar (o feed, a vitrine). IA que gera: cria texto, imagem, voz ou vídeo novo (os assistentes, e a voz clonada da sala 3).</p>
+    <div class="exp" data-quando="certo">Isso. O feed aprende padrões e aposta no que vai te prender. A calculadora segue uma regra fixa: é quem cozinha ao pé da letra.</div>
+    <div class="exp" data-quando="errado">A calculadora segue regra fixa, é quem cozinha ao pé da letra. O feed aprende padrões e aposta: isso é IA.</div>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Quatro caixas lado a lado: a automação, que segue uma regra fixa, e três tipos de IA, a que classifica, a que recomenda e a que gera coisa nova."><rect x="16" y="36" width="60" height="58" rx="8" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 66 A12 12 0 1 1 48 78" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 61 L36 67 L42 62" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="46" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">regra fixa</text><rect x="92" y="36" width="60" height="58" rx="8" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><path d="M108 64 H118 M118 64 L130 56 M118 64 L130 72" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="131" y="50" width="8" height="10" rx="1.5" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="131" y="68" width="8" height="10" rx="1.5" stroke="#49c6bc" stroke-width="2" fill="none"/><text x="122" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">classifica</text><rect x="168" y="36" width="60" height="58" rx="8" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><rect x="184" y="50" width="28" height="8" rx="2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-opacity=".5"/><rect x="184" y="61" width="28" height="8" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".25"/><rect x="184" y="72" width="28" height="8" rx="2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-opacity=".5"/><text x="198" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">recomenda</text><rect x="244" y="36" width="60" height="58" rx="8" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><path d="M258 76 Q264 64 270 72 T280 68" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M278 66 L288 52 L293 56 L283 70 Z" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="274" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">gera</text></svg>
+    <p>Um jeito simples de separar. Automação: faz sempre igual, por regra fixa (sala 4, bloco 8). IA que classifica: olha uma coisa e diz o que é (spam ou não, rosto seu ou não).</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>IA que recomenda: escolhe o que mostrar (o feed, a vitrine). E a IA que gera cria texto, imagem, voz ou vídeo novo (os assistentes, e a voz clonada da sala 3).</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Por que tudo virou "IA" no marketing?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Porque a palavra vende. Produto que só tem automação simples aparece anunciado como "com IA". Isso não é necessariamente mentira, mas esconde mais do que mostra. A pergunta que ajuda: "o que exatamente isso faz, e o que acontece quando erra?".</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="tarefa">
     <p>Ache três IAs no seu celular que você nunca chamou de IA. Dicas: a sugestão de palavra do teclado, o álbum de fotos que agrupa rostos, o filtro de spam, o "talvez você conheça" das redes. Anote as três.</p>
     <button class="btn secundario" data-feito>Achei três IAs escondidas.</button>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Um vendedor oferece pra sua loja um "sistema com inteligência artificial" que manda lembrete de pagamento.</p>
     <div class="opts">
@@ -99,13 +110,18 @@
     <div class="outcome bad" data-out="c">Nem toda IA é risco, e nem toda ferramenta útil precisa dela. O critério é a função.</div>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, separar os tipos evita gastar errado. Pra mandar lembrete, organizar agenda e salvar dado, automação resolve e é mais previsível. IA entra quando o problema tem variação: entender mensagens escritas de jeitos diferentes, classificar pedidos, resumir textos longos. Muitas vezes, a melhor solução junta as duas.</p>
+    <p>Na empresa, separar os tipos evita gastar errado. Pra mandar lembrete, organizar agenda e salvar dado, automação resolve e é mais previsível.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>IA entra quando o problema tem variação: entender mensagens escritas de jeitos diferentes, classificar pedidos, resumir textos longos. Muitas vezes, a melhor solução junta as duas.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual frase é mais correta?</p>
     <div class="opts">
@@ -117,7 +133,7 @@
     <div class="exp">O assistente que conversa é um tipo. O feed, o filtro de spam e o reconhecimento de rosto são outros.</div>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você reconhece as muitas IAs.</h2>

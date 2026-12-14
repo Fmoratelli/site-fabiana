@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (AI isn't magic), BLOCO 3 (the timeline). 12 passos.
+  SALA 5 DA TRILHA (AI isn't magic), BLOCO 3 (the timeline). 17 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/linha-do-tempo-da-ia.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/linha-do-tempo-da-ia.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,15 +54,21 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>1943: two researchers, Warren McCulloch and Walter Pitts, propose a simple mathematical model of a neuron. It's the seed of neural networks, the base of today's AIs. 1950: Alan Turing asks whether machines can think. 1956: at a meeting of researchers in the US, the term "artificial intelligence" is officially used.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A timeline: 1943, the neuron model; 1956, the name artificial intelligence; then the AI winters; 2017, the transformer; and 2022, ChatGPT opened to the public."><path d="M16 84 H120 M180 84 H304" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 84 H180" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".3" stroke-dasharray="3 5"/><path d="M136 70 L142 64 M139 61 V73 M133 67 H145 M155 74 L161 68 M158 65 V77 M152 71 H164" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><circle cx="34" cy="84" r="5" fill="#49c6bc" fill-opacity="0.8"/><text x="34" y="62" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">1943</text><circle cx="94" cy="84" r="5" fill="#49c6bc" fill-opacity="0.8"/><text x="94" y="62" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">1956</text><circle cx="220" cy="84" r="5" fill="#49c6bc" fill-opacity="0.8"/><text x="220" y="62" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">2017</text><circle cx="286" cy="84" r="7" fill="#49c6bc" fill-opacity="1"/><text x="286" y="62" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">2022</text><text x="34" y="110" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">neuron</text><text x="94" y="128" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">ai named</text><text x="150" y="110" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">winters</text><text x="220" y="128" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">transformer</text><text x="286" y="110" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">chatgpt</text></svg>
+    <p>1943: two researchers, Warren McCulloch and Walter Pitts, propose a simple mathematical model of a neuron. It's the seed of neural networks, the base of today's AIs.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Then came decades of promise and frustration. There were periods when the money and the interest disappeared, called "AI winters", because computers were too weak and data was lacking. The idea was right ahead of its time.</p>
+    <p>1950: Alan Turing asks whether machines can think. 1956: at a meeting of researchers in the US, the term "artificial intelligence" is officially used.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Then came decades of promise and frustration. There were periods when the money and the interest disappeared, called "AI winters", because computers were too weak and data was lacking. The idea was right ahead of its time.</p>
+  </section>
+
+  <!-- 6 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Why did AI take so long to work well, if the idea is from the 1940s?</p>
     <div class="opts">
@@ -73,36 +79,56 @@
     <div class="exp" data-quando="errado">Lots of people believed in it. What was missing was powerful computers and data in quantity.</div>
   </section>
 
-  <!-- 6 -->
-  <section class="passo" data-tipo="texto">
-    <p>Three things changed in the last 15 years. The internet generated a gigantic amount of text and images to train on. The chips used in video games turned out to be great for this kind of calculation. And, in 2017, Google researchers published a new way of building language models, the transformer, which is the base of today's assistants.</p>
-  </section>
-
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>On November 30, 2022, ChatGPT opened to the public, and for the first time anyone could chat with one of these models. The technology had already been growing. What changed was access. In Brasil, Cetic.br estimated that about 50 million people were already using generative AI in 2025.</p>
+    <p>Three things changed in the last 15 years. The internet generated a gigantic amount of text and images to train on. The chips used in video games turned out to be great for this kind of calculation.</p>
   </section>
 
   <!-- 8 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">If it grew so fast, will it keep growing at this pace forever?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Nobody knows, and be wary of anyone who says they do. AI's history has had winters after summers. What we can say is that the technology is already spread through everyday life, and that understanding how it works is worth more than betting on the next chapter.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>The third: in 2017, Google researchers published a new way of building language models, which is the base of today's assistants. Its name is the <b>transformer</b>.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>On November 30, 2022, ChatGPT opened to the public, and for the first time anyone could chat with one of these models. The technology had already been growing. What changed was access.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>In Brasil, Cetic.br estimated that about 50 million people were already using generative AI in 2025.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">If it grew so fast, will it keep growing at this pace forever?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>Nobody knows, and be wary of anyone who says they do. AI's history has had winters after summers.</p></div>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>What we can say is that the technology is already spread through everyday life, and that understanding how it works is worth more than betting on the next chapter.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Ask an older person in your family when they first heard about "a robot that thinks", and what they imagined. Compare it with what exists today. It's a way of seeing that the idea is old, and what changed is its form.</p>
     <button class="btn secundario" data-feito>I talked about the timeline.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the timeline helps you avoid deciding in a panic. Not everything needs to be replaced tomorrow because "AI has arrived", and you can't ignore it either. The middle path: test it on small tasks, measure whether it helped and grow slowly. Anyone who chased every tech fad in recent years learned this the expensive way.</p>
+    <p>At a business, the timeline helps you avoid deciding in a panic. Not everything needs to be replaced tomorrow because "AI has arrived", and you can't ignore it either.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>The middle path: test it on small tasks, measure whether it helped and grow slowly. Anyone who chased every tech fad in recent years learned this the expensive way.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What changed in 2022?</p>
     <div class="opts">
@@ -114,7 +140,7 @@
     <div class="exp">The idea is from 1943 and the transformer is from 2017. In 2022, what changed was that the public got direct access.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now you know the timeline.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 5 DA TRILHA (IA não é mágica), BLOCO 1 (o palpite). 12 passos.
+  SALA 5 DA TRILHA (IA não é mágica), BLOCO 1 (o palpite). 17 passos.
   Gerado dos .md de content/sala-5/ pelo content/salas-4-5/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/ia-e-palpite.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/ia-e-palpite.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,20 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Na sala 4, você conheceu o cozinheiro obediente: o computador comum, que segue a receita ao pé da letra. E ficou uma promessa: a IA faz diferente. Em vez de seguir um passo fixo, ela aposta no mais provável.</p>
+    <p>Na sala 4, você conheceu quem cozinha ao pé da letra: o computador comum, que segue a receita sem desviar. E ficou uma promessa: a IA faz diferente. Em vez de seguir um passo fixo, ela aposta no mais provável.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Os assistentes de conversa, como o ChatGPT e o Gemini, são feitos de um tipo de programa chamado modelo de linguagem. Ele foi treinado com uma quantidade enorme de texto. Com isso, aprendeu quais palavras costumam vir depois de quais. E o que ele faz, o tempo todo, é prever o próximo pedaço de palavra.</p>
+    <p>Os assistentes de conversa, como o ChatGPT e o Gemini, foram treinados com uma quantidade enorme de texto. Com isso, aprenderam quais palavras costumam vir depois de quais.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>E o que eles fazem, o tempo todo, é prever o próximo pedaço de palavra. Esse tipo de programa se chama <b>modelo de linguagem</b>.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="palpite">
     <p class="q">Complete a frase.</p>
     <div class="palpite peca" data-palpite>
@@ -84,7 +89,7 @@
     </div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que um modelo de linguagem faz, no fundo?</p>
     <div class="opts">
@@ -95,36 +100,56 @@
     <div class="exp" data-quando="errado">Parece, mas não. Ele prevê, pedaço por pedaço, o que é mais provável vir a seguir.</div>
   </section>
 
-  <!-- 6 -->
-  <section class="passo" data-tipo="texto">
-    <p>Isso explica por que ela é tão boa em escrever: ela viu muito texto bem escrito. E explica por que às vezes erra com toda a confiança do mundo: o mais provável nem sempre é o verdadeiro. Uma frase pode soar perfeitamente certa e estar errada. É o assunto do bloco 4.</p>
-  </section>
-
   <!-- 7 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Então ela não entende nada?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Essa é uma das discussões mais abertas da ciência hoje, e nem quem constrói esses modelos sabe explicar por completo o que acontece lá dentro. O que dá pra dizer com segurança é: ela não entende do jeito que você entende. Ela não tem experiência, nem corpo, nem consequência. Ela tem padrões. Às vezes isso parece muito com entender. Às vezes, não.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Isso explica por que ela é tão boa em escrever: ela viu muito texto bem escrito. E explica por que às vezes erra com toda a confiança do mundo.</p>
   </section>
 
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>Por isso, mais útil do que perguntar se a IA é inteligente é perguntar pra que esse palpite serve bem. Ele serve muito bem pra organizar, resumir, reescrever, sugerir caminhos. Serve mal pra decidir sozinho o que é verdade ou o que é certo pra você.</p>
+    <p>O mais provável nem sempre é o verdadeiro. Uma frase pode soar perfeitamente certa e estar errada. É o assunto do bloco 4.</p>
   </section>
 
   <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Então ela não entende nada?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>É uma das discussões mais abertas da ciência hoje, e nem quem constrói esses modelos sabe explicar por completo o que acontece lá dentro.</p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>O que dá pra dizer com segurança: ela não entende do jeito que você entende. Ela não tem experiência, nem corpo, nem consequência. Ela tem padrões. Às vezes isso parece muito com entender. Às vezes, não.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>Por isso, mais útil do que perguntar se a IA é inteligente é perguntar pra que esse palpite serve bem.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>Ele serve muito bem pra organizar, resumir, reescrever, sugerir caminhos. Serve mal pra decidir sozinho o que é verdade ou o que é certo pra você.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja o palpite em ação. Abra um assistente de IA e faça a mesma pergunta duas vezes, em conversas diferentes. Por exemplo: "me dê uma ideia de nome pra uma padaria". As respostas mudam: é o palpite escolhendo entre opções prováveis, não uma resposta guardada.</p>
     <button class="btn secundario" data-feito>Vi o palpite mudar.</button>
   </section>
 
-  <!-- 10 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, entender que a IA é palpite muda como você usa. Ela é ótima pra rascunhar uma resposta a cliente, organizar uma lista ou resumir uma reunião. E precisa de alguém que confira antes de sair: um palpite bem escrito com um preço errado pode custar caro.</p>
+    <p>Na empresa, entender que a IA é palpite muda como você usa. Ela é ótima pra rascunhar uma resposta a cliente, organizar uma lista ou resumir uma reunião.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>E precisa de alguém que confira antes de sair: um palpite bem escrito com um preço errado pode custar caro.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas tarefas combina mais com o palpite da IA?</p>
     <div class="opts">
@@ -136,7 +161,7 @@
     <div class="exp">Organizar o que você já tem é o forte do palpite. Decidir e garantir a verdade continuam sendo trabalho de gente.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você sabe o que tem dentro.</h2>
