@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 5 (o número emprestado). 13 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 5 (o número emprestado). 18 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/whatsapp-clonado.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/whatsapp-clonado.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -49,15 +49,21 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>O WhatsApp é onde a sua família, os seus clientes e o seu banco conversam com você. Por isso ele virou o alvo preferido. São dois golpes principais, e os dois usam o seu número ou o de alguém que você conhece.</p>
+    <p>O WhatsApp é onde a sua família, os seus clientes e o seu banco conversam com você. Por isso virou o alvo preferido. São dois golpes principais, e os dois usam o seu número ou o de alguém conhecido.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>O primeiro é o WhatsApp clonado. O golpista tenta registrar o seu número num celular dele. Pra isso, o WhatsApp manda um código de 6 dígitos pro seu celular. Aí entra a conversa: alguém liga ou escreve fingindo ser de uma loja, de uma pesquisa, do suporte, e pede "o código que acabou de chegar". Quem repassa o código entrega a conta.</p>
+    <p>O primeiro é o WhatsApp clonado. O golpista tenta registrar o seu número num celular dele. Pra isso, o WhatsApp manda um código de 6 dígitos pro seu celular.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="O código de 6 dígitos chega no seu celular e, se você repassa, vai parar no celular do golpista, que fica com a sua conta."><rect x="40" y="28" width="58" height="104" rx="9" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M60 36 H78" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><rect x="48" y="62" width="42" height="22" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".12"/><text x="69" y="77" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#49c6bc">482913</text><path d="M104 72 Q160 40 216 72" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><path d="M207 64 L217 72 L206 77" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="224" y="28" width="58" height="104" rx="9" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><path d="M244 36 H262" stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".5"/><circle cx="253" cy="80" r="12" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M247 80 L252 85 L260 75" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="160" y="34" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">o código</text><text x="69" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">seu celular</text><text x="253" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">celular do golpista</text></svg>
+    <p>Aí entra a conversa: alguém liga ou escreve fingindo ser de uma loja, de uma pesquisa, do suporte, e pede "o código que acabou de chegar". Quem repassa o código entrega a conta.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Chegou um código do WhatsApp que você não pediu, e alguém pede pra você repassar. O que é isso?</p>
     <div class="opts">
@@ -68,17 +74,28 @@
     <div class="exp" data-quando="errado">Não. O código só serve pra ativar o seu número em outro aparelho. Quem pede, quer a sua conta.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>O segundo é o falso parente: "oi, troquei de número". O golpista não clona nada. Ele pega a foto e o nome de alguém nas redes, cria um número novo e escreve pra família pedindo dinheiro, com urgência. É o vigarista do bloco 1, de roupa nova.</p>
-  </section>
-
   <!-- 6 -->
   <section class="passo" data-tipo="texto">
-    <p>Contra o primeiro, existe uma trava do próprio WhatsApp: a confirmação em duas etapas. Com ela ligada, mesmo quem conseguir o código de 6 dígitos ainda precisa de um PIN que só você sabe. Contra o segundo, a trava é uma ligação: liga pro número antigo, que você já tinha salvo.</p>
+    <p>O segundo é o falso parente: "oi, troquei de número". O golpista não clona nada. É o vigarista do bloco 1, de roupa nova.</p>
   </section>
 
   <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A foto e o nome de alguém são copiados de um perfil nas redes pra uma conversa num número novo, que pede dinheiro."><rect x="22" y="30" width="100" height="96" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="62" r="16" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 76 Q72 68 84 76" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M46 98 H98 M54 110 H90" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><path d="M130 70 Q160 50 192 70" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><path d="M183 62 L193 70 L182 75" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="200" y="22" width="96" height="112" rx="9" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".05"/><circle cx="222" cy="44" r="10" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M238 40 H276 M238 50 H262" stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".6" stroke-linecap="round"/><rect x="212" y="68" width="70" height="22" rx="6" stroke="#ae30f2" stroke-width="1.5" fill="#ae30f2" fill-opacity=".12"/><text x="247" y="83" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#ae30f2">R$ ?</text><path d="M212 102 H262" stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".4" stroke-linecap="round"/><text x="72" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">perfil nas redes</text><text x="248" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">número novo</text></svg>
+    <p>Ele pega a foto e o nome de alguém nas redes, cria um número novo e escreve pra família pedindo dinheiro, com urgência.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>Contra o primeiro, existe uma trava do próprio WhatsApp: a confirmação em duas etapas. Com ela ligada, mesmo quem conseguir o código de 6 dígitos ainda precisa de um PIN que só você sabe.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>Contra o segundo, a trava é uma ligação: liga pro número antigo, que você já tinha salvo.</p>
+  </section>
+
+  <!-- 10 -->
   <section class="passo" data-tipo="golpe">
     <p class="q">Mensagem de um número salvo como "Loja Ventania".</p>
     <p class="dica mono">// toque em cada sinal de golpe</p>
@@ -108,20 +125,25 @@
     </div>
   </section>
 
-  <!-- 8 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Ligue a confirmação em duas etapas do WhatsApp: Configurações, Conta, Confirmação em duas etapas, Ativar. Crie um PIN de 6 dígitos que não seja sua data de nascimento, e cadastre um e-mail de recuperação.</p>
     <button class="btn secundario" data-feito>Liguei a confirmação em duas etapas.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">E se o meu WhatsApp já foi clonado?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Registre o seu número de novo no seu celular: o WhatsApp manda um código novo pra você, e o golpista perde o acesso. Avise seus contatos por outro canal que mensagens pedindo dinheiro não são suas. Se tiver a confirmação em duas etapas ligada, o golpista nem consegue ficar na conta. E escreva pro suporte do WhatsApp, pelo próprio app ou pelo site, informando o ocorrido.</p></div>
+    <div class="body"><p>Registre o seu número de novo no seu celular: o WhatsApp manda um código novo pra você, e o golpista perde o acesso. Com a confirmação em duas etapas ligada, ele nem consegue ficar na conta.</p></div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>Depois, avise seus contatos por outro canal que mensagens pedindo dinheiro não são suas. E escreva pro suporte do WhatsApp, pelo próprio app ou pelo site, informando o ocorrido.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Sua irmã escreve de um número novo: "troquei de número, me faz um Pix urgente, depois te explico".</p>
     <div class="opts">
@@ -134,13 +156,19 @@
     <div class="outcome good" data-out="c">Isso. Se for ela, você resolve em um minuto. Se for golpe, ele termina aí.</div>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, o WhatsApp do atendimento é o número mais valioso: é por onde clientes mandam pedido, endereço e comprovante. Se ele é clonado, o golpista atende os seus clientes no seu nome, e cobra deles. Confirmação em duas etapas ligada, PIN que não fica com uma pessoa só, e um aviso fixo no perfil: "nunca pedimos pagamento por número diferente deste".</p>
+    <p>Na empresa, o WhatsApp do atendimento é o número mais valioso: é por onde clientes mandam pedido, endereço e comprovante. Se ele é clonado, o golpista atende os seus clientes no seu nome, e cobra deles.</p>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>O que protege: confirmação em duas etapas ligada, PIN que não fica com uma pessoa só, e um aviso fixo no perfil: "nunca pedimos pagamento por número diferente deste".</p>
+  </section>
+
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual combinação protege dos dois golpes do bloco?</p>
     <div class="opts">
@@ -152,7 +180,7 @@
     <div class="exp">A confirmação em duas etapas protege contra o clone. A ligação pro número antigo desmonta o falso parente.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Seu número não está mais emprestado.</h2>

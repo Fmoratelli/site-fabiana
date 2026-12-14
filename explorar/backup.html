@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 9 (o cofre fora de casa). 12 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 9 (o cofre fora de casa). 15 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/backup.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/backup.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,7 +54,7 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Backup é uma cópia do que importa, guardada em outro lugar. Se o celular cai no rio, as fotos estão na nuvem. Se a nuvem tem problema, estão num HD em casa. A ideia é simples: nunca ter uma coisa importante em um lugar só.</p>
+    <p>Backup é uma cópia do que importa, guardada em outro lugar, pra nada importante ficar num lugar só. Se o celular cai no rio, as fotos estão na nuvem. Se a nuvem falha, estão num HD em casa.</p>
   </section>
 
   <!-- 4 -->
@@ -70,28 +70,40 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>Existe uma regra que profissionais usam, a 3-2-1: três cópias do que importa, em dois tipos de lugar diferentes, e uma delas fora de casa. Pra uma pessoa, pode ser: o arquivo no celular, uma cópia na nuvem e outra num HD externo.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma casa com duas cópias dentro, no celular e num HD externo, e uma terceira cópia fora de casa, na nuvem."><path d="M18 70 L100 22 L182 70 V128 H18 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="44" y="72" width="34" height="56" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M54 80 H68" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><rect x="110" y="88" width="50" height="34" rx="4" stroke="#49c6bc" stroke-width="2" fill="none"/><circle cx="150" cy="112" r="3" fill="#49c6bc"/><path d="M228 92 Q214 92 214 80 Q214 66 230 68 Q234 52 252 54 Q270 54 272 70 Q290 70 290 82 Q290 92 276 92 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1" stroke-linejoin="round"/><text x="252" y="40" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">fora de casa</text><text x="61" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">celular</text><text x="135" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">HD externo</text><text x="252" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">nuvem</text></svg>
+    <p>Profissionais usam uma regra pra isso: três cópias do que importa, em dois tipos de lugar diferentes, e uma delas fora de casa. Pra uma pessoa, pode ser o celular, a nuvem e um HD externo. É a <b>regra 3-2-1</b>.</p>
   </section>
 
   <!-- 6 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Se eu já uso a nuvem, preciso de mais?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Pra muita gente, a nuvem já resolve o principal. Mas vale saber dois limites. Se a sua conta for invadida, o invasor pode apagar as cópias. E sincronizar não é o mesmo que guardar: se você apaga uma foto no celular, em muitos serviços ela some da nuvem também. Uma cópia extra, desligada, num HD, protege disso.</p></div>
+    <div class="body"><p>Pra muita gente, a nuvem já resolve o principal. Mas ela tem dois limites, e uma cópia extra, desligada, num HD, protege dos dois.</p></div>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>Tem um tipo de ataque em que backup é a única saída: o sequestro de arquivos. Um programa embaralha tudo o que está no computador e pede resgate pra devolver. Com uma cópia fora do alcance, desconectada, dá pra restaurar e seguir. Sem ela, a pessoa fica refém.</p>
+    <p>Primeiro: se a sua conta for invadida, o invasor pode apagar as cópias. Segundo: sincronizar não é o mesmo que guardar. Se você apaga uma foto no celular, em muitos serviços ela some da nuvem também.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>Tem um tipo de ataque em que backup é a única saída. Um programa embaralha tudo o que está no computador e pede resgate pra devolver. É o <b>sequestro de arquivos</b>.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um computador com os arquivos trancados por um cadeado de resgate, e ao lado um HD desconectado que devolve os arquivos."><rect x="30" y="30" width="110" height="74" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 116 H104 M85 104 V116" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="72" y="62" width="26" height="22" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".15"/><path d="M77 62 V55 Q85 45 93 55 V62" stroke="#ae30f2" stroke-width="2" fill="none"/><g stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".5" stroke-linecap="round"><path d="M42 44 H60 M110 44 H128 M42 92 H58 M112 92 H128"/></g><rect x="214" y="48" width="66" height="44" rx="5" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><circle cx="268" cy="80" r="3" fill="#49c6bc"/><path d="M247 92 V104 M241 104 H253" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><path d="M243 110 L251 102" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M208 70 Q178 70 148 70" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M156 64 L147 70 L156 76" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">arquivos sequestrados</text><text x="247" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">cópia desconectada</text></svg>
+    <p>Com uma cópia fora do alcance, desconectada, dá pra restaurar e seguir. Sem ela, a pessoa fica refém.</p>
+  </section>
+
+  <!-- 10 -->
   <section class="passo" data-tipo="tarefa">
     <p>Confira o seu backup. No iPhone: Ajustes, seu nome, iCloud, Backup do iCloud. No Android: Configurações, Google, Backup. Veja a data do último backup. Se for antiga ou estiver desligado, ligue. E abra o app de fotos pra confirmar se elas estão sendo copiadas pra nuvem.</p>
     <button class="btn secundario" data-feito>Conferi a data do meu último backup.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Você descobre que o backup do celular está desligado há dois anos.</p>
     <div class="opts">
@@ -104,13 +116,19 @@
     <div class="outcome bad" data-out="c">Mais memória não é cópia. Se o celular for roubado, vai tudo junto.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, perder os arquivos pode significar parar de funcionar: notas, cadastro de clientes, contratos. E o sequestro de arquivos mira justamente empresa pequena, que costuma não ter cópia separada. Backup automático, uma cópia desconectada, e o teste que quase ninguém faz: tentar restaurar de verdade, pra saber que funciona.</p>
+    <p>Na empresa, perder os arquivos pode significar parar de funcionar: notas, cadastro de clientes, contratos. E o sequestro de arquivos mira justamente empresa pequena, que costuma não ter cópia separada.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>O que protege: backup automático, uma cópia desconectada e o teste que quase ninguém faz, que é tentar restaurar de verdade, pra saber que funciona.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas situações é um backup de verdade?</p>
     <div class="opts">
@@ -122,7 +140,7 @@
     <div class="exp">Cópia de verdade fica em outro lugar. Duas pastas no mesmo aparelho vão embora juntas.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. O que importa tem cópia fora de casa.</h2>

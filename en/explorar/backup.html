@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 9 (o cofre fora de casa). 12 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 9 (o cofre fora de casa). 15 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/backup.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/backup.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,7 +54,7 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A backup is a copy of what matters, kept somewhere else. If your phone falls in the river, the photos are in the cloud. If the cloud has a problem, they're on a hard drive at home. The idea is simple: never keep something important in only one place.</p>
+    <p>A backup is a copy of what matters, kept somewhere else, so nothing important lives in one place only. Phone fell in the river? The photos are in the cloud. Cloud has a problem? They're on a hard drive.</p>
   </section>
 
   <!-- 4 -->
@@ -70,28 +70,40 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>There's a rule professionals use, 3-2-1: three copies of what matters, on two different kinds of storage, and one of them outside the house. For a person, it can be: the file on your phone, a copy in the cloud and another on an external hard drive.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A house with two copies inside, on the phone and on an external drive, and a third copy outside the house, in the cloud."><path d="M18 70 L100 22 L182 70 V128 H18 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="44" y="72" width="34" height="56" rx="6" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M54 80 H68" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><rect x="110" y="88" width="50" height="34" rx="4" stroke="#49c6bc" stroke-width="2" fill="none"/><circle cx="150" cy="112" r="3" fill="#49c6bc"/><path d="M228 92 Q214 92 214 80 Q214 66 230 68 Q234 52 252 54 Q270 54 272 70 Q290 70 290 82 Q290 92 276 92 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1" stroke-linejoin="round"/><text x="252" y="40" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">outside the house</text><text x="61" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">phone</text><text x="135" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">external drive</text><text x="252" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">cloud</text></svg>
+    <p>Professionals use a rule for this: three copies of what matters, on two different kinds of storage, and one of them outside the house. For a person: the phone, the cloud and an external hard drive. It's the <b>3-2-1 rule</b>.</p>
   </section>
 
   <!-- 6 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">If I already use the cloud, do I need more?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>For a lot of people, the cloud already covers the main thing. But it's worth knowing two limits. If your account gets broken into, the intruder can delete the copies. And syncing isn't the same as keeping: if you delete a photo on your phone, on many services it disappears from the cloud too. An extra copy, unplugged, on a hard drive, protects you from that.</p></div>
+    <div class="body"><p>For a lot of people, the cloud already covers the main thing. But it has two limits, and an extra copy, unplugged, on a hard drive, protects you from both.</p></div>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>There's one kind of attack where backup is the only way out: ransomware. A program scrambles everything on the computer and demands a ransom to give it back. With a copy out of reach, unplugged, you can restore and move on. Without it, you're held hostage.</p>
+    <p>First: if your account gets broken into, the intruder can delete the copies. Second: syncing isn't the same as keeping. If you delete a photo on your phone, on many services it disappears from the cloud too.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>There's one kind of attack where backup is the only way out. A program scrambles everything on the computer and demands a ransom to give it back. It's called <b>ransomware</b>.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A computer with its files locked by a ransom padlock, and next to it an unplugged drive that brings the files back."><rect x="30" y="30" width="110" height="74" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 116 H104 M85 104 V116" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="72" y="62" width="26" height="22" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".15"/><path d="M77 62 V55 Q85 45 93 55 V62" stroke="#ae30f2" stroke-width="2" fill="none"/><g stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".5" stroke-linecap="round"><path d="M42 44 H60 M110 44 H128 M42 92 H58 M112 92 H128"/></g><rect x="214" y="48" width="66" height="44" rx="5" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><circle cx="268" cy="80" r="3" fill="#49c6bc"/><path d="M247 92 V104 M241 104 H253" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><path d="M243 110 L251 102" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M208 70 Q178 70 148 70" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M156 64 L147 70 L156 76" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">files held hostage</text><text x="247" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">unplugged copy</text></svg>
+    <p>With a copy out of reach, unplugged, you can restore and move on. Without it, you're held hostage.</p>
+  </section>
+
+  <!-- 10 -->
   <section class="passo" data-tipo="tarefa">
     <p>Check your backup. On iPhone: Settings, your name, iCloud, iCloud Backup. On Android: Settings, Google, Backup. Look at the date of the last backup. If it's old or switched off, turn it on. And open your photos app to confirm they're being copied to the cloud.</p>
     <button class="btn secundario" data-feito>I checked the date of my last backup.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">You find out your phone's backup has been off for two years.</p>
     <div class="opts">
@@ -104,13 +116,19 @@
     <div class="outcome bad" data-out="c">More storage isn't a copy. If the phone gets stolen, everything goes with it.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, losing files can mean shutting down: invoices, customer records, contracts. And ransomware goes after small businesses precisely, since they often have no separate copy. Automatic backup, an unplugged copy, and the test almost nobody does: actually trying to restore, to know it works.</p>
+    <p>At a business, losing files can mean shutting down: invoices, customer records, contracts. And ransomware goes after small businesses precisely, since they often have no separate copy.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>What protects you: automatic backup, an unplugged copy and the test almost nobody does, which is actually trying to restore, to know it works.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these situations is a real backup?</p>
     <div class="opts">
@@ -122,7 +140,7 @@
     <div class="exp">A real copy lives somewhere else. Two folders on the same device go away together.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. What matters has a copy outside the house.</h2>

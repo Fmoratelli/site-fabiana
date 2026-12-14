@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 4 (o chaveiro). 12 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 4 (o chaveiro). 16 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-email-e-a-chave.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-email-e-a-chave.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Think about "forgot my password". The site sends a reset link to your e-mail. Whoever has your e-mail can change the password for Instagram, the shop, the ride app, sometimes even banking services. That's why whoever breaks into your e-mail gets, as a bonus, the key to all your other accounts.</p>
+    <p>Think about "forgot my password". The site sends a reset link to your e-mail. Whoever has your e-mail can change the password for Instagram, the shop, the ride app, sometimes even banking services.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A key ring with your e-mail at the center, holding the keys to Instagram, the shop, the ride app and the bank."><circle cx="160" cy="40" r="24" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><rect x="147" y="31" width="26" height="18" rx="2" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M147 32 L160 42 L173 32" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="194" y="30" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your e-mail</text><path d="M160 64 L70 92" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="70" cy="98" r="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 104 V128 M70 120 H76 M70 126 H75" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="70" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">instagram</text><path d="M160 64 L130 92" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="130" cy="98" r="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 104 V128 M130 120 H136 M130 126 H135" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">shop</text><path d="M160 64 L190 92" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="190" cy="98" r="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 104 V128 M190 120 H196 M190 126 H195" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="190" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">rides</text><path d="M160 64 L250 92" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="250" cy="98" r="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 104 V128 M250 120 H256 M250 126 H255" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="250" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">bank</text></svg>
+    <p>That's why whoever breaks into your e-mail gets, as a bonus, the key to all your other accounts.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which account should you protect first?</p>
     <div class="opts">
@@ -68,30 +74,41 @@
     <div class="exp" data-quando="errado">The social network matters, but whoever has your e-mail can recover it too. The key ring comes first.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>Three things keep the key ring safe. A long password used only for it, which doesn't appear anywhere else. The second lock switched on. And recovery details up to date: the phone and backup e-mail the service uses if you lose access.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Why do recovery details matter so much?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>Because they're the back door. If the recovery phone is an old number you don't even have anymore, whoever gets that number can recover your account. And if you lose your phone, that's the way back in for you. Outdated recovery details become either an open door, or a locked door with you on the outside.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Three things keep the key ring safe: a long password used only for it, which doesn't appear anywhere else, the second lock switched on and recovery details up to date.</p>
   </section>
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>And it's worth looking at who's already inside. E-mail services show the devices connected to your account. An old computer, a phone you sold, a tablet at someone else's house: each one is a door that stays open until you close it.</p>
+    <p>Recovery details are the phone and backup e-mail the service uses if you lose access.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Why do recovery details matter so much?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>Because they're the back door. When they're outdated, they become either an open door, or a locked door with you on the outside.</p></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>If the recovery phone is an old number you don't even have anymore, whoever gets that number can recover your account. And if you lose your phone, that's your way back in.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Your e-mail account connected to a computer, a phone and a tablet, and also to an unknown phone marked with a question mark."><rect x="130" y="14" width="60" height="38" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><path d="M130 16 L160 36 L190 16" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="198" y="38" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your account</text><g stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".3"><path d="M150 52 L50 96 M156 52 L126 96 M164 52 L200 96"/></g><path d="M170 52 L272 96" stroke="#ae30f2" stroke-width="1.5" stroke-dasharray="3 4"/><rect x="28" y="98" width="44" height="28" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 130 H80" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="114" y="96" width="24" height="40" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="98" width="38" height="44" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="260" y="96" width="24" height="40" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".1"/><text x="272" y="121" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#ae30f2">?</text><text x="262" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">don't recognize</text></svg>
+    <p>And it's worth looking at who's already inside. Your e-mail shows the devices connected to your account: an old computer, a phone you sold, a tablet at someone else's house. Each one is an open door until you close it.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="tarefa">
     <p>Do the security review of your e-mail. On Google: myaccount.google.com, Security. Check the recovery phone and e-mail, look at the "Your devices" list and sign out of the devices you don't recognize or don't use anymore. Outlook and iCloud have a similar path, under Security.</p>
     <button class="btn secundario" data-feito>I reviewed my key ring.</button>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">In the list of devices connected to your e-mail, there's a phone from a city you've never been to.</p>
     <div class="opts">
@@ -104,13 +121,19 @@
     <div class="outcome bad" data-out="c">Overkill that takes a lot of work: all your other accounts are tied to that e-mail.</div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the key ring is often a single e-mail, sometimes a personal one, belonging to whoever created the accounts at the start. If that person leaves, or that e-mail goes down, the company's social media, website and systems go with it. It's worth having a company e-mail as the owner of the important accounts, with more than one trusted person holding recovery access.</p>
+    <p>At a business, the key ring is often a single e-mail, sometimes a personal one, of whoever created the accounts at the start. If that person leaves, or that e-mail goes down, social media, website and systems go too.</p>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>It's worth having a company e-mail as the owner of the important accounts, with more than one trusted person holding recovery access.</p>
+  </section>
+
+  <!-- 15 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these is your e-mail's back door?</p>
     <div class="opts">
@@ -122,7 +145,7 @@
     <div class="exp">They're how someone recovers the account. If they're out of date, they become a door for whoever gets your old number, or a closed door for you.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. The key ring is put away.</h2>

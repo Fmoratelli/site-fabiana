@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 2 (a chave mestra). 14 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 2 (a chave mestra). 18 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/senha-repetida.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/senha-repetida.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>All the time, some website gets broken into and its list of customers' e-mails and passwords leaks. Scammers gather those lists and try the same combinations in other places: bank, e-mail, Instagram. If you repeated the password, the door opens by itself. This isn't even a sophisticated break-in: it's trying the key you already spread around.</p>
+    <p>All the time, some website gets broken into and its list of customers' e-mails and passwords leaks. Scammers gather those lists and try the same combinations in other places: bank, e-mail, Instagram.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A leaked list hands over the same key, which opens the doors of the bank, the e-mail and Instagram."><rect x="18" y="40" width="54" height="68" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><g stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".7" stroke-linecap="round"><path d="M28 54 H62 M28 66 H56 M28 78 H62 M28 90 H52"/></g><path d="M78 74 H92" stroke="#ae30f2" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="106" cy="74" r="10" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M116 74 H144 M134 74 V82 M140 74 V80" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><rect x="164" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 48 L182 54 V108 L164 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="178" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="180" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">bank</text><rect x="219" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M219 48 L237 54 V108 L219 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="233" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="235" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">e-mail</text><rect x="274" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M274 48 L292 54 V108 L274 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="288" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="290" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">instagram</text><text x="45" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">leaked list</text></svg>
+    <p>If you repeated the password, the door opens by itself. This isn't even a sophisticated break-in: it's trying the key you already spread around.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">A shop where you bought something once leaked its customers' data. If you repeat your password, what's at risk?</p>
     <div class="opts">
@@ -68,19 +74,24 @@
     <div class="exp" data-quando="errado">Not just that. The key that leaked fits every door where you repeated it.</div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
-    <p>And what makes a good password has changed. In 2025, NIST, the US standards institute that serves as a reference worldwide, updated its rules: when the password is the only protection, it should be at least 15 characters long. And the requirement to mix uppercase, numbers and symbols is gone. Length is worth more than complication.</p>
+    <p>And what makes a good password has changed. In 2025, NIST, the US standards institute that serves as a reference worldwide, updated its rules.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>When the password is the only protection, it should be at least 15 characters long. And the requirement to mix uppercase, numbers and symbols is gone. Length is worth more than complication.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">So changing my password every three months doesn't help?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
     <div class="body"><p>NIST stopped recommending mandatory changes every so often. Changing for no reason makes us create predictable passwords ("Password2025!" becomes "Password2026!"). The right time to change is when there's a sign the password has leaked.</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="medidor">
     <p>Type a test password, one you DON'T use anywhere, and see how long a computer would take to guess it. Compare:</p>
     <ul class="compare">
@@ -107,25 +118,31 @@
     <p class="nota-medidor">The meter shows the length, the estimate and a warning if the password is on the list of most-used ones. Nothing you type leaves your device.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="texto">
-    <p>Memorizing 80 long, different passwords isn't possible. That's why the password manager exists: a vault that keeps all of them, creates strong passwords and fills them in for you. You only need to remember one, the vault's. Google and Apple already have a manager built into your phone, and there are others, free and paid.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Many small keys going into a vault, and outside it just one key, the vault’s, for you to remember."><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="30" cy="40" r="5"/><path d="M35 40 H56 M51 40 V45"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="44" cy="62" r="5"/><path d="M49 62 H70 M65 62 V67"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="30" cy="84" r="5"/><path d="M35 84 H56 M51 84 V89"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="44" cy="106" r="5"/><path d="M49 106 H70 M65 106 V111"/></g><path d="M88 74 H110 M104 68 L111 74 L104 80" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="120" y="28" width="96" height="92" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><circle cx="168" cy="74" r="20" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M168 58 V64 M168 84 V90 M152 74 H158 M178 74 H184" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><circle cx="168" cy="74" r="4" fill="#49c6bc"/><path d="M130 120 V128 M206 120 V128" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><circle cx="256" cy="74" r="10" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M266 74 H296 M286 74 V82 M292 74 V80" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><text x="48" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">80 passwords</text><text x="272" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">just one</text></svg>
+    <p>Memorizing 80 long, different passwords isn't possible. That's why there's a vault that keeps all of them, creates strong passwords and fills them in for you. You only remember one, the vault's. It's called a <b>password manager</b>.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>Google and Apple already have a manager built into your phone, and there are others, free and paid.</p>
+  </section>
+
+  <!-- 12 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Isn't it risky to keep all your passwords in one place?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>It's a trade-off, and it pays off. Without a manager, most people repeat passwords, and then any leak opens everything. With a manager, every door has its own key, and the vault is protected by a long password and by the second lock, which is the next block.</p></div>
+    <div class="body"><p>It's a trade-off, and it pays off. Without a manager, most people repeat passwords, and then any leak opens everything. With one, every door has its own key, and the vault is protected by a long password and the second lock, the next block.</p></div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>See whether any of your passwords has already leaked. On Android or Chrome: go to passwords.google.com and tap "Password Checkup". On iPhone: Settings, Passwords (or the Passwords app), Security Recommendations. Start by changing the passwords marked as leaked or reused, beginning with your e-mail and your bank.</p>
     <button class="btn secundario" data-feito>I checked my passwords.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">You find out your e-mail password is the same as the one for the delivery app, which leaked.</p>
     <div class="opts">
@@ -138,13 +155,19 @@
     <div class="outcome good" data-out="c">Right. First the door that opens the others, then the rest, calmly.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, shared passwords are the rule that shows up most: the same system login for everyone, written on a piece of paper next to the computer. When someone leaves the company, the password leaves with them. Each person with their own access, a password manager for the team, and changing everything that person used on the day they leave.</p>
+    <p>At a business, shared passwords are the rule that shows up most: the same system login for everyone, written on a piece of paper next to the computer. When someone leaves, the password leaves with them.</p>
   </section>
 
-  <!-- 13 -->
+  <!-- 16 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>What protects you: each person with their own access, a password manager for the team, and changing everything that person used on the day they leave.</p>
+  </section>
+
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these passwords is the strongest?</p>
     <div class="opts">
@@ -156,7 +179,7 @@
     <div class="exp">Four random words add up to a lot of characters and are easy to remember. A symbol and a number at the end of a known word help less than they seem to.</div>
   </section>
 
-  <!-- 14 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. Now every door can have its own key.</h2>

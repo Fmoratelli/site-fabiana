@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 2 (a chave mestra). 14 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 2 (a chave mestra). 18 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/senha-repetida.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/senha-repetida.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Toda hora algum site é invadido e a lista de e-mails e senhas dos clientes vaza. Os golpistas juntam essas listas e testam as mesmas combinações em outros lugares: banco, e-mail, Instagram. Se você repetiu a senha, a porta abre sozinha. Isso nem é invasão sofisticada: é tentar a chave que você já espalhou.</p>
+    <p>Toda hora algum site é invadido e a lista de e-mails e senhas dos clientes vaza. Os golpistas juntam essas listas e testam as mesmas combinações em outros lugares: banco, e-mail, Instagram.</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma lista vazada entrega a mesma chave, que abre a porta do banco, do e-mail e do Instagram."><rect x="18" y="40" width="54" height="68" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><g stroke="#ae30f2" stroke-width="1.5" stroke-opacity=".7" stroke-linecap="round"><path d="M28 54 H62 M28 66 H56 M28 78 H62 M28 90 H52"/></g><path d="M78 74 H92" stroke="#ae30f2" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="106" cy="74" r="10" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M116 74 H144 M134 74 V82 M140 74 V80" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><rect x="164" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 48 L182 54 V108 L164 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="178" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="180" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">banco</text><rect x="219" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M219 48 L237 54 V108 L219 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="233" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="235" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">e-mail</text><rect x="274" y="48" width="32" height="54" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M274 48 L292 54 V108 L274 102 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" fill="#f0ede5" fill-opacity=".06"/><circle cx="288" cy="80" r="1.8" fill="#f0ede5" fill-opacity=".7"/><text x="290" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">instagram</text><text x="45" y="126" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">lista vazada</text></svg>
+    <p>Se você repetiu a senha, a porta abre sozinha. Isso nem é invasão sofisticada: é tentar a chave que você já espalhou.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Uma loja onde você comprou uma vez vazou os dados dos clientes. Se você repete a senha, o que está em risco?</p>
     <div class="opts">
@@ -68,19 +74,24 @@
     <div class="exp" data-quando="errado">Não só. A chave que vazou serve em todas as portas onde você a repetiu.</div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
-    <p>E o que faz uma senha boa mudou. Em 2025, o NIST, instituto de padrões dos EUA que serve de referência no mundo, atualizou suas regras: quando a senha é a única proteção, ela deve ter no mínimo 15 caracteres. E a exigência de misturar maiúscula, número e símbolo saiu. Tamanho vale mais que complicação.</p>
+    <p>E o que faz uma senha boa mudou. Em 2025, o NIST, instituto de padrões dos EUA que serve de referência no mundo, atualizou suas regras.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>Quando a senha é a única proteção, ela deve ter no mínimo 15 caracteres. E a exigência de misturar maiúscula, número e símbolo saiu. Tamanho vale mais que complicação.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Então trocar a senha a cada três meses não ajuda?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>O NIST deixou de recomendar a troca obrigatória de tempos em tempos. Trocar sem motivo faz a gente criar senhas previsíveis ("Senha2025!" vira "Senha2026!"). A troca certa é quando há sinal de que a senha vazou.</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="medidor">
     <p>Digite uma senha de teste, que você NÃO usa em lugar nenhum, e veja quanto tempo um computador levaria pra adivinhar. Compare:</p>
     <ul class="compare">
@@ -107,25 +118,31 @@
     <p class="nota-medidor">O medidor mostra o tamanho, a estimativa e um aviso se a senha estiver na lista das mais usadas. Nada do que você digita sai do seu aparelho.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="texto">
-    <p>Decorar 80 senhas longas e diferentes não dá. Por isso existe o gerenciador de senhas: um cofre que guarda todas, cria senhas fortes e preenche pra você. Você só precisa lembrar de uma, a do cofre. O Google e a Apple já têm um gerenciador dentro do celular, e existem outros, gratuitos e pagos.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Muitas chaves pequenas entrando num cofre, e do lado de fora só uma chave, a do cofre, pra você lembrar."><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="30" cy="40" r="5"/><path d="M35 40 H56 M51 40 V45"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="44" cy="62" r="5"/><path d="M49 62 H70 M65 62 V67"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="30" cy="84" r="5"/><path d="M35 84 H56 M51 84 V89"/></g><g stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-linecap="round"><circle cx="44" cy="106" r="5"/><path d="M49 106 H70 M65 106 V111"/></g><path d="M88 74 H110 M104 68 L111 74 L104 80" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="120" y="28" width="96" height="92" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".06"/><circle cx="168" cy="74" r="20" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M168 58 V64 M168 84 V90 M152 74 H158 M178 74 H184" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><circle cx="168" cy="74" r="4" fill="#49c6bc"/><path d="M130 120 V128 M206 120 V128" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><circle cx="256" cy="74" r="10" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M266 74 H296 M286 74 V82 M292 74 V80" stroke="#49c6bc" stroke-width="2" stroke-linecap="round"/><text x="48" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">80 senhas</text><text x="272" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">só uma senha</text></svg>
+    <p>Decorar 80 senhas longas e diferentes não dá. Por isso existe um cofre que guarda todas, cria senhas fortes e preenche pra você. Você só precisa lembrar de uma, a do cofre. Ele se chama <b>gerenciador de senhas</b>.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>O Google e a Apple já têm um gerenciador dentro do celular, e existem outros, gratuitos e pagos.</p>
+  </section>
+
+  <!-- 12 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Não é arriscado guardar todas as senhas num lugar só?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>É uma troca, e ela compensa. Sem gerenciador, a maioria das pessoas repete senhas, e aí um vazamento qualquer abre tudo. Com gerenciador, cada porta tem a sua chave, e o cofre fica protegido por uma senha longa e pela segunda tranca, que é o próximo bloco.</p></div>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Veja se alguma senha sua já vazou. No Android ou no Chrome: entre em passwords.google.com e toque em "Verificação de senha". No iPhone: Ajustes, Senhas (ou o app Senhas), Recomendações de segurança. Comece trocando as senhas marcadas como vazadas ou repetidas, pelo e-mail e pelo banco.</p>
     <button class="btn secundario" data-feito>Verifiquei minhas senhas.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">Você descobre que a senha do seu e-mail é a mesma do app de delivery, que vazou.</p>
     <div class="opts">
@@ -138,13 +155,19 @@
     <div class="outcome good" data-out="c">Isso. Primeiro a porta que abre as outras, depois o resto, com calma.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, senha compartilhada é a regra que mais aparece: o mesmo login do sistema pra todo mundo, anotado num papel perto do computador. Quando alguém sai da empresa, a senha sai junto. Cada pessoa com o próprio acesso, um gerenciador de senhas pra equipe, e trocar tudo o que a pessoa usava no dia em que ela sai.</p>
+    <p>Na empresa, senha compartilhada é a regra que mais aparece: o mesmo login do sistema pra todo mundo, anotado num papel perto do computador. Quando alguém sai da empresa, a senha sai junto.</p>
   </section>
 
-  <!-- 13 -->
+  <!-- 16 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>O que protege: cada pessoa com o próprio acesso, um gerenciador de senhas pra equipe, e trocar tudo o que a pessoa usava no dia em que ela sai.</p>
+  </section>
+
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas senhas é mais forte?</p>
     <div class="opts">
@@ -156,7 +179,7 @@
     <div class="exp">Quatro palavras soltas somam muitos caracteres e são fáceis de lembrar. Símbolo e número no fim de uma palavra conhecida ajudam menos do que parece.</div>
   </section>
 
-  <!-- 14 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora cada porta pode ter a sua chave.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 6 (o telefonema). 14 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 6 (o telefonema). 17 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/pix-e-falsa-central.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/pix-e-falsa-central.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A falsa central funciona assim. Alguém liga dizendo ser do banco, avisa de uma compra suspeita e já sabe seus dados (que vazaram em algum lugar, lembra da sala 2?). Pra "proteger" seu dinheiro, pede que você faça um Pix pra uma "conta segura", ou um "Pix de teste", ou que instale um aplicativo de "segurança".</p>
+    <p>A falsa central funciona assim. Alguém liga dizendo ser do banco, avisa de uma compra suspeita e já sabe seus dados (que vazaram em algum lugar, lembra da sala 2?).</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma falsa central liga pra você, e o seu dinheiro sai por Pix pra uma suposta conta segura, que é do golpista."><rect x="24" y="40" width="44" height="78" rx="7" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><path d="M74 60 q8 10 0 20 M82 54 q13 16 0 32" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="138" y="40" width="44" height="78" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M152 48 H168" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><path d="M188 80 H234" stroke="#ae30f2" stroke-width="1.5" stroke-dasharray="3 4"/><path d="M227 74 L235 80 L227 86" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="211" y="72" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#ae30f2">Pix</text><rect x="242" y="52" width="58" height="56" rx="5" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".1"/><circle cx="271" cy="80" r="11" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M271 72 V76 M271 84 V88" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><text x="46" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">falsa central</text><text x="160" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">você</text><text x="271" y="130" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">conta "segura"</text></svg>
+    <p>Pra "proteger" seu dinheiro, pede que você faça um Pix pra uma "conta segura", ou um "Pix de teste", ou que instale um aplicativo de "segurança".</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que o seu banco de verdade NUNCA pede por telefone?</p>
     <div class="opts">
@@ -68,19 +74,19 @@
     <div class="exp" data-quando="errado">Perguntar se você reconhece uma compra até pode. O que o banco não pede é senha, código, transferência ou instalação de app.</div>
   </section>
 
-  <!-- 5 -->
+  <!-- 6 -->
   <section class="passo" data-tipo="texto">
     <p>Saber o seu nome e CPF não prova nada. Esses dados circulam em vazamentos e são vendidos em listas. O golpe usa justamente isso: "se ele sabe tudo isso, deve ser do banco". É o crachá falso do bloco 1.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">E se o número que aparece na tela é o número do banco?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Também não prova nada. Dá pra disfarçar o número que aparece na sua tela. Por isso a regra é desligar e ligar você, no número que está atrás do seu cartão ou no app do banco. Olhar o número da tela não basta.</p></div>
   </section>
 
-  <!-- 7 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="golpe">
     <p class="q">Transcrição da ligação.</p>
     <p class="dica mono">// toque em cada sinal de golpe</p>
@@ -101,25 +107,31 @@
     </div>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>E se você caiu, tem um caminho oficial: o Mecanismo Especial de Devolução, o MED. Em caso de golpe com Pix, você contesta no app do seu banco, que precisa oferecer um botão de autoatendimento pra isso. O prazo pra pedir é de até 80 dias depois da transferência. Desde 2026, o MED 2.0 consegue seguir o dinheiro mesmo quando o golpista passa ele pra outras contas.</p>
+    <p>E se você caiu, tem um caminho oficial. Em caso de golpe com Pix, você contesta no app do seu banco, que precisa oferecer um botão de autoatendimento pra isso. Esse caminho se chama <b>MED</b>, Mecanismo Especial de Devolução.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="O dinheiro sai da sua conta e pula por três contas do golpista; uma linha tracejada faz o caminho de volta, seguindo o dinheiro."><text x="160" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">o MED segue o dinheiro</text><rect x="22" y="58" width="58" height="40" rx="5" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1"/><text x="51" y="82" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#49c6bc">R$</text><rect x="130" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><rect x="190" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><rect x="250" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><g stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M84 78 H126 M120 73 L127 78 L120 83"/><path d="M172 78 H186 M181 74 L187 78 L181 82"/><path d="M232 78 H246 M241 74 L247 78 L241 82"/></g><path d="M270 98 Q270 128 210 128 Q120 128 60 104" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M68 100 L59 104 L66 112" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="51" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sua conta</text><text x="210" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">contas do golpista</text></svg>
+    <p>O prazo pra pedir é de até 80 dias depois da transferência. Desde 2026, o MED 2.0 consegue seguir o dinheiro mesmo quando o golpista passa ele pra outras contas.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">O MED garante que eu recebo o dinheiro de volta?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Não garante. A devolução depende de ainda haver dinheiro nas contas por onde ele passou. Por isso a velocidade importa: quanto antes você contesta, maior a chance de o dinheiro ainda estar lá. O bloco 10 traz o passo a passo da primeira hora.</p></div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Prepare o seu atalho. Abra o app do seu banco e procure, na área do Pix, a opção de contestar ou de "fui vítima de golpe". Só localize, não precisa abrir um pedido. Depois, salve nos contatos o número oficial do banco que está atrás do seu cartão, com o nome "Banco OFICIAL".</p>
+    <p>Prepare o seu atalho. Abra o app do seu banco e procure, na área do Pix, a opção de contestar ou de "fui vítima de golpe". Só localize, sem abrir pedido. Depois, salve nos contatos o número oficial que está atrás do seu cartão, como "Banco OFICIAL".</p>
     <button class="btn secundario" data-feito>Achei o botão de contestação e salvei o número oficial.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">A ligação está acontecendo agora. O atendente diz que se você desligar a compra vai ser aprovada.</p>
     <div class="opts">
@@ -132,13 +144,19 @@
     <div class="outcome good" data-out="c">Isso. Se a compra existir, o banco de verdade resolve. E melhor ligar de outro telefone, se tiver: às vezes o golpista segura a linha.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// e na empresa?</div>
-    <p>Na empresa, o telefonema vem como "fornecedor que trocou de conta bancária" ou "boleto atualizado". Quem paga as contas precisa de uma regra escrita: mudança de dados bancários de fornecedor só depois de confirmar por telefone, no número que já estava no cadastro. E quem atende o telefone precisa saber que o banco não pede senha nem código.</p>
+    <p>Na empresa, o telefonema vem como "fornecedor que trocou de conta bancária" ou "boleto atualizado". Quem paga as contas precisa de uma regra escrita.</p>
   </section>
 
-  <!-- 13 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>Mudança de dados bancários de fornecedor só depois de confirmar por telefone, no número que já estava no cadastro. E quem atende o telefone precisa saber que o banco não pede senha nem código.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Ligaram do "banco" pedindo um Pix de teste. Qual é o próximo passo?</p>
     <div class="opts">
@@ -150,7 +168,7 @@
     <div class="exp">Pix de teste não existe. Desligar e ligar você, no número oficial, tira o crachá falso e o relógio do golpe.</div>
   </section>
 
-  <!-- 14 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. O telefonema não te pega mais.</h2>

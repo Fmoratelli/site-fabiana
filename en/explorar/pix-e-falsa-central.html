@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 3 DA TRILHA (se proteger), BLOCO 6 (o telefonema). 14 passos.
+  SALA 3 DA TRILHA (se proteger), BLOCO 6 (o telefonema). 17 passos.
   Gerado de content/sala-3/sala3-blocos-1a10.md pelo content/sala-3/gerar-blocos.js
   (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
   script de novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/pix-e-falsa-central.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/pix-e-falsa-central.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,10 +54,16 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>The fake bank call works like this. Someone calls saying they're from the bank, warns you about a suspicious purchase and already knows your details (which leaked somewhere, remember room 2?). To "protect" your money, they ask you to send a Pix to a "safe account", or a "test Pix", or to install a "security" app.</p>
+    <p>The fake bank call works like this. Someone calls saying they're from the bank, warns you about a suspicious purchase and already knows your details (which leaked somewhere, remember room 2?).</p>
   </section>
 
   <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A fake bank calls you, and your money leaves by Pix to a so-called safe account, which belongs to the scammer."><rect x="24" y="40" width="44" height="78" rx="7" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><path d="M74 60 q8 10 0 20 M82 54 q13 16 0 32" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="138" y="40" width="44" height="78" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M152 48 H168" stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".5"/><path d="M188 80 H234" stroke="#ae30f2" stroke-width="1.5" stroke-dasharray="3 4"/><path d="M227 74 L235 80 L227 86" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="211" y="72" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#ae30f2">Pix</text><rect x="242" y="52" width="58" height="56" rx="5" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".1"/><circle cx="271" cy="80" r="11" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M271 72 V76 M271 84 V88" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><text x="46" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">fake bank</text><text x="160" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">you</text><text x="271" y="130" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">"safe" account</text></svg>
+    <p>To "protect" your money, they ask you to send a Pix to a "safe account", or a "test Pix", or to install a "security" app.</p>
+  </section>
+
+  <!-- 5 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">What does your real bank NEVER ask for over the phone?</p>
     <div class="opts">
@@ -68,19 +74,19 @@
     <div class="exp" data-quando="errado">Asking whether you recognize a purchase can happen. What the bank doesn't ask for is a password, a code, a transfer or an app installation.</div>
   </section>
 
-  <!-- 5 -->
-  <section class="passo" data-tipo="texto">
-    <p>Knowing your name and CPF (your national taxpayer number) proves nothing. That data circulates in leaks and gets sold in lists. The scam uses exactly that: "if they know all this, they must be from the bank". It's the fake badge from block 1.</p>
-  </section>
-
   <!-- 6 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">What if the number showing on the screen is the bank's number?</p>
-    <button class="btn secundario" data-reveal>see the answer ›</button>
-    <div class="body"><p>That proves nothing either. The number that shows up on your screen can be faked. That's why the rule is to hang up and call back yourself, on the number on the back of your card or in the bank's app. Looking at the number on the screen isn't enough.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Knowing your name and CPF (your taxpayer number) proves nothing. That data leaks and gets sold in lists. The scam relies on that: "if they know all this, it must be the bank". It's the fake badge from block 1.</p>
   </section>
 
   <!-- 7 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">What if the number showing on the screen is the bank's number?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>That proves nothing either. The number on your screen can be faked. So the rule is: hang up and call back yourself, on the number on your card or in the bank's app. Looking at the screen isn't enough.</p></div>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="golpe">
     <p class="q">Transcript of the call.</p>
     <p class="dica mono">// tap each sign of a scam</p>
@@ -101,25 +107,31 @@
     </div>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>And if you fell for it, there's an official path: the Special Return Mechanism, known as MED. In case of a Pix scam, you dispute it in your bank's app, which must offer a self-service button for this. You have up to 80 days after the transfer to file. Since 2026, MED 2.0 can follow the money even when the scammer moves it to other accounts.</p>
+    <p>And if you fell for it, there's an official path. In case of a Pix scam, you dispute it in your bank's app, which must offer a self-service button for this. It's called the <b>MED</b>, the Special Return Mechanism.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Money leaves your account and hops through three of the scammer’s accounts; a dashed line traces the way back, following the money."><text x="160" y="22" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">MED follows the money</text><rect x="22" y="58" width="58" height="40" rx="5" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1"/><text x="51" y="82" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#49c6bc">R$</text><rect x="130" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><rect x="190" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><rect x="250" y="62" width="40" height="32" rx="4" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><g stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M84 78 H126 M120 73 L127 78 L120 83"/><path d="M172 78 H186 M181 74 L187 78 L181 82"/><path d="M232 78 H246 M241 74 L247 78 L241 82"/></g><path d="M270 98 Q270 128 210 128 Q120 128 60 104" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M68 100 L59 104 L66 112" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="51" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your account</text><text x="210" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">scammer's accounts</text></svg>
+    <p>You have up to 80 days after the transfer to file. Since 2026, MED 2.0 can follow the money even when the scammer moves it to other accounts.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Does MED guarantee I get my money back?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
     <div class="body"><p>It doesn't. The return depends on there still being money in the accounts it passed through. That's why speed matters: the sooner you dispute it, the better the chance the money is still there. Block 10 has the step by step for the first hour.</p></div>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Prepare your shortcut. Open your bank's app and look, in the Pix area, for the option to dispute or "I was the victim of a scam". Just find it, you don't need to open a request. Then save the bank's official number from the back of your card in your contacts, under the name "Bank OFFICIAL".</p>
+    <p>Prepare your shortcut. Open your bank's app and look, in the Pix area, for the option to dispute or "I was the victim of a scam". Just find it, no request needed. Then save the official number from the back of your card in your contacts, as "Bank OFFICIAL".</p>
     <button class="btn secundario" data-feito>I found the dispute button and saved the official number.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="decisao">
     <p class="q">The call is happening right now. The agent says that if you hang up, the purchase will be approved.</p>
     <div class="opts">
@@ -132,13 +144,19 @@
     <div class="outcome good" data-out="c">Right. If the purchase exists, the real bank will sort it out. And it's better to call from another phone if you have one: sometimes the scammer holds the line.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
     <div class="rotulo-empresa mono">// and at a business?</div>
-    <p>At a business, the phone call comes as the "supplier who changed bank accounts" or the "updated payment slip". Whoever pays the bills needs a written rule: changes to a supplier's bank details only after confirming by phone, on the number that was already on file. And whoever answers the phone needs to know the bank doesn't ask for passwords or codes.</p>
+    <p>At a business, the phone call comes as the "supplier who changed bank accounts" or the "updated payment slip". Whoever pays the bills needs a written rule.</p>
   </section>
 
-  <!-- 13 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>Changes to a supplier's bank details only after confirming by phone, on the number that was already on file. And whoever answers the phone needs to know the bank doesn't ask for passwords or codes.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">"The bank" called asking for a test Pix. What's the next step?</p>
     <div class="opts">
@@ -150,7 +168,7 @@
     <div class="exp">There's no such thing as a test Pix. Hanging up and calling back yourself, on the official number, takes away the scam's fake badge and its clock.</div>
   </section>
 
-  <!-- 14 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Light on. The phone call won't catch you anymore.</h2>
