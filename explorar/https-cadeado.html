@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 7 (o cadeado). 13 passos.
+  SALA 1 DA TRILHA, BLOCO 7 (o cadeado). 17 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s7" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/https-cadeado.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/https-cadeado.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -72,10 +72,16 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>Um site de golpe também pode ter cadeado. Hoje botar criptografia numa página ficou fácil e barato, então o golpista põe o cadeado na página falsa dele igualzinho. O cadeado dele até funciona: a sua conversa com o site falso vai bem embaralhada. O detalhe é que você está conversando, em sigilo, com um ladrão.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma página com o cadeado na barra de endereço, que protege a conversa, mas a página em si é falsa, marcada em roxo."><rect x="70" y="28" width="180" height="108" rx="6" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".05"/><rect x="82" y="38" width="156" height="18" rx="9" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="90" y="42" width="11" height="9" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".25"/><path d="M92 42 V39 Q95.5 34 99 39 V42" stroke="#49c6bc" stroke-width="1.6" fill="none"/><path d="M108 47 H200" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M90 74 H230 M90 90 H200" stroke="#ae30f2" stroke-width="2" stroke-opacity=".5"/><rect x="90" y="104" width="64" height="20" rx="4" stroke="#ae30f2" stroke-width="2" fill="none"/><text x="84" y="18" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">conversa protegida</text><text x="160" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">site falso</text></svg>
+    <p>Um site de golpe também pode ter cadeado. Hoje botar criptografia numa página ficou fácil e barato, então quem dá golpe põe o cadeado na página falsa igualzinho.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>O cadeado até funciona: a sua conversa com o site falso vai bem embaralhada. O detalhe é que você está conversando, em sigilo, com quem quer te roubar.</p>
+  </section>
+
+  <!-- 9 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Um site de golpe pode ter o cadeadinho do lado do endereço?</p>
     <div class="opts">
@@ -86,25 +92,40 @@
     <div class="exp" data-quando="errado">Pode sim. Botar cadeado ficou fácil, e golpista também põe.</div>
   </section>
 
-  <!-- 9 -->
-  <section class="passo" data-tipo="texto">
-    <p>Então pensa no cadeado como resposta a uma pergunta só: a minha conversa com o site está protegida de bisbilhoteiro no caminho? Está. Mas tem outra pergunta que ele nem tenta responder: esse site é honesto, é mesmo quem diz ser? Essa quem responde é você, lendo o endereço com calma, do jeito do bloco passado.</p>
-  </section>
-
   <!-- 10 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Você cai numa página que é a cópia perfeita do site do seu banco, com o cadeado lá, bonitinho, do lado do endereço. O cadeado prova que esse site é o banco de verdade?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Não prova. O cadeado só diz que a sua conversa com aquela página está embaralhada. Ela pode estar embaralhada com o banco de verdade, ou com um golpista que copiou a cara do banco. Pra saber com quem você está falando, o cadeado não ajuda. Ajuda ler o endereço e achar o nome do site antes da primeira barra, como você viu no bloco passado.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Então pensa no cadeado como resposta a uma pergunta só: a minha conversa com o site está protegida de bisbilhoteiro no caminho? Está.</p>
   </section>
 
   <!-- 11 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>No navegador do celular ou do computador, entre num site que você usa e toque no cadeado do lado do endereço. Vai abrir uma janelinha com informações da conexão. Repara que ela fala da conexão estar segura ou protegida, e não fala nada sobre a empresa ser confiável. O cadeado cuida do caminho, e quem confere o dono do endereço continua sendo você.</p>
-    <button class="btn secundario" data-feito>Cliquei no cadeado e vi o que ele diz.</button>
+  <section class="passo" data-tipo="texto">
+    <p>Mas tem outra pergunta que ele nem tenta responder: esse site é honesto, é mesmo quem diz ser? Essa quem responde é você, lendo o endereço com calma, do jeito do bloco passado.</p>
   </section>
 
   <!-- 12 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Você cai numa página que é a cópia perfeita do site do seu banco, com o cadeado lá, bonitinho, do lado do endereço. O cadeado prova que esse site é o banco de verdade?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Não prova. O cadeado só diz que a sua conversa com aquela página está embaralhada.</p></div>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>Ela pode estar embaralhada com o banco de verdade, ou com um golpista que copiou a cara do banco. Pra saber com quem você está falando, o cadeado não ajuda.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>Ajuda ler o endereço e achar o nome do site antes da primeira barra, como você viu no bloco passado.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>No navegador, entre num site e toque no cadeado do lado do endereço. Abre uma janelinha com informações da conexão. Repara que ela fala da conexão estar segura, e não fala nada sobre a empresa ser confiável. O cadeado cuida do caminho. Quem confere o dono do endereço é você.</p>
+    <button class="btn secundario" data-feito>Cliquei no cadeado e vi o que ele diz.</button>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você abre uma página com o cadeadinho do lado do endereço. O que esse cadeado garante?</p>
     <div class="opts">
@@ -116,7 +137,7 @@
     <div class="exp">O cadeado protege a conversa de bisbilhoteiro no caminho. Ele não diz se o site é honesto. Golpista também tem cadeado, então conferir o endereço continua sendo com você.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Mais uma luz. O cadeado não te engana mais.</h2>

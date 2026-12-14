@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 4 (o terreno). 13 passos.
+  SALA 1 DA TRILHA, BLOCO 4 (o terreno). 18 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s4" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/criptografia.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/criptografia.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -47,25 +47,36 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>Nos blocos anteriores, você viu que as suas coisas viajam por computadores dos outros e ficam guardadas no computador dos outros. Aí bate a pergunta certa: se está tudo passando pela mão de estranhos, o que impede um deles de simplesmente ler tudo pelo caminho?</p>
+    <p>Nos blocos anteriores, você viu que as suas coisas viajam por computadores dos outros e ficam guardadas no computador dos outros.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A resposta é uma palavra que assusta à toa: criptografia. É uma palavra grande e esquisita, e por baixo dela tem um cadeado. Só isso.</p>
+    <p>Aí bate a pergunta certa: se está tudo passando pela mão de estranhos, o que impede um deles de simplesmente ler tudo pelo caminho?</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Criptografia é embaralhar. Você escreve "oi, tudo bem?", e antes de a mensagem sair ela vira uma sopa de letra sem sentido, tipo "x9#kzP2". Só quem tem a chave certa consegue desembaralhar de volta. Pra qualquer outro, é um amontoado ilegível.</p>
+    <p>A resposta é uma palavra que assusta à toa: criptografia. É uma palavra grande e esquisita, e por baixo dela tem um cadeado. Só isso.</p>
   </section>
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>É por isso que o WhatsApp mostra que as conversas têm "criptografia de ponta a ponta": a sua mensagem viaja embaralhada, e só desembaralha na ponta, no telefone de quem recebe.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A mensagem &quot;oi&quot; vira &quot;x9#kzP2&quot; no caminho, e só volta a ser &quot;oi&quot; pra quem tem a chave."><rect x="24" y="52" width="64" height="40" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><text x="56" y="78" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="15" fill="#49c6bc">oi</text><path d="M96 72 H118 M110 65 L119 72 L110 79" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="124" y="52" width="72" height="40" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><text x="160" y="77" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#f0ede5" fill-opacity=".7">x9#kzP2</text><path d="M202 72 H224 M216 65 L225 72 L216 79" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="232" y="52" width="64" height="40" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><text x="264" y="78" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="15" fill="#49c6bc">oi</text><circle cx="252" cy="112" r="6" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M258 112 H278 M271 112 V118 M276 112 V116" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><text x="56" y="40" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">você escreve</text><text x="160" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">viaja assim</text><text x="264" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">com a chave</text></svg>
+    <p>Criptografia é embaralhar. Você escreve "oi, tudo bem?", e antes de a mensagem sair ela vira uma sopa de letra sem sentido, tipo "x9#kzP2".</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>Só quem tem a chave certa consegue desembaralhar de volta. Pra qualquer outro, é um amontoado ilegível.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>É por isso que o WhatsApp mostra que as conversas têm "criptografia de ponta a ponta": a sua mensagem viaja embaralhada, e só desembaralha na ponta, no telefone de quem recebe.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Criptografar uma mensagem é...</p>
     <div class="opts">
@@ -76,35 +87,51 @@
     <div class="exp" data-quando="errado">Não é apagar. É embaralhar, pra que estranho no caminho não consiga ler.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>E aqui está a parte que quase todo mundo entende errado. Esse cadeado protege a sua mensagem enquanto ela viaja pela estrada, passando pelos computadores dos outros. Ele não protege quando ela chega. No telefone de quem recebe, a mensagem abre, fica ali legível, e essa pessoa pode ler, tirar print, encaminhar. A criptografia tranca a estrada. Ela não tranca o destino.</p>
+    <p>E aqui está a parte que quase todo mundo entende errado. Esse cadeado protege a sua mensagem enquanto ela viaja pela estrada, passando pelos computadores dos outros.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A mensagem viaja trancada por um cadeado ao longo da estrada e chega aberta no celular de quem recebe, que pode tirar print e encaminhar."><rect x="18" y="48" width="32" height="54" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 76 H220" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M54 76 H220" stroke="#49c6bc" stroke-width="2" stroke-dasharray="6 6"/><rect x="124" y="66" width="24" height="20" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".2"/><path d="M129 66 V60 Q136 50 143 60 V66" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="228" y="44" width="38" height="64" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="238" y="58" width="18" height="15" rx="2" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M242 58 V52 Q248 44 254 52" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M272 64 L296 52 M288 50 L297 52 L293 60 M272 88 L296 100 M288 102 L297 100 L293 92" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="136" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">trancada na estrada</text><text x="247" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">aberta no destino</text></svg>
+    <p>Ele não protege quando ela chega. No telefone de quem recebe, a mensagem abre, fica ali legível, e essa pessoa pode ler, tirar print, encaminhar. A criptografia tranca a estrada. Ela não tranca o destino.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
     <p>Uma ressalva honesta: nem a criptografia é um cofre absoluto. Com uma ordem da Justiça, uma empresa pode ser obrigada a entregar o que tem, e ataques mais sofisticados às vezes contornam a proteção.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
-    <p>Mas repara no padrão: ninguém 'quebra' o cadeado, que é durão. Contornam por fora, pela empresa, pelo aparelho, ou por você, quando o celular fica aberto na mão de alguém ou você entrega a senha sem perceber. O furo quase sempre está numa porta que a gente deixou aberta, não no cadeado. E no dia a dia, a criptografia continua sendo uma das melhores proteções que existem.</p>
+    <p>Mas repara no padrão: ninguém 'quebra' o cadeado, que é durão. Contornam por fora, pela empresa, pelo aparelho, ou por você, quando o celular fica aberto na mão de alguém ou você entrega a senha sem perceber.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>O furo quase sempre está numa porta que a gente deixou aberta, não no cadeado. E no dia a dia, a criptografia continua sendo uma das melhores proteções que existem.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Abra uma conversa no WhatsApp e procure o aviso, lá no começo dela, dizendo que as mensagens são protegidas com criptografia de ponta a ponta. Protegidas de quem, exatamente?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>De estranhos no meio do caminho. O WhatsApp, e as empresas e computadores por onde a mensagem passa, não conseguem ler, porque pra eles é sopa de letra. O que esse aviso não diz é que a pessoa pra quem você mandou recebe a mensagem aberta, e pode fazer o que quiser com ela.</p></div>
+    <div class="body"><p>De estranhos no meio do caminho. O WhatsApp, e as empresas e computadores por onde a mensagem passa, não conseguem ler.</p></div>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>Pra eles, é sopa de letra. O que esse aviso não diz é que a pessoa pra quem você mandou recebe a mensagem aberta, e pode fazer o que quiser com ela.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Confira se o seu celular tem uma tranca pra abrir: uma senha, um PIN, a digital ou o rosto. (Procure nos ajustes por 'tela de bloqueio' ou 'segurança'.) Toda a proteção que a gente viu, a criptografia da mensagem e a senha da nuvem, só vale se ninguém conseguir pegar o seu telefone já aberto.</p>
+    <p>Confira se o seu celular tem uma tranca pra abrir: senha, PIN, digital ou rosto (procure nos ajustes por 'tela de bloqueio' ou 'segurança'). A criptografia da mensagem e a senha da nuvem só valem se ninguém conseguir pegar o seu telefone já aberto.</p>
     <button class="btn secundario" data-feito>Meu celular tem tranca pra abrir.</button>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você manda uma mensagem no WhatsApp, que tem criptografia de ponta a ponta. Quem consegue ler o que você escreveu?</p>
     <div class="opts">
@@ -116,7 +143,7 @@
     <div class="exp">A criptografia esconde a mensagem dos estranhos no meio do caminho. Na ponta, ela abre. E quem recebe fica com uma cópia que você não controla.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Mais uma luz. O cadeado não te assusta mais.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 5 (o terreno). 13 passos.
+  SALA 1 DA TRILHA, BLOCO 5 (o terreno). 20 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s5" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-e-iot.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-e-iot.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="13" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="20" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -48,20 +48,34 @@
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
     <p>Você provavelmente já viu essas três letras por aí: IoT. Numa caixa de produto, numa propaganda, num anúncio de TV nova. E provavelmente ninguém parou pra te dizer o que elas querem dizer.</p>
-    <p>Spoiler: você já convive com um monte de IoT todo dia, e talvez nem saiba o nome. No fim deste bloco, você vai olhar pra sua casa e reconhecer.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>IoT quer dizer "Internet das Coisas". A ideia cabe numa frase: são objetos do dia a dia que se conectam à internet. Só isso.</p>
+    <p>Spoiler: você já convive com um monte de IoT todo dia, e talvez nem saiba o nome. No fim deste bloco, você vai olhar pra sua casa e reconhecer.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Antes, quem entrava na internet era o computador e o celular, aparelhos que a gente já esperava que fossem de tecnologia. A novidade dos últimos anos é que coisas comuns, que não tinham nada a ver com internet, passaram a se conectar também. A televisão, a lâmpada, a fechadura, o relógio no seu pulso, a campainha com câmera, a caixinha que toca música. Até geladeira, aspirador e balança já entram nessa.</p>
+    <p>IoT quer dizer "Internet das Coisas". A ideia cabe numa frase: são objetos do dia a dia que se conectam à internet. Só isso.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Antes, quem entrava na internet era o computador e o celular, aparelhos que a gente já esperava que fossem de tecnologia.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>A novidade dos últimos anos é que coisas comuns, que não tinham nada a ver com internet, passaram a se conectar também.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>A televisão, a lâmpada, a fechadura, o relógio no seu pulso, a campainha com câmera, a caixinha que toca música. Até geladeira, aspirador e balança já entram nessa.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual desses é IoT, um objeto conectado à internet?</p>
     <div class="opts">
@@ -72,40 +86,61 @@
     <div class="exp" data-quando="errado">Todos eles são. IoT é qualquer objeto do dia a dia que entra na internet, não só a TV.</div>
   </section>
 
-  <!-- 6 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>Como cada um faz isso? Cada aparelho ganhou duas coisinhas: um sensor, que é um jeito de perceber o mundo (um microfone, uma câmera, um medidor de passos, um termômetro), e uma conexão, pra mandar o que ele percebe pra internet e receber ordens de volta. É isso que transforma uma lâmpada comum numa "lâmpada inteligente": ela ganhou um sensor e uma antena.</p>
+    <p>Como cada um faz isso? Cada aparelho ganhou duas coisinhas. Um sensor, que é um jeito de perceber o mundo (um microfone, uma câmera, um medidor de passos, um termômetro).</p>
   </section>
 
-  <!-- 7 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="texto">
-    <p>E tem a novidade de agora, a que muda o jogo em 2027: esses aparelhos passaram a ter IA dentro. Antes, a caixinha só tocava a música que você pedia. Agora ela entende o que você fala, conversa, responde. A câmera da campainha antes só gravava. Agora reconhece um rosto e te avisa quem chegou.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma lâmpada com um sensor pequeno e uma antena, mandando o que percebe pra internet e recebendo ordens de volta."><path d="M70 104 Q48 92 48 68 Q48 36 80 36 Q112 36 112 68 Q112 92 90 104 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 104 V118 H90 V104 M72 124 H88" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="70" r="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".3"/><path d="M112 52 L128 44 V30" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M134 34 Q140 30 134 24 M140 40 Q150 30 140 18" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M150 62 H222 M214 55 L223 62 L214 69" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M222 84 H150 M158 77 L149 84 L158 91" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 98 Q232 98 232 82 Q232 64 252 66 Q258 46 278 48 Q298 50 298 70 Q306 74 304 86 Q302 98 288 98 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="80" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sensor</text><text x="186" y="112" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">conexão</text><text x="268" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">internet</text></svg>
+    <p>E uma conexão, pra mandar o que ele percebe pra internet e receber ordens de volta. É isso que transforma uma lâmpada comum numa "lâmpada inteligente": ela ganhou um sensor e uma antena.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>E tem a novidade de agora, a que muda o jogo em 2027: esses aparelhos passaram a ter IA dentro.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>Antes, a caixinha só tocava a música que você pedia. Agora ela entende o que você fala, conversa, responde. A câmera da campainha antes só gravava. Agora reconhece um rosto e te avisa quem chegou.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="texto">
     <p>A IA saiu do computador e entrou nos objetos da sua casa. Quando a gente chegar na parte de IA, lá na frente, você já vai ter visto ela morando na sua sala de estar.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
-    <p>Isso tudo traz conveniência de verdade, e é bom. Só vale saber de uma coisa, sem susto: pra te servir, esses aparelhos coletam. A caixinha ouve pra entender, a TV anota pra recomendar, o relógio mede pra contar. Conveniência de um lado, o seu dado do outro. É um trato, e trato bom é o que a gente faz sabendo dos dois lados.</p>
+    <p>Isso tudo traz conveniência de verdade, e é bom. Só vale saber de uma coisa, sem susto: pra te servir, esses aparelhos coletam. A caixinha ouve pra entender, a TV anota pra recomendar, o relógio mede pra contar.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>Conveniência de um lado, o seu dado do outro. É um trato, e trato bom é o que a gente faz sabendo dos dois lados.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Uma caixinha de voz antiga só tocava a música que você mandava. A de hoje entende quando você fala 'estou com frio' e liga o aquecedor. O que ela ganhou?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Ela ganhou IA. Antes, o aparelho só seguia ordem exata. Agora ele entende o que você quis dizer, mesmo sem você usar as palavras certas, e decide o que fazer. É a mesma inteligência que a gente vai destrinchar lá na frente, só que já dentro de um objeto da sua casa. IoT com IA é a casa que não só se conecta, mas entende.</p></div>
+    <div class="body"><p>Ela ganhou IA. Antes, só seguia ordem exata. Agora entende o que você quis dizer, mesmo sem as palavras certas, e decide o que fazer.</p></div>
   </section>
 
-  <!-- 11 -->
+  <!-- 17 -->
+  <section class="passo" data-tipo="texto">
+    <p>É a mesma inteligência que a gente vai destrinchar lá na frente, só que já dentro de um objeto da sua casa. IoT com IA é a casa que não só se conecta, mas entende.</p>
+  </section>
+
+  <!-- 18 -->
   <section class="passo" data-tipo="tarefa">
     <p>Dá uma volta pela sua casa e conta quantos aparelhos se conectam à internet, além do celular e do computador. TV, caixinha, câmera, relógio, lâmpada, o que aparecer. Quase todo mundo se surpreende com o número. Você acabou de fazer o censo de IoT da sua casa.</p>
     <button class="btn secundario" data-feito>Contei os IoT da minha casa.</button>
   </section>
 
-  <!-- 12 -->
+  <!-- 19 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que faz de um objeto comum um aparelho IoT?</p>
     <div class="opts">
@@ -117,7 +152,7 @@
     <div class="exp">IoT é qualquer objeto que ganhou um sensor e uma conexão, de geladeira a relógio. E agora muitos ganharam IA também, o que os faz entender, não só obedecer.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 20 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Mais uma luz. Agora você reconhece um IoT quando vê.</h2>

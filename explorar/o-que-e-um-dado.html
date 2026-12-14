@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 2 (o terreno). 12 passos.
+  SALA 1 DA TRILHA, BLOCO 2 (o terreno). 17 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s2" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-e-um-dado.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-e-um-dado.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="17" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -62,10 +62,15 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>Tem um segundo tipo, invisível, que você não escreve. Em qual foto você parou pra olhar, e por quantos segundos. A que horas você está acordado no celular. Onde você esteve hoje. Com quem você troca mensagem todo dia. Você não digita nada disso, você emite, só de usar.</p>
+    <p>Tem um segundo tipo, invisível, que você não escreve. Em qual foto você parou pra olhar, e por quantos segundos. Até que horas você fica no celular. Onde você esteve hoje. Com quem você troca mensagem todo dia.</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>Você não digita nada disso, você emite, só de usar.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual desses também é um dado seu?</p>
     <div class="opts">
@@ -76,30 +81,51 @@
     <div class="exp" data-quando="errado">Quase. Nome e CPF são dado, mas o rastro invisível também é, e vale mais.</div>
   </section>
 
-  <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>Uma migalha dessas, sozinha, não vale quase nada. Ninguém se importa que você olhou um tênis por quatro segundos. O valor aparece quando juntam milhares de migalhas suas. Juntas, elas formam um retrato: o que você quer, o que você teme, a que horas você está cansado e compra por impulso. Esse retrato prevê você, e prever você é o que vale dinheiro.</p>
-  </section>
-
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>E é por isso que tanta coisa por aí é "de graça". O retrato que dá pra montar de você vale dinheiro, então o serviço sai sem cobrar em real, porque o pagamento é esse retrato. Não é maldade escondida, é o modelo. Saber disso já muda como você olha pra um aplicativo grátis.</p>
+    <p>Uma migalha dessas, sozinha, não vale quase nada. Ninguém se importa que você olhou um tênis por quatro segundos. O valor aparece quando juntam milhares de migalhas suas.</p>
   </section>
 
   <!-- 9 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Um app de lanterna, que só acende a luz, pede pra acessar seus contatos e sua localização. Pra que uma lanterna precisa saber onde você mora e quem são seus amigos?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Pra fazer luz, não precisa de nada disso. Precisa pra coletar. A lanterna é o serviço que te entregam, e o seu dado é o preço que você paga sem ver. A regra que fica: quando um aplicativo pede muito mais do que a função dele exige, o que ele quer é te conhecer melhor.</p></div>
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Pontinhos soltos, cada um uma migalha de dado, se juntam e formam o retrato de uma pessoa."><circle cx="30" cy="40" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="62" cy="34" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="92" cy="52" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="40" cy="70" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="76" cy="78" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="104" cy="92" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="28" cy="102" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="60" cy="112" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="96" cy="122" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="48" cy="132" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="86" cy="46" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="20" cy="84" r="3" fill="#f0ede5" fill-opacity=".55"/><path d="M130 82 H168 M160 75 L169 82 L160 89" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="262.0" cy="56.0" r="3" fill="#49c6bc"/><circle cx="259.6" cy="65.0" r="3" fill="#49c6bc"/><circle cx="253.0" cy="71.6" r="3" fill="#49c6bc"/><circle cx="244.0" cy="74.0" r="3" fill="#49c6bc"/><circle cx="235.0" cy="71.6" r="3" fill="#49c6bc"/><circle cx="228.4" cy="65.0" r="3" fill="#49c6bc"/><circle cx="226.0" cy="56.0" r="3" fill="#49c6bc"/><circle cx="228.4" cy="47.0" r="3" fill="#49c6bc"/><circle cx="235.0" cy="40.4" r="3" fill="#49c6bc"/><circle cx="244.0" cy="38.0" r="3" fill="#49c6bc"/><circle cx="253.0" cy="40.4" r="3" fill="#49c6bc"/><circle cx="259.6" cy="47.0" r="3" fill="#49c6bc"/><circle cx="206.0" cy="117.4" r="3" fill="#49c6bc"/><circle cx="215.5" cy="104.1" r="3" fill="#49c6bc"/><circle cx="225.0" cy="98.1" r="3" fill="#49c6bc"/><circle cx="234.5" cy="95.0" r="3" fill="#49c6bc"/><circle cx="244.0" cy="94.0" r="3" fill="#49c6bc"/><circle cx="253.5" cy="95.0" r="3" fill="#49c6bc"/><circle cx="263.0" cy="98.1" r="3" fill="#49c6bc"/><circle cx="272.5" cy="104.1" r="3" fill="#49c6bc"/><circle cx="282.0" cy="117.4" r="3" fill="#49c6bc"/><text x="64" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">migalhas</text><text x="244" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">retrato</text></svg>
+    <p>Juntas, elas formam um retrato: o que você quer, o que você teme, a que horas bate o cansaço e você compra por impulso. Esse retrato prevê você, e prever você é o que vale dinheiro.</p>
   </section>
 
   <!-- 10 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>No seu celular, entre nos ajustes e procure a lista de aplicativos. (No Android costuma estar em 'Aplicativos'. No iPhone, em 'Privacidade e Segurança'.) Abra um aplicativo que você usa bastante e olhe as permissões dele: localização, câmera, microfone, contatos. Ache uma permissão que não combina com o que o app faz. Um jogo de palavras não precisa do seu microfone. Desligue essa.</p>
-    <button class="btn secundario" data-feito>Olhei as permissões e desliguei uma.</button>
+  <section class="passo" data-tipo="texto">
+    <p>E é por isso que tanta coisa por aí é "de graça". O retrato que dá pra montar de você vale dinheiro, então o serviço sai sem cobrar em real, porque o pagamento é esse retrato.</p>
   </section>
 
   <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>Não é maldade escondida, é o modelo. Saber disso já muda como você olha pra um aplicativo grátis.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Um app de lanterna, que só acende a luz, pede pra acessar seus contatos e sua localização. Pra que uma lanterna precisa saber onde você mora e quem são seus amigos?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Pra fazer luz, não precisa de nada disso. Precisa pra coletar.</p></div>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>A lanterna é o serviço que te entregam, e o seu dado é o preço que você paga sem ver.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>A regra que fica: quando um aplicativo pede muito mais do que a função dele exige, o que ele quer é te conhecer melhor.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>No celular, entre nos ajustes e procure a lista de aplicativos (no Android, 'Aplicativos'; no iPhone, 'Privacidade e Segurança'). Abra um app que você usa bastante e olhe as permissões: localização, câmera, microfone, contatos. Desligue uma que não combina com o que ele faz, como um jogo de palavras com acesso ao microfone.</p>
+    <button class="btn secundario" data-feito>Olhei as permissões e desliguei uma.</button>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Um jogo gratuito pede acesso aos seus contatos e à sua localização o tempo todo. Qual é a explicação mais provável?</p>
     <div class="opts">
@@ -111,7 +137,7 @@
     <div class="exp">'De graça' quase sempre quer dizer que o pagamento é o seu dado. O jogo é real, e o retrato que ele monta de você também.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Mais uma luz acesa. Agora você enxerga os seus dados.</h2>

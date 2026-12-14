@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 3 (o terreno). 12 passos.
+  SALA 1 DA TRILHA, BLOCO 3 (o terreno). 14 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s3" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/a-nuvem.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/a-nuvem.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="12" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="14" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -56,6 +56,7 @@
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A photo goes up from your phone into a cloud, and inside the cloud there's a building full of a company's computers."><rect x="26" y="72" width="40" height="66" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="34" y="86" width="24" height="18" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><path d="M66 92 Q96 70 124 70" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M116 64 L125 70 L116 76" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 116 Q126 116 126 96 Q126 74 150 76 Q156 44 196 44 Q232 42 240 70 Q290 66 292 96 Q294 116 270 116 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-dasharray="5 5"/><rect x="176" y="62" width="64" height="54" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><rect x="186" y="72" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="76.5" r="1.8" fill="#ae30f2"/><rect x="186" y="86" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="90.5" r="1.8" fill="#ae30f2"/><rect x="186" y="100" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="104.5" r="1.8" fill="#ae30f2"/><text x="46" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your photo</text><text x="208" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">someone else's computer</text></svg>
     <p>The cloud is other people's computers. When you save a photo to the cloud, it ends up inside a giant computer owned by a company, kept in a warehouse full of machines, in some city, sometimes in another country.</p>
   </section>
 
@@ -77,28 +78,38 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>That's great for a real reason: if your phone breaks, falls in water or gets stolen, your photos don't disappear, because there's a copy kept on that faraway computer. The cloud is what saves you from losing everything.</p>
+    <p>That's great for a real reason: if your phone breaks, falls in water or gets stolen, your photos don't disappear, because there's a copy on that faraway computer. The cloud is what saves you from losing everything.</p>
   </section>
 
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>But you move in as a tenant. Your things stay in there, but the lock, the security and the rules belong to the company. If the building gets broken into, what leaks is yours, even if you did nothing wrong. If the company closes your account, you can end up locked out, without your own photos.</p>
+    <p>But you move in as a tenant. Your things stay in there, but the lock, the security and the rules belong to the company.</p>
   </section>
 
   <!-- 9 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">You take a photo on your phone and, without sending it to anyone, it shows up on its own on your computer and your tablet. How did it get to all three, if you took it on just one?</p>
-    <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>Because it didn't stay only on your phone. It went up to the cloud, the company's computer, and from there a copy came down to each of your devices. It's handy. And notice what that means: your photo went through someone else's computer before reaching your own tablet.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>If the building gets broken into, what leaks is yours, even if you did nothing wrong. If the company closes your account, you can end up locked out, without your own photos.</p>
   </section>
 
   <!-- 10 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>Find out where your photos are stored. On your phone, search settings for photo 'backup'. (On Android it's usually Google Photos. On iPhone, iCloud.) Check whether it's on, and which account it uses. Now the question that matters: do you know that account's password? If your phone disappeared today, could you log in from another device to get your photos back?</p>
-    <button class="btn secundario" data-feito="">I know where they are and how to log in.</button>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">You take a photo on your phone and, without sending it to anyone, it shows up on its own on your computer and your tablet. How did it get to all three, if you took it on just one?</p>
+    <button class="btn secundario" data-reveal="">see the answer ›</button>
+    <div class="body"><p>It went up to the cloud, the company's computer, and came down from there to each device.</p></div>
   </section>
 
   <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>It's handy. And notice what that means: your photo went through someone else's computer before reaching your own tablet.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>On your phone, search settings for photo 'backup' (on Android it's usually Google Photos; on iPhone, iCloud). Check whether it's on, and which account it uses. Do you know that account's password? If your phone disappeared today, could you log in from another device?</p>
+    <button class="btn secundario" data-feito="">I know where they are and how to log in.</button>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Your photos are stored 'in the cloud'. What does that mean, in practice?</p>
     <div class="opts">
@@ -110,7 +121,7 @@
     <div class="exp">The cloud is other people's computers. It's useful because it saves you if your phone breaks, and it calls for attention because your things live under someone else's lock.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light. The cloud stopped being a mystery.</h2>

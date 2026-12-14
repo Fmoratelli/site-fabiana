@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 2 (o terreno). 12 passos.
+  SALA 1 DA TRILHA, BLOCO 2 (o terreno). 17 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s2" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/o-que-e-um-dado.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-e-um-dado.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="12" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="17" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -61,10 +61,15 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>There's a second kind, invisible, that you don't write down: which photo you stopped to look at, and for how many seconds, how late you're up on your phone, where you were today, who you message every day. You don't type any of that. You give it off, just by using things.</p>
+    <p>There's a second kind, invisible, that you don't write down: which photo you stopped to look at, and for how many seconds, how late you're up on your phone, where you were today, who you message every day.</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>You don't type any of that. You give it off, just by using things.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these is also your data?</p>
     <div class="opts">
@@ -75,30 +80,51 @@
     <div class="exp" data-quando="errado">Almost. Name and ID number are data, but the invisible trail is too, and it's worth more.</div>
   </section>
 
-  <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>One of these crumbs, on its own, is worth almost nothing. Nobody cares that you looked at a pair of sneakers for four seconds. The value shows up when thousands of your crumbs get put together. Together they form a portrait: what you want, what you're afraid of, what time you're tired and buy on impulse. That portrait predicts you, and predicting you is what's worth money.</p>
-  </section>
-
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>That's why so many things out there are "free". The portrait someone can build of you is worth money, so the service doesn't charge you cash, because the payment is that portrait. It's not hidden evil, it's the business model. Just knowing this changes how you look at a free app.</p>
+    <p>One of these crumbs, on its own, is worth almost nothing. Nobody cares that you looked at a pair of sneakers for four seconds. The value shows up when thousands of your crumbs get put together.</p>
   </section>
 
   <!-- 9 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">A flashlight app, which only turns on the light, asks for access to your contacts and your location. Why would a flashlight need to know where you live and who your friends are?</p>
-    <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>To make light, it needs none of that. It needs it to collect. The flashlight is the service they hand you, and your data is the price you pay without seeing it. The rule to keep: when an app asks for much more than its job requires, what it wants is to get to know you better.</p></div>
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Loose dots, each a crumb of data, come together and form the portrait of a person."><circle cx="30" cy="40" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="62" cy="34" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="92" cy="52" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="40" cy="70" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="76" cy="78" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="104" cy="92" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="28" cy="102" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="60" cy="112" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="96" cy="122" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="48" cy="132" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="86" cy="46" r="3" fill="#f0ede5" fill-opacity=".55"/><circle cx="20" cy="84" r="3" fill="#f0ede5" fill-opacity=".55"/><path d="M130 82 H168 M160 75 L169 82 L160 89" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="262.0" cy="56.0" r="3" fill="#49c6bc"/><circle cx="259.6" cy="65.0" r="3" fill="#49c6bc"/><circle cx="253.0" cy="71.6" r="3" fill="#49c6bc"/><circle cx="244.0" cy="74.0" r="3" fill="#49c6bc"/><circle cx="235.0" cy="71.6" r="3" fill="#49c6bc"/><circle cx="228.4" cy="65.0" r="3" fill="#49c6bc"/><circle cx="226.0" cy="56.0" r="3" fill="#49c6bc"/><circle cx="228.4" cy="47.0" r="3" fill="#49c6bc"/><circle cx="235.0" cy="40.4" r="3" fill="#49c6bc"/><circle cx="244.0" cy="38.0" r="3" fill="#49c6bc"/><circle cx="253.0" cy="40.4" r="3" fill="#49c6bc"/><circle cx="259.6" cy="47.0" r="3" fill="#49c6bc"/><circle cx="206.0" cy="117.4" r="3" fill="#49c6bc"/><circle cx="215.5" cy="104.1" r="3" fill="#49c6bc"/><circle cx="225.0" cy="98.1" r="3" fill="#49c6bc"/><circle cx="234.5" cy="95.0" r="3" fill="#49c6bc"/><circle cx="244.0" cy="94.0" r="3" fill="#49c6bc"/><circle cx="253.5" cy="95.0" r="3" fill="#49c6bc"/><circle cx="263.0" cy="98.1" r="3" fill="#49c6bc"/><circle cx="272.5" cy="104.1" r="3" fill="#49c6bc"/><circle cx="282.0" cy="117.4" r="3" fill="#49c6bc"/><text x="64" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">crumbs</text><text x="244" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">portrait</text></svg>
+    <p>Together they form a portrait: what you want, what you're afraid of, what time you're tired and buy on impulse. That portrait predicts you, and predicting you is what's worth money.</p>
   </section>
 
   <!-- 10 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>On your phone, go into settings and look for the list of apps. (On Android it's usually under 'Apps'. On iPhone, under 'Privacy &amp; Security'.) Open an app you use a lot and look at its permissions: location, camera, microphone, contacts. Find a permission that doesn't match what the app does. A word game doesn't need your microphone. Turn that one off.</p>
-    <button class="btn secundario" data-feito="">I checked the permissions and turned one off.</button>
+  <section class="passo" data-tipo="texto">
+    <p>That's why so many things out there are "free". The portrait someone can build of you is worth money, so the service doesn't charge you cash, because the payment is that portrait.</p>
   </section>
 
   <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>It's not hidden evil, it's the business model. Just knowing this changes how you look at a free app.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">A flashlight app, which only turns on the light, asks for access to your contacts and your location. Why would a flashlight need to know where you live and who your friends are?</p>
+    <button class="btn secundario" data-reveal="">see the answer ›</button>
+    <div class="body"><p>To make light, it needs none of that. It needs it to collect.</p></div>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>The flashlight is the service they hand you, and your data is the price you pay without seeing it.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>The rule to keep: when an app asks for much more than its job requires, what it wants is to get to know you better.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>On your phone, go into settings and look for the list of apps (on Android, 'Apps'; on iPhone, 'Privacy &amp; Security'). Open an app you use a lot and look at its permissions: location, camera, microphone, contacts. Turn off one that doesn't fit, like a word game with microphone access.</p>
+    <button class="btn secundario" data-feito="">I checked the permissions and turned one off.</button>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">A free game asks for access to your contacts and your location all the time. What's the most likely explanation?</p>
     <div class="opts">
@@ -110,7 +136,7 @@
     <div class="exp">'Free' almost always means the payment is your data. The game is real, and so is the portrait it builds of you.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light on. Now you can see your data.</h2>

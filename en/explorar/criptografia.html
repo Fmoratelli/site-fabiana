@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 4 (o terreno). 13 passos.
+  SALA 1 DA TRILHA, BLOCO 4 (o terreno). 18 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s4" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/criptografia.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/criptografia.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="13" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="18" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -46,25 +46,36 @@
 
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
-    <p>In the earlier blocks, you saw that your things travel through other people's computers and get stored on other people's computers. That raises the right question: if everything passes through strangers' hands, what stops one of them from just reading it all along the way?</p>
+    <p>In the earlier blocks, you saw that your things travel through other people's computers and get stored on other people's computers.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>The answer is a word that scares people for no reason: encryption. It's a big, strange word, and underneath it there's a padlock. That's all.</p>
+    <p>That raises the right question: if everything passes through strangers' hands, what stops one of them from just reading it all along the way?</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Encrypting means scrambling. You write "hi, how are you?", and before the message leaves it turns into meaningless alphabet soup, something like "x9#kzP2". Only someone with the right key can unscramble it. For anyone else, it's an unreadable jumble.</p>
+    <p>The answer is a word that scares people for no reason: encryption. It's a big, strange word, and underneath it there's a padlock. That's all.</p>
   </section>
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>That's why WhatsApp says conversations are "end-to-end encrypted": your message travels scrambled, and only unscrambles at the end, on the phone of the person who receives it.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="The message &quot;hi&quot; becomes &quot;x9#kzP2&quot; along the way, and only turns back into &quot;hi&quot; for whoever has the key."><rect x="24" y="52" width="64" height="40" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><text x="56" y="78" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="15" fill="#49c6bc">hi</text><path d="M96 72 H118 M110 65 L119 72 L110 79" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="124" y="52" width="72" height="40" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><text x="160" y="77" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#f0ede5" fill-opacity=".7">x9#kzP2</text><path d="M202 72 H224 M216 65 L225 72 L216 79" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="232" y="52" width="64" height="40" rx="6" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".08"/><text x="264" y="78" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="15" fill="#49c6bc">hi</text><circle cx="252" cy="112" r="6" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M258 112 H278 M271 112 V118 M276 112 V116" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round"/><text x="56" y="40" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">you write</text><text x="160" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">it travels like this</text><text x="264" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">with the key</text></svg>
+    <p>Encrypting means scrambling. You write "hi, how are you?", and before the message leaves it turns into meaningless alphabet soup, something like "x9#kzP2".</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>Only someone with the right key can unscramble it. For anyone else, it's an unreadable jumble.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>That's why WhatsApp says conversations are "end-to-end encrypted": your message travels scrambled, and only unscrambles at the end, on the phone of the person who receives it.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Encrypting a message means...</p>
     <div class="opts">
@@ -75,35 +86,51 @@
     <div class="exp" data-quando="errado">It's not deleting. It's scrambling, so strangers along the way can't read it.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
-    <p>And here's the part almost everyone gets wrong. That padlock protects your message while it travels down the road, through other people's computers. It doesn't protect it once it arrives. On the receiver's phone, the message opens and sits there readable, and that person can read it, take a screenshot, forward it. Encryption locks the road. It doesn't lock the destination.</p>
+    <p>And here's the part almost everyone gets wrong. That padlock protects your message while it travels down the road, through other people's computers.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="The message travels locked by a padlock along the road and arrives open on the receiver's phone, where it can be screenshotted and forwarded."><rect x="18" y="48" width="32" height="54" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 76 H220" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M54 76 H220" stroke="#49c6bc" stroke-width="2" stroke-dasharray="6 6"/><rect x="124" y="66" width="24" height="20" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".2"/><path d="M129 66 V60 Q136 50 143 60 V66" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="228" y="44" width="38" height="64" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="238" y="58" width="18" height="15" rx="2" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M242 58 V52 Q248 44 254 52" stroke="#ae30f2" stroke-width="2" fill="none"/><path d="M272 64 L296 52 M288 50 L297 52 L293 60 M272 88 L296 100 M288 102 L297 100 L293 92" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="136" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">locked on the road</text><text x="247" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">open at the end</text></svg>
+    <p>It doesn't protect it once it arrives. On the receiver's phone, the message opens and sits there readable, and that person can read it, take a screenshot, forward it. Encryption locks the road. It doesn't lock the destination.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
     <p>An honest caveat: even encryption isn't an absolute vault. With a court order, a company can be forced to hand over what it has, and more sophisticated attacks sometimes get around the protection.</p>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
-    <p>But notice the pattern: nobody 'breaks' the padlock, which is tough. They go around it, through the company, through the device, or through you, when your phone is left unlocked in someone's hand or you give away your password without noticing. The weak spot is almost always a door we left open, not the padlock. And day to day, encryption is still one of the best protections there is.</p>
+    <p>But notice the pattern: nobody 'breaks' the padlock, which is tough. They go around it, through the company, through the device, or through you, when your unlocked phone is in someone's hand or you give away your password without noticing.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>The weak spot is almost always a door we left open, not the padlock. And day to day, encryption is still one of the best protections there is.</p>
+  </section>
+
+  <!-- 14 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Open a WhatsApp conversation and look for the notice, right at the top, saying messages are protected with end-to-end encryption. Protected from whom, exactly?</p>
     <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>From strangers along the way. WhatsApp, and the companies and computers the message passes through, can't read it, because to them it's alphabet soup. What the notice doesn't say is that the person you sent it to gets the message unlocked, and can do whatever they want with it.</p></div>
+    <div class="body"><p>From strangers along the way. WhatsApp, and the companies and computers the message passes through, can't read it.</p></div>
   </section>
 
-  <!-- 11 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>To them, it's alphabet soup. What the notice doesn't say is that the person you sent it to gets the message unlocked, and can do whatever they want with it.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Check that your phone has a lock to open it: a password, a PIN, a fingerprint or your face. (Search settings for 'lock screen' or 'security'.) All the protection we've seen, the encryption of the message and the password on the cloud, only counts if nobody can grab your phone already unlocked.</p>
+    <p>Check that your phone has a lock to open it: a password, a PIN, a fingerprint or your face (search settings for 'lock screen' or 'security'). The encryption of the message and the password on the cloud only count if nobody can grab your phone already unlocked.</p>
     <button class="btn secundario" data-feito="">My phone has a lock to open it.</button>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You send a message on WhatsApp, which has end-to-end encryption. Who can read what you wrote?</p>
     <div class="opts">
@@ -115,7 +142,7 @@
     <div class="exp">Encryption hides the message from strangers along the way. At the end, it opens. And whoever receives it keeps a copy you don't control.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light. The padlock doesn't scare you anymore.</h2>

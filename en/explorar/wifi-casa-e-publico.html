@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 8 (o terreno). 12 passos.
+  SALA 1 DA TRILHA, BLOCO 8 (o terreno). 17 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s8" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/wifi-casa-e-publico.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/wifi-casa-e-publico.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="12" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="17" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -56,15 +56,26 @@
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Think of wifi as a gate into the internet. The one at home has a password that only you and the people you let in know. It's your gate, at your house. Whoever is in there is someone you chose.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="On one side, the house with its gate closed by a password. On the other, an open gate in a square, with several people passing through."><path d="M24 74 L74 36 L124 74 V128 H24 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".05" stroke-linejoin="round"/><path d="M58 128 V92 H90 V128 M66 92 V128 M74 92 V128 M82 92 V128" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="66" y="104" width="16" height="13" rx="2" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><path d="M69 104 V100 Q74 94 79 100 V104" stroke="#49c6bc" stroke-width="2" fill="none"/><path d="M156 128 V84 M232 128 V84" stroke="#ae30f2" stroke-width="2" stroke-opacity=".7"/><path d="M156 86 L180 70 M232 86 L208 70" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M146 128 H306" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><circle cx="184" cy="94" r="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M184 99 V114 M184 104 L178 109 M184 104 L190 109 M184 114 L179 124 M184 114 L189 124" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><circle cx="206" cy="94" r="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M206 99 V114 M206 104 L200 109 M206 104 L212 109 M206 114 L201 124 M206 114 L211 124" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><circle cx="262" cy="92" r="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M262 97 V112 M262 102 L256 107 M262 102 L268 107 M262 112 L257 122 M262 112 L267 122" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><circle cx="288" cy="96" r="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M288 101 V116 M288 106 L282 111 M288 106 L294 111 M288 116 L283 126 M288 116 L293 126" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><text x="74" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">gate with password</text><text x="226" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">open gate</text></svg>
+    <p>Think of wifi as a gate into the internet. The one at home has a password that only you and the people you let in know.</p>
   </section>
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>Public wifi is a different story. It's an open gate in a town square: handy, and open to everyone. Since you don't know who else is connected there, the rules change a little, the same way that in a square you do some things and save others for home. It's no place for panic. It's a place for common sense.</p>
+    <p>It's your gate, at your house. Whoever is in there is someone you chose.</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>Public wifi is a different story. It's an open gate in a town square: handy, and open to everyone.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>Since you don't know who else is connected there, the rules change a little, just as in a square you do some things and save others for home. It's no place for panic. It's a place for common sense.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">The free wifi at the café is more like...</p>
     <div class="opts">
@@ -75,30 +86,45 @@
     <div class="exp" data-quando="errado">Almost. It's open, more square than house.</div>
   </section>
 
-  <!-- 7 -->
-  <section class="passo" data-tipo="texto">
-    <p>Now some good news, carried over from the padlock on the message. When you go to a site with a padlock, your conversation with that site travels scrambled, even on the square's wifi. So the stranger on the network sees that you went to the bank's site, but can't read what you typed in there. The padlock protects you quite a bit, even at the open gate.</p>
-  </section>
-
-  <!-- 8 -->
-  <section class="passo" data-tipo="texto">
-    <p>The simple rule: on public wifi, you can browse, read the news, watch videos. But serious things, the bank, a purchase typing in your card, an important login, leave for when you're at your own gate, at home, or on your phone's own data. What you'd do in plain view of strangers in a square, go ahead. The rest, save for home.</p>
-  </section>
-
   <!-- 9 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">You're at the airport and two networks show up: 'Airport_WiFi' and 'Airport_WiFi_Free_Turbo'. Which one is more likely to be a trap, and why?</p>
-    <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>The second one deserves suspicion. Names with 'free', 'turbo' or 'fast' tacked on, imitating the official name, are a common trick: the scammer creates a similar network so you connect to theirs thinking it's the venue's. When in doubt, the simple way out is to ask a staff member which wifi is the official one.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Now some good news, carried over from the padlock on the message. When you go to a site with a padlock, your conversation with that site travels scrambled, even on the square's wifi.</p>
   </section>
 
   <!-- 10 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>Grab your phone and open the list of available wifi networks, wherever you are. See how many show up, and notice that several have a padlock (they ask for a password) and others don't (they're open). Now look at your home network and confirm that it asks for a password. If it's open, with no password, now's the time to make a note to ask someone to lock it, because an open house is a square.</p>
-    <button class="btn secundario" data-feito="">I looked at the networks and checked my home one.</button>
+  <section class="passo" data-tipo="texto">
+    <p>So the stranger on the network sees that you went to the bank's site, but can't read what you typed in there. The padlock protects you quite a bit, even at the open gate.</p>
   </section>
 
   <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>The simple rule: on public wifi, you can browse, read the news, watch videos. What you'd do in plain view of strangers in a square, go ahead.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>But serious things, the bank, a purchase typing in your card, an important login, leave for when you're at your own gate, at home, or on your phone's own data. The rest, save for home.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">You're at the airport and two networks show up: 'Airport_WiFi' and 'Airport_WiFi_Free_Turbo'. Which one is more likely to be a trap, and why?</p>
+    <button class="btn secundario" data-reveal="">see the answer ›</button>
+    <div class="body"><p>The second one deserves suspicion. Names with 'free', 'turbo' or 'fast' tacked on, imitating the official name, are a common trick.</p></div>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>The scammer creates a similar network so you connect to theirs thinking it's the venue's. When in doubt, ask a staff member which wifi is the official one.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Open the list of wifi networks on your phone. Several have a padlock (they ask for a password) and others are open. Check that your home network asks for a password. If it's open, make a note to get it locked, because an open house is a square.</p>
+    <button class="btn secundario" data-feito="">I looked at the networks and checked my home one.</button>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You're on a café's public wifi. What's the most sensible thing to do?</p>
     <div class="opts">
@@ -110,7 +136,7 @@
     <div class="exp">At the square's open gate, the padlock already protects quite a bit, and common sense covers the rest: serious things are for a network you trust.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light. You know where it's safe to connect.</h2>

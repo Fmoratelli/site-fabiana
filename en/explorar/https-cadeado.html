@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 7 (o cadeado). 13 passos.
+  SALA 1 DA TRILHA, BLOCO 7 (o cadeado). 17 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s7" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/https-cadeado.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/https-cadeado.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="13" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="17" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -71,10 +71,16 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>A scam site can have a padlock too. Putting encryption on a page has become easy and cheap, so the scammer puts the padlock on their fake page just the same. Their padlock even works: your conversation with the fake site is nicely scrambled. The catch is that you're talking, in private, with a thief.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A page with the padlock in the address bar, which protects the conversation, but the page itself is fake, marked in purple."><rect x="70" y="28" width="180" height="108" rx="6" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".05"/><rect x="82" y="38" width="156" height="18" rx="9" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="90" y="42" width="11" height="9" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".25"/><path d="M92 42 V39 Q95.5 34 99 39 V42" stroke="#49c6bc" stroke-width="1.6" fill="none"/><path d="M108 47 H200" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><path d="M90 74 H230 M90 90 H200" stroke="#ae30f2" stroke-width="2" stroke-opacity=".5"/><rect x="90" y="104" width="64" height="20" rx="4" stroke="#ae30f2" stroke-width="2" fill="none"/><text x="84" y="18" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">protected conversation</text><text x="160" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">fake site</text></svg>
+    <p>A scam site can have a padlock too. Putting encryption on a page has become easy and cheap, so scammers put the padlock on their fake page just the same.</p>
   </section>
 
   <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>The padlock even works: your conversation with the fake site is nicely scrambled. The catch is that you're talking, in private, with someone out to rob you.</p>
+  </section>
+
+  <!-- 9 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Can a scam site have the little padlock next to the address?</p>
     <div class="opts">
@@ -85,25 +91,40 @@
     <div class="exp" data-quando="errado">It can. Adding a padlock became easy, and scammers add one too.</div>
   </section>
 
-  <!-- 9 -->
-  <section class="passo" data-tipo="texto">
-    <p>So think of the padlock as the answer to a single question: is my conversation with this site protected from snoops along the way? Yes. But there's another question it doesn't even try to answer: is this site honest, is it really who it says it is? You answer that one, by reading the address calmly, the way you learned in the last block.</p>
-  </section>
-
   <!-- 10 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">You land on a page that's a perfect copy of your bank's site, with the padlock right there, next to the address. Does the padlock prove this is the real bank?</p>
-    <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>It doesn't. The padlock only says your conversation with that page is scrambled. It could be scrambled with the real bank, or with a scammer who copied the bank's look. To know who you're talking to, the padlock doesn't help. What helps is reading the address and finding the site's name before the first slash, as you saw in the last block.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>So think of the padlock as the answer to a single question: is my conversation with this site protected from snoops along the way? Yes.</p>
   </section>
 
   <!-- 11 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>In your phone or computer browser, go to a site you use and tap the padlock next to the address. A small window with information about the connection will open. Notice that it talks about the connection being secure or protected, and says nothing about the company being trustworthy. The padlock takes care of the road, and checking who owns the address is still up to you.</p>
-    <button class="btn secundario" data-feito="">I clicked the padlock and saw what it says.</button>
+  <section class="passo" data-tipo="texto">
+    <p>But there's another question it doesn't even try to answer: is this site honest, is it really who it says it is? You answer that one, by reading the address calmly, the way you learned in the last block.</p>
   </section>
 
   <!-- 12 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">You land on a page that's a perfect copy of your bank's site, with the padlock right there, next to the address. Does the padlock prove this is the real bank?</p>
+    <button class="btn secundario" data-reveal="">see the answer ›</button>
+    <div class="body"><p>It doesn't. The padlock only says your conversation with that page is scrambled.</p></div>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <p>It could be scrambled with the real bank, or with a scammer who copied the bank's look. To know who you're talking to, the padlock doesn't help.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <p>What helps is reading the address and finding the site's name before the first slash, as you saw in the last block.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>In your browser, go to a site and tap the padlock next to the address. A small window about the connection opens. It says the connection is secure, and nothing about the company being trustworthy. The padlock takes care of the road. Checking who owns the address is up to you.</p>
+    <button class="btn secundario" data-feito="">I clicked the padlock and saw what it says.</button>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You open a page with the little padlock next to the address. What does that padlock guarantee?</p>
     <div class="opts">
@@ -115,7 +136,7 @@
     <div class="exp">The padlock protects the conversation from snoops along the way. It doesn't tell you whether the site is honest. Scammers have padlocks too, so checking the address is still up to you.</div>
   </section>
 
-  <!-- 13 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light. The padlock won't fool you anymore.</h2>

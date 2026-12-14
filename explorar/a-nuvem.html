@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 3 (o terreno). 12 passos.
+  SALA 1 DA TRILHA, BLOCO 3 (o terreno). 14 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   data-sala="s3" casa com o data-id do bloco na HUB (/explorar/index.html).
 -->
@@ -31,7 +31,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/a-nuvem.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/a-nuvem.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -57,6 +57,7 @@
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma foto sobe do seu celular pra uma nuvem, e dentro da nuvem há um prédio cheio de computadores de uma empresa."><rect x="26" y="72" width="40" height="66" rx="7" stroke="#49c6bc" stroke-width="2" fill="none"/><rect x="34" y="86" width="24" height="18" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><path d="M66 92 Q96 70 124 70" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M116 64 L125 70 L116 76" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 116 Q126 116 126 96 Q126 74 150 76 Q156 44 196 44 Q232 42 240 70 Q290 66 292 96 Q294 116 270 116 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-dasharray="5 5"/><rect x="176" y="62" width="64" height="54" rx="3" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><rect x="186" y="72" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="76.5" r="1.8" fill="#ae30f2"/><rect x="186" y="86" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="90.5" r="1.8" fill="#ae30f2"/><rect x="186" y="100" width="44" height="9" rx="2" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-opacity=".7"/><circle cx="224" cy="104.5" r="1.8" fill="#ae30f2"/><text x="46" y="156" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sua foto</text><text x="208" y="140" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">computador de outra pessoa</text></svg>
     <p>A nuvem é o computador dos outros. Quando você salva uma foto na nuvem, ela vai parar dentro de um computador gigante de uma empresa, guardado num galpão cheio de máquinas, em alguma cidade, às vezes em outro país.</p>
   </section>
 
@@ -78,28 +79,38 @@
 
   <!-- 7 -->
   <section class="passo" data-tipo="texto">
-    <p>Isso é ótimo por um motivo de verdade: se o seu celular quebrar, cair na água ou for roubado, as suas fotos não somem, porque existe uma cópia guardada nesse computador longe. A nuvem é o que te salva de perder tudo.</p>
+    <p>Isso é ótimo por um motivo: se o seu celular quebrar, cair na água ou for roubado, as suas fotos não somem, porque existe uma cópia nesse computador longe. A nuvem é o que te salva de perder tudo.</p>
   </section>
 
   <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>Só que você entra ali como inquilino. As suas coisas ficam lá dentro, mas a fechadura, a segurança e as regras são da empresa. Se o prédio for invadido, o que vaza é o seu, mesmo que você não tenha feito nada errado. Se a empresa fechar a sua conta, você pode ficar do lado de fora, sem as suas próprias fotos.</p>
+    <p>Só que ali você mora de aluguel. As suas coisas ficam lá dentro, mas a fechadura, a segurança e as regras são da empresa.</p>
   </section>
 
   <!-- 9 -->
-  <section class="passo" data-tipo="revelar">
-    <p class="q">Você tira uma foto no celular e, sem mandar pra ninguém, ela aparece sozinha no seu computador e no seu tablet. Como ela chegou nos três, se você tirou em um só?</p>
-    <button class="btn secundario" data-reveal>ver a resposta ›</button>
-    <div class="body"><p>Porque ela não ficou só no seu celular. Ela subiu pra nuvem, o computador da empresa, e de lá desceu uma cópia pra cada aparelho seu. É prático. E repara no que isso quer dizer: a sua foto passou pelo computador de outra pessoa antes de chegar no seu próprio tablet.</p></div>
+  <section class="passo" data-tipo="texto">
+    <p>Se o prédio for invadido, o que vaza é o seu, mesmo que você não tenha feito nada errado. Se a empresa fechar a sua conta, você pode ficar do lado de fora, sem as suas próprias fotos.</p>
   </section>
 
   <!-- 10 -->
-  <section class="passo" data-tipo="tarefa">
-    <p>Descubra onde as suas fotos estão guardadas. No celular, procure nos ajustes por 'backup' ou 'cópia' de fotos. (No Android costuma ser o Google Fotos. No iPhone, o iCloud.) Veja se está ligado, e em qual conta. Agora a pergunta que importa: você sabe a senha dessa conta? Se o seu celular sumisse hoje, você conseguiria entrar nela de outro aparelho pra recuperar as suas fotos?</p>
-    <button class="btn secundario" data-feito>Sei onde estão e sei entrar.</button>
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Você tira uma foto no celular e, sem mandar pra ninguém, ela aparece sozinha no seu computador e no seu tablet. Como ela chegou nos três, se você tirou em um só?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Ela subiu pra nuvem, o computador da empresa, e de lá desceu uma cópia pra cada aparelho seu.</p></div>
   </section>
 
   <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>É prático. E repara no que isso quer dizer: a sua foto passou pelo computador de outra pessoa antes de chegar no seu próprio tablet.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>No celular, procure nos ajustes onde fica o 'backup' ou a 'cópia' de fotos (no Android, costuma ser o Google Fotos; no iPhone, o iCloud). Veja se está ligado, e em qual conta. Você sabe a senha dessa conta? Se o celular sumisse hoje, conseguiria entrar nela de outro aparelho?</p>
+    <button class="btn secundario" data-feito>Sei onde estão e sei entrar.</button>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">As suas fotos estão guardadas 'na nuvem'. O que isso quer dizer, na prática?</p>
     <div class="opts">
@@ -111,7 +122,7 @@
     <div class="exp">A nuvem é o computador dos outros. É útil porque te salva se o celular quebrar, e pede atenção porque as suas coisas moram sob a fechadura de outra pessoa.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Mais uma luz. A nuvem parou de ser mistério.</h2>

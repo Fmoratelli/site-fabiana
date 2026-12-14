@@ -23,7 +23,7 @@
 <script defer="" src="/explorar/passos.js"></script>
 </head>
 <!--
-  SALA 1 DA TRILHA, BLOCO 6 (o cadeado). 14 passos.
+  SALA 1 DA TRILHA, BLOCO 6 (o cadeado). 18 passos.
   Montada a partir do _passos.html. Usa entrada, texto, pergunta, revelar, tarefa, vitória.
   Os endereços de exemplo ficam cada um em bloco .url, na própria tela.
   data-sala="s6" casa com o data-id do bloco na HUB (/explorar/index.html).
@@ -32,7 +32,7 @@
 <header class="topo">
 <a aria-label="leave the block and go back to the trail" class="sair" href="/en/explorar/">×</a>
 <div class="idioma" data-idioma><a href="/explorar/link-e-url.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/link-e-url.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-<div aria-label="block progress" aria-valuemax="14" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
+<div aria-label="block progress" aria-valuemax="18" aria-valuemin="1" aria-valuenow="1" class="barra" role="progressbar"><i></i></div>
 <span aria-hidden="true" class="contagem"></span>
 </header>
 <main class="palco">
@@ -48,51 +48,66 @@
   <!-- 2 -->
   <section class="passo" data-tipo="texto">
     <p>You click dozens of links a day. In a message, an e-mail, a search result. Almost always without looking at where that link really goes.</p>
-    <p>A website's address has a name: URL. It's that text that starts with "www" and has dots in the middle. Hardly anyone learned to read it, and reading it is one of the simplest, most protective things you can do.</p>
   </section>
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>A link is text in costume. What shows up for you can be one thing, and the real destination another. The blue underlined name "Banco do Brasil" can take you anywhere, because the text you see and the address it points to are two separate things.</p>
+    <p>A website's address is that text that starts with "www" and has dots in the middle. Its name is <b>URL</b>.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>So the part that matters is the real address, the URL. And inside it there's one piece that matters most: the site's name, right before the first slash.</p>
+    <p>Hardly anyone learned to read it, and reading it is one of the simplest, most protective things you can do.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A link that says &quot;your bank&quot;, blue and underlined, points to a different site, which is the real destination."><text x="76" y="64" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" fill="#49c6bc">your bank</text><path d="M30 72 H122" stroke="#49c6bc" stroke-width="2"/><path d="M76 82 Q100 124 196 104" stroke="#ae30f2" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M188 98 L197 104 L189 111" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="204" y="70" width="96" height="66" rx="5" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".06"/><path d="M204 84 H300" stroke="#ae30f2" stroke-width="2" stroke-opacity=".6"/><path d="M216 100 H276 M216 114 H262" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".4"/><text x="76" y="34" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">what you see</text><text x="252" y="56" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">where it goes</text></svg>
+    <p>A link is text in costume. What shows up for you can be one thing, and the real destination another.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>The blue underlined name "Banco do Brasil" can take you anywhere, because the text you see and the address it points to are two separate things.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>So the part that matters is the real address, the URL. And inside it there's one piece that matters most: the site's name, right before the first slash.</p>
+  </section>
+
+  <!-- 8 -->
   <section class="passo" data-tipo="texto">
     <span class="url"><i>www.</i><wbr/><b>yourbank.com.br</b><wbr/><i>/login</i></span>
     <p>The site's name is <code>yourbank.com.br</code> (the house). The <code>/login</code> after the slash is just a room inside it.</p>
   </section>
 
-  <!-- 6 -->
+  <!-- 9 -->
   <section class="passo" data-tipo="texto">
     <p>Three common disguises. Swapping a letter:</p>
     <span class="url"><i>yourba<b>m</b>k.com.br</i></span>
   </section>
 
-  <!-- 7 -->
+  <!-- 10 -->
   <section class="passo" data-tipo="texto">
     <p>Hanging the real name in front as bait:</p>
     <span class="url"><i>yourbank.com.br.</i><wbr/><b>secure-access.net</b></span>
     <p>where the real name is <code>secure-access.net</code>.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
     <p>Swapping the ending:</p>
     <span class="url"><i>yourbank<b>.net</b></i></span>
     <span class="url"><i>yourbank<b>.info</b></i></span>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
     <p>The rule that solves almost everything: the site's name is the piece stuck right before the first slash. Read from the slash backwards and you'll find the real name.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">In the address</p>
     <span class="url"><i>www.</i><wbr/><i>goodshop.com.br</i><wbr/><i>/deals</i></span>
@@ -105,22 +120,27 @@
     <div class="exp" data-quando="errado">Almost. The name is what comes before the first slash: <code>goodshop.com.br</code>.</div>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Which of these goes to your bank's real website, and which is a scam?</p>
     <span class="url"><span class="n">1</span><i>www.</i><wbr/><i>yourbank.com.br</i><wbr/><i>/cards</i></span>
     <span class="url"><span class="n">2</span><i>www.</i><wbr/><i>yourbank.com.br.</i><wbr/><i>customer-rewards.net</i><wbr/><i>/claim</i></span>
     <button class="btn secundario" data-reveal="">see the answer ›</button>
-    <div class="body"><p>The first one is the real house: the name, right before the first slash, is <code>yourbank.com.br</code>. The <code>/cards</code> is just a room inside. In the second, read from the slash backwards: the name stuck before the first slash is <code>customer-rewards.net</code>, a strange site. The <code>yourbank.com.br</code> up front is bait hung there to win your trust. The second one is a scam.</p></div>
+    <div class="body"><p>The first one is the real house: the name, right before the first slash, is <code>yourbank.com.br</code>, and the <code>/cards</code> is just a room inside. The second one is a scam.</p></div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>In the second, read from the slash backwards: the name stuck before the first slash is <code>customer-rewards.net</code>, a strange site. The <code>yourbank.com.br</code> up front is bait hung there to win your trust.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="tarefa">
-    <p>On a computer, without clicking, hover the mouse over a link and look at the bottom corner of the screen: the real address it leads to shows up. On a phone, press and hold the link without letting go, and a small window shows the address before you go in. Do it once, with any link, and see whether the link's text and the real address are the same thing.</p>
+    <p>On a computer, without clicking, hover the mouse over a link and look at the bottom corner of the screen: the real address shows up. On a phone, press and hold the link, and a small window shows the address before you go in. Check if the text and the real address match.</p>
     <button class="btn secundario" data-feito="">Done, I saw the real address.</button>
   </section>
 
-  <!-- 13 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You get a link that reads</p>
     <span class="url"><i>www.</i><wbr/><i>yourbank.com.br.</i><wbr/><i>access-now.net</i></span>
@@ -134,7 +154,7 @@
     <div class="exp">The site's name is the piece stuck before the first slash: <code>access-now.net</code>. Everything before it can be bait. Read from the slash backwards and you'll find the address's real owner.</div>
   </section>
 
-  <!-- 14 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="vitoria">
     <span aria-hidden="true" class="estrela">✦</span>
     <h2>One more light. You learned to read an address.</h2>
