@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA (por trás da tela), BLOCO 6 (o painel). 16 passos.
+  SALA 2 DA TRILHA (por trás da tela), BLOCO 6 (o painel). 19 passos.
   Gerado de content/sala-2/*.md pelo content/sala-2/gerar-blocos.js (a pasta
   content/ fica fora do git). Pra mudar texto, edite o .md e rode o script de
   novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-voce-consegue-controlar.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-voce-consegue-controlar.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="19" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,6 +54,7 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um painel com três controles deslizantes: o que você entrega, o que te mostram e o que guardam de você."><rect x="16" y="14" width="288" height="120" rx="8" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><line x1="60" y1="32" x2="60" y2="89" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="48" y1="40" x2="54" y2="40"/><line x1="48" y1="75" x2="54" y2="75"/><line x1="48" y1="110" x2="54" y2="110"/></g><line x1="60" y1="103" x2="60" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="46" y="89" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><line x1="160" y1="32" x2="160" y2="51" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="148" y1="40" x2="154" y2="40"/><line x1="148" y1="75" x2="154" y2="75"/><line x1="148" y1="110" x2="154" y2="110"/></g><line x1="160" y1="65" x2="160" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="146" y="51" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><line x1="260" y1="32" x2="260" y2="103" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="248" y1="40" x2="254" y2="40"/><line x1="248" y1="75" x2="254" y2="75"/><line x1="248" y1="110" x2="254" y2="110"/></g><line x1="260" y1="117" x2="260" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="246" y="103" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><text x="60" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">você entrega</text><text x="160" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">te mostram</text><text x="260" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">guardam de você</text></svg>
     <p>Dá pra pensar o painel em três controles: o que você entrega (permissões, cookies, o "entrar com"), o que te mostram (feed e anúncios) e o que guardam de você. Esse último tem até lei.</p>
   </section>
 
@@ -64,10 +65,15 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>Na segunda também: ensinou a vitrine com "Não tenho interesse", conheceu o feed "Seguindo", mexeu na central de anúncios. E vale um último botão: o histórico. O que você pesquisa e assiste no Google e no YouTube alimenta a vitrine, e dá pra apagar ou pausar.</p>
+    <p>Na segunda também: ensinou a vitrine com "Não tenho interesse", conheceu o feed "Seguindo", mexeu na central de anúncios.</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>E vale um último botão: o histórico. O que você pesquisa e assiste no Google e no YouTube alimenta a vitrine, e dá pra apagar ou pausar.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Qual dessas ações mexe no que te MOSTRAM, e não no que você entrega?</p>
     <div class="opts">
@@ -78,30 +84,40 @@
     <div class="exp" data-quando="errado">Essa fecha uma porta, é o que você entrega. "Não tenho interesse" é o que rearruma a vitrine.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>Agora o terceiro, o que guardam de você. No Brasil, a LGPD dá a você direitos sobre os seus dados. No artigo 18, estão, entre outros: confirmar se uma empresa trata dados seus, acessar esses dados, corrigir o que está errado, pedir a eliminação do que foi coletado com o seu consentimento, levar seus dados pra outra empresa, saber com quem eles foram compartilhados, e retirar o consentimento quando quiser.</p>
+    <p>Agora o terceiro, o que guardam de você. No Brasil, a LGPD dá a você direitos sobre os seus dados. Eles estão no artigo 18.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>Entre outros: confirmar se uma empresa trata dados seus, acessar esses dados, corrigir o que está errado e pedir a eliminação do que foi coletado com o seu consentimento.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>Também dá pra levar seus dados pra outra empresa, saber com quem eles foram compartilhados e retirar o consentimento quando quiser.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Pra retirar o consentimento, preciso explicar por quê?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Não. Segundo a Autoridade Nacional de Proteção de Dados (ANPD), você pode retirar o consentimento a qualquer momento, sem precisar justificar, e a empresa tem que facilitar. Um detalhe: se a empresa usa outra base da lei pra tratar o dado (uma obrigação legal, por exemplo), ela pode manter. Os direitos existem, mas têm regras.</p></div>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
-    <p>Um dos jeitos mais impressionantes de usar esses direitos é pedir a cópia dos seus dados. Google e Meta têm isso pronto: você baixa um arquivo com o que eles guardaram sobre você. Ver o próprio arquivo costuma mudar a relação com o celular.</p>
+    <p>Um jeito impressionante de usar esses direitos: pedir a cópia dos seus dados. Google e Meta já deixam pronto um arquivo com o que guardaram sobre você. Ver o próprio arquivo costuma mudar a relação com o celular.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Escolha um: (1) No Instagram: Central de Contas, Suas informações e permissões, Baixar suas informações. (2) No Google: entre em myactivity.google.com, veja o que foi guardado da sua atividade e configure a exclusão automática pra 3 meses. O pedido de download pode levar um tempo pra ficar pronto; a exclusão automática vale na hora.</p>
     <button class="btn secundario" data-feito>Pedi meus dados ou liguei a exclusão automática.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você quer saber pra quais empresas uma loja repassou seus dados. A LGPD te dá esse direito?</p>
     <div class="opts">
@@ -113,19 +129,19 @@
     <div class="exp">Está no artigo 18 da LGPD: informação das entidades públicas e privadas com as quais a empresa compartilhou seus dados.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">E se a empresa não responder?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Primeiro, guarde o registro do pedido (e-mail, protocolo, print). Se a empresa ignorar, dá pra levar a reclamação à ANPD, que recebe petições de titulares de dados, e também aos órgãos de defesa do consumidor.</p></div>
   </section>
 
-  <!-- 13 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="texto">
-    <p>Uma última coisa. Não precisa desligar tudo. Personalização às vezes ajuda: a vitrine que te mostra receita porque você gosta de cozinhar está fazendo um serviço. A questão é você escolher o que entrega e o que aceita. Equilíbrio é o hack.</p>
+    <p>Não precisa desligar tudo. Personalização às vezes ajuda: a vitrine que te mostra receita porque você gosta de cozinhar está fazendo um serviço. A questão é você escolher o que entrega e o que aceita. Equilíbrio é o hack.</p>
   </section>
 
-  <!-- 14 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Depois desta sala, qual atitude faz mais sentido?</p>
     <div class="opts">
@@ -137,7 +153,7 @@
     <div class="exp">Sumir não é necessário, e ignorar sai caro. O meio do caminho é o painel: entregar menos, ensinar a vitrine e usar os seus direitos.</div>
   </section>
 
-  <!-- 15 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="painel">
     <p class="q">Este é o seu painel. Marque o que você já fez, e cada item acende uma luz. Não precisa marcar tudo pra concluir.</p>
     <div class="painel peca">
@@ -164,7 +180,7 @@
     </div>
   </section>
 
-  <!-- 16 -->
+  <!-- 19 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>A sala 2 está iluminada.</h2>

@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA (por trás da tela), BLOCO 6 (o painel). 16 passos.
+  SALA 2 DA TRILHA (por trás da tela), BLOCO 6 (o painel). 19 passos.
   Gerado de content/sala-2/*.md pelo content/sala-2/gerar-blocos.js (a pasta
   content/ fica fora do git). Pra mudar texto, edite o .md e rode o script de
   novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-que-voce-consegue-controlar.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-que-voce-consegue-controlar.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="19" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,7 +54,8 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>You can think of the panel as three controls: what you hand over (permissions, cookies, the "sign in with" button), what they show you (feed and ads) and what they keep about you. That last one even has a law behind it.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A panel with three sliders: what you hand over, what they show you and what they keep about you."><rect x="16" y="14" width="288" height="120" rx="8" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><line x1="60" y1="32" x2="60" y2="89" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="48" y1="40" x2="54" y2="40"/><line x1="48" y1="75" x2="54" y2="75"/><line x1="48" y1="110" x2="54" y2="110"/></g><line x1="60" y1="103" x2="60" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="46" y="89" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><line x1="160" y1="32" x2="160" y2="51" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="148" y1="40" x2="154" y2="40"/><line x1="148" y1="75" x2="154" y2="75"/><line x1="148" y1="110" x2="154" y2="110"/></g><line x1="160" y1="65" x2="160" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="146" y="51" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><line x1="260" y1="32" x2="260" y2="103" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35"/><g stroke="#f0ede5" stroke-opacity=".25" stroke-width="1.5"><line x1="248" y1="40" x2="254" y2="40"/><line x1="248" y1="75" x2="254" y2="75"/><line x1="248" y1="110" x2="254" y2="110"/></g><line x1="260" y1="117" x2="260" y2="118" stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><rect x="246" y="103" width="28" height="14" rx="7" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".15"/><text x="60" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">you hand over</text><text x="160" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">they show you</text><text x="260" y="154" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">they keep</text></svg>
+    <p>You can think of the panel as three controls: what you hand over (permissions, cookies, "sign in with"), what they show you (feed and ads) and what they keep about you. That last one even has a law.</p>
   </section>
 
   <!-- 4 -->
@@ -64,10 +65,15 @@
 
   <!-- 5 -->
   <section class="passo" data-tipo="texto">
-    <p>The second one too: you trained the window with "Not interested", met the "Following" feed, and adjusted your ad center. And there's one last button worth knowing: history. What you search and watch on Google and YouTube feeds the window, and you can delete it or pause it.</p>
+    <p>The second one too: you trained the window with "Not interested", met the "Following" feed and adjusted your ad center.</p>
   </section>
 
   <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <p>And there's one last button worth knowing: history. What you search and watch on Google and YouTube feeds the window, and you can delete it or pause it.</p>
+  </section>
+
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Which of these actions changes what they SHOW you, and not what you hand over?</p>
     <div class="opts">
@@ -78,30 +84,40 @@
     <div class="exp" data-quando="errado">That one closes a door, it's about what you hand over. "Not interested" is what rearranges the window.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>Now the third control, what they keep about you. In Brasil, the LGPD gives you rights over your data. Article 18 lists, among others: confirming whether a company processes your data, accessing that data, correcting what's wrong, asking for deletion of what was collected with your consent, taking your data to another company, finding out who it was shared with, and withdrawing your consent whenever you want.</p>
+    <p>Now the third control, what they keep about you. In Brasil, the LGPD gives you rights over your data. They're in Article 18.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>Among others: confirming whether a company processes your data, accessing that data, correcting what's wrong and asking for deletion of what was collected with your consent.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p>You can also take your data to another company, find out who it was shared with and withdraw your consent whenever you want.</p>
+  </section>
+
+  <!-- 11 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">To withdraw consent, do I have to explain why?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
     <div class="body"><p>No. According to the national data protection authority (ANPD), you can withdraw consent at any time, without giving a reason, and the company has to make it easy. One detail: if the company uses another legal basis to process the data (a legal obligation, for example), it can keep it. The rights exist, but they come with rules.</p></div>
   </section>
 
-  <!-- 9 -->
+  <!-- 12 -->
   <section class="passo" data-tipo="texto">
-    <p>One of the most striking ways to use these rights is asking for a copy of your data. Google and Meta have this ready: you download a file with what they've kept about you. Seeing your own file tends to change your relationship with your phone.</p>
+    <p>A striking way to use these rights: ask for a copy of your data. Google and Meta already have a file ready with what they've kept about you. Seeing your own file tends to change how you see your phone.</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 13 -->
   <section class="passo" data-tipo="tarefa">
     <p>Pick one: (1) On Instagram: Accounts Center, Your information and permissions, Download your information. (2) On Google: go to myactivity.google.com, see what was saved from your activity and set auto-delete to 3 months. The download request can take a while to be ready; auto-delete works right away.</p>
     <button class="btn secundario" data-feito>I requested my data or turned on auto-delete.</button>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">You want to know which companies a shop passed your data on to. Does the LGPD give you that right?</p>
     <div class="opts">
@@ -113,19 +129,19 @@
     <div class="exp">It's in article 18 of the LGPD: information about the public and private entities the company shared your data with.</div>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">And if the company doesn't answer?</p>
     <button class="btn secundario" data-reveal>see the answer ›</button>
     <div class="body"><p>First, keep a record of the request (e-mail, protocol number, screenshot). If the company ignores you, you can take the complaint to the ANPD, which receives petitions from data subjects, and also to consumer protection agencies.</p></div>
   </section>
 
-  <!-- 13 -->
+  <!-- 16 -->
   <section class="passo" data-tipo="texto">
-    <p>One last thing. You don't need to switch everything off. Personalization sometimes helps: the window that shows you recipes because you like to cook is doing you a favor. The point is for you to choose what you hand over and what you accept. Balance is the hack.</p>
+    <p>You don't need to switch everything off. Personalization can help: the window showing you recipes because you like cooking is doing you a favor. The point is choosing what you hand over and what you accept. Balance is the hack.</p>
   </section>
 
-  <!-- 14 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">After this room, which attitude makes the most sense?</p>
     <div class="opts">
@@ -137,7 +153,7 @@
     <div class="exp">Disappearing isn't necessary, and ignoring it costs a lot. The middle path is the panel: hand over less, train the window and use your rights.</div>
   </section>
 
-  <!-- 15 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="painel">
     <p class="q">This is your control panel. Check what you've already done, and each item turns on a light. You don't need to check everything to finish.</p>
     <div class="painel peca">
@@ -164,7 +180,7 @@
     </div>
   </section>
 
-  <!-- 16 -->
+  <!-- 19 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Room 2 is lit up.</h2>

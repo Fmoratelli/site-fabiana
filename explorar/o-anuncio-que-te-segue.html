@@ -22,7 +22,7 @@
 <script src="/explorar/passos.js" defer></script>
 </head>
 <!--
-  SALA 2 DA TRILHA (por trás da tela), BLOCO 4 (o leilão). 15 passos.
+  SALA 2 DA TRILHA (por trás da tela), BLOCO 4 (o leilão). 19 passos.
   Gerado de content/sala-2/*.md pelo content/sala-2/gerar-blocos.js (a pasta
   content/ fica fora do git). Pra mudar texto, edite o .md e rode o script de
   novo: ele sobrescreve esta página.
@@ -33,7 +33,7 @@
 <header class="topo">
   <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
   <div class="idioma" data-idioma><a href="/explorar/o-anuncio-que-te-segue.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/o-anuncio-que-te-segue.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
-  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="19" aria-valuenow="1"><i></i></div>
   <span class="contagem" aria-hidden="true"></span>
 </header>
 
@@ -54,15 +54,21 @@
 
   <!-- 3 -->
   <section class="passo" data-tipo="texto">
-    <p>Quando uma página com anúncio começa a abrir, o espaço do anúncio ainda está vazio. Antes de ele aparecer, acontece um leilão. O nome técnico é leilão em tempo real, e ele leva cerca de dois décimos de segundo.</p>
+    <p>Quando uma página com anúncio começa a abrir, o espaço do anúncio ainda está vazio. Antes de ele aparecer, acontece um leilão que leva cerca de dois décimos de segundo. O nome técnico é <b>leilão em tempo real</b>.</p>
   </section>
 
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
-    <p>Funciona assim. O site manda pra uma espécie de bolsa de anúncios uma descrição da visita: que página é, que aparelho você usa, mais ou menos onde você está, e o que os crachás dizem sobre você. Programas de vários anunciantes leem essa descrição e dão lances. Quem paga mais ganha o espaço, e o anúncio aparece.</p>
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Uma página com o espaço do anúncio vazio manda a descrição da sua visita pra quatro anunciantes, que dão lances; um ganha."><rect x="16" y="24" width="84" height="108" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".3"><line x1="26" y1="40" x2="88" y2="40"/><line x1="26" y1="52" x2="80" y2="52"/><line x1="26" y1="64" x2="86" y2="64"/></g><rect x="26" y="80" width="64" height="40" rx="3" stroke="#49c6bc" stroke-width="2" fill="none" stroke-dasharray="4 4"/><path d="M104 78 H124" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M119 73 L125 78 L119 83" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="56" width="62" height="44" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".1"/><g stroke="#49c6bc" stroke-width="1.5" stroke-opacity=".7"><line x1="140" y1="68" x2="182" y2="68"/><line x1="140" y1="78" x2="176" y2="78"/><line x1="140" y1="88" x2="180" y2="88"/></g><path d="M194 78 L250 28" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><circle cx="262" cy="28" r="10" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><path d="M194 78 L250 60" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><circle cx="262" cy="60" r="10" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".45"/><path d="M194 78 L250 92" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><circle cx="262" cy="92" r="10" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><path d="M194 78 L250 124" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/><circle cx="262" cy="124" r="10" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity=".08"/><text x="58" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">espaço vazio</text><text x="161" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">descrição da visita</text><text x="262" y="12" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">lances</text><text x="160" y="166" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">tudo em 0,2 segundo</text></svg>
+    <p>Funciona assim. O site manda pra uma espécie de bolsa de anúncios uma descrição da visita: que página é, que aparelho você usa, mais ou menos onde você está e o que os crachás dizem sobre você.</p>
   </section>
 
   <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>Programas de vários anunciantes leem essa descrição e dão lances. Quem paga mais ganha o espaço, e o anúncio aparece.</p>
+  </section>
+
+  <!-- 6 -->
   <section class="passo" data-tipo="leilao">
     <p class="q">Toque em "abrir a página" e veja o leilão acontecer.</p>
     <div class="leilao peca" data-leilao>
@@ -84,7 +90,7 @@
     </div>
   </section>
 
-  <!-- 6 -->
+  <!-- 7 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Num leilão desses, quem recebe a descrição da sua visita?</p>
     <div class="opts">
@@ -95,24 +101,34 @@
     <div class="exp" data-quando="errado">Seria bom, mas não. Pra dar lance, todo mundo precisa ver a descrição. Quem perde também fica sabendo.</div>
   </section>
 
-  <!-- 7 -->
+  <!-- 8 -->
   <section class="passo" data-tipo="texto">
-    <p>E isso acontece muitas vezes por dia. Em 2022, o Conselho Irlandês de Liberdades Civis (ICCL), uma organização de direitos civis, estimou com dados do setor que os dados de uma pessoa nos EUA passavam por esses leilões em média 747 vezes por dia, e na Europa, 376. Pro Brasil, não encontrei um número parecido.</p>
+    <p>E isso acontece muitas vezes por dia. Em 2022, o Conselho Irlandês de Liberdades Civis (ICCL), uma organização de direitos civis, fez uma estimativa com dados do próprio setor.</p>
   </section>
 
-  <!-- 8 -->
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>Pelas contas do ICCL, os dados de uma pessoa nos EUA passavam por esses leilões em média 747 vezes por dia. Na Europa, 376. Pro Brasil, não encontrei um número parecido.</p>
+  </section>
+
+  <!-- 10 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Então por que aquele tênis te persegue por dias?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Porque a loja colocou no site dela um pixel, aquele do bloco 1. Ele marcou você como "olhou e não comprou". Nos leilões dos dias seguintes, quando a descrição de uma visita traz essa marca, a loja dá um lance mais alto, porque você parece perto de comprar. Isso tem nome: remarketing.</p></div>
   </section>
 
-  <!-- 9 -->
+  <!-- 11 -->
   <section class="passo" data-tipo="texto">
-    <p>A descrição que vai pro leilão não leva só a página que você abriu. Leva categorias que foram deduzidas sobre você, como "interessada em viagem" ou "acabou de ter bebê". O próprio Google deixa você limitar anúncios de temas sensíveis, como bebida alcoólica, namoro, perda de peso, apostas e gravidez. Se dá pra limitar, é porque essas categorias existem.</p>
+    <p>A descrição que vai pro leilão não leva só a página que você abriu. Leva categorias deduzidas sobre você, como "interesse em viagem" ou "acabou de ter bebê".</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p>O próprio Google deixa você limitar anúncios de temas sensíveis, como bebida alcoólica, namoro, perda de peso, apostas e gravidez. Se dá pra limitar, é porque essas categorias existem.</p>
+  </section>
+
+  <!-- 13 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">O que é remarketing?</p>
     <div class="opts">
@@ -124,25 +140,30 @@
     <div class="exp">É a loja te reencontrando nos leilões de outros sites, graças à marca que ela deixou quando você visitou.</div>
   </section>
 
-  <!-- 11 -->
+  <!-- 14 -->
   <section class="passo" data-tipo="texto">
-    <p>Ver anúncio de tênis é o de menos. O que pesa é que essas descrições viajam por muitas empresas, a cada página aberta, e algumas delas vivem de juntar e revender dados. O ICCL chegou a chamar esse sistema de "o maior vazamento de dados já registrado". É a opinião de uma organização que critica o setor, mas os números que ela levantou vieram de dentro dele.</p>
+    <p>Ver anúncio de tênis é o de menos. O que pesa é que essas descrições viajam por muitas empresas, a cada página aberta, e algumas delas vivem de juntar e revender dados.</p>
   </section>
 
-  <!-- 12 -->
+  <!-- 15 -->
+  <section class="passo" data-tipo="texto">
+    <p>O ICCL chegou a chamar esse sistema de "o maior vazamento de dados já registrado". É a opinião de uma organização que critica o setor, mas os números que ela levantou vieram de dentro dele.</p>
+  </section>
+
+  <!-- 16 -->
   <section class="passo" data-tipo="tarefa">
     <p>Diminua o que vai pro leilão. Entre em myadcenter.google.com com a sua conta Google (ou, no app do Google, toque na sua foto, Gerenciar sua Conta, Dados e privacidade, Minha central de anúncios). Veja os temas que o Google acha que te interessam. Depois, desative os anúncios personalizados, ou pelo menos limite os temas sensíveis.</p>
     <button class="btn secundario" data-feito>Mexi na minha central de anúncios.</button>
   </section>
 
-  <!-- 13 -->
+  <!-- 17 -->
   <section class="passo" data-tipo="revelar">
     <p class="q">Se eu desativar a personalização, os anúncios somem?</p>
     <button class="btn secundario" data-reveal>ver a resposta ›</button>
     <div class="body"><p>Não. O próprio Google avisa que você ainda pode ver anúncios com base na sua localização geral, no tipo de navegador e nos termos que você pesquisou. Eles ficam menos certeiros, e o seu perfil sai do catálogo de interesses. Diminui bastante, só não zera.</p></div>
   </section>
 
-  <!-- 14 -->
+  <!-- 18 -->
   <section class="passo" data-tipo="pergunta">
     <p class="q">Você abriu uma notícia num site cheio de anúncios. Em menos de um segundo, o que provavelmente aconteceu?</p>
     <div class="opts">
@@ -154,7 +175,7 @@
     <div class="exp">Cada espaço de anúncio vira um leilão relâmpago, e todos os participantes recebem a descrição da sua visita.</div>
   </section>
 
-  <!-- 15 -->
+  <!-- 19 -->
   <section class="passo" data-tipo="vitoria">
     <span class="estrela" aria-hidden="true">✦</span>
     <h2>Luz acesa. Agora você vê o leilão.</h2>
