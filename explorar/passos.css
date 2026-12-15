@@ -434,7 +434,7 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
 .nq{white-space:nowrap}
 
 /* ---------- termo clicável: a explicação abre dentro do cartão ---------- */
-.termo{display:inline;position:relative;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:default}
+.termo{display:inline;position:relative;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;white-space:normal;cursor:default}
 .js .termo{cursor:pointer;border-bottom:1.5px dotted var(--agua-suave)}
 .js .termo::after{content:"";position:absolute;inset:-.55rem -.35rem} /* área de toque maior que a palavra */
 .js .termo:hover,.js .termo[aria-expanded="true"]{color:var(--agua-suave)}

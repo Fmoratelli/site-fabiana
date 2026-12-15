@@ -172,23 +172,28 @@
     function centro(p){ var r = p.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2}; }
     var c = centro(b);
     var outros = Array.prototype.filter.call(base.querySelectorAll('.ponto'), function(p){ return p !== b; }).map(centro);
+    /* último recurso: acima ou abaixo de todos os pontos do desenho */
+    var ys = outros.concat(c).map(function(o){ return o.y; });
+    var acima = Math.min.apply(null, ys) - 16, abaixo = Math.max.apply(null, ys) + 16;
     var melhor = null;
-    /* tenta largo e estreito, em cima e embaixo, centralizado e puxado pros
-       lados; fica com a posição que menos atrapalha os outros pontos */
-    [240, 160].forEach(function(larg, estreito){
+    /* tenta largo e estreito; em cima, embaixo e dos lados; fica com a
+       posição que menos atrapalha: nunca cobre o próprio ponto, e só cobre
+       um vizinho se não houver outro lugar */
+    [240, 160, 130].forEach(function(larg, estreito){
       larg = Math.min(larg, dir - esq);
       balao.style.maxWidth = larg + 'px';
       var w = balao.offsetWidth, h = balao.offsetHeight;
-      [c.y - 16 - h, c.y + 16].forEach(function(y, lado){
-        [c.x - w / 2, c.x - w + 24, c.x - 24].forEach(function(x, k){
-          x = Math.max(esq, Math.min(x, dir - w));
-          var nota = k + lado + estreito * 10;
-          if(y < area.top + 4 || y + h > area.bottom - 4) nota += 1000;
-          outros.forEach(function(o){
-            if(o.x > x - 10 && o.x < x + w + 10 && o.y > y - 10 && o.y < y + h + 10) nota += 100;
-          });
-          if(!melhor || nota < melhor.nota) melhor = {x: x, y: y, nota: nota, larg: larg};
-        });
+      var cima = c.y - 16 - h, baixo = c.y + 16, ladoE = c.x - 16 - w, ladoD = c.x + 16;
+      [[c.x - w / 2, cima], [c.x - w + 24, cima], [c.x - 24, cima], [c.x - w / 2, baixo], [c.x - w + 24, baixo], [c.x - 24, baixo],
+       [ladoD, c.y - h / 2], [ladoE, c.y - h / 2], [ladoD, c.y - h + 12], [ladoE, c.y - h + 12], [ladoD, c.y - 12], [ladoE, c.y - 12],
+       [c.x - w / 2, acima - h], [c.x - w / 2, abaixo]].forEach(function(lugar, k){
+        var x = Math.max(esq, Math.min(lugar[0], dir - w)), y = lugar[1];
+        var nota = k + estreito * 12 + (k > 11 ? 40 : 0);
+        function cobre(o, folga){ return o.x > x - folga && o.x < x + w + folga && o.y > y - folga && o.y < y + h + folga; }
+        if(cobre(c, 8)) nota += 10000;
+        if(y < area.top + 4 || y + h > area.bottom - 4) nota += 1000;
+        outros.forEach(function(o){ if(cobre(o, 10)) nota += 100; });
+        if(!melhor || nota < melhor.nota) melhor = {x: x, y: y, nota: nota, larg: larg};
       });
     });
     balao.style.maxWidth = melhor.larg + 'px';
