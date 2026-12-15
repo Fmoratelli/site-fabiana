@@ -108,6 +108,7 @@
   /* ---------- trocar de passo ---------- */
   function mostra(i, sentido){
     if(i < 0 || i >= n) return;
+    fechaAberto();
     var anterior = atual;
     atual = i;
     passos.forEach(function(p, k){
@@ -147,6 +148,89 @@
 
     if(ultimo) conclui();
   }
+
+  /* ---------- termo clicável e ponto de toque ----------
+     Os dois são botões com aria-expanded e aria-controls. Um aberto por
+     vez; tocar de novo ou Esc fecha. O balão do ponto também fecha ao
+     tocar fora, e nunca sai da tela nem cobre o próprio ponto. */
+  var aberto = null;
+  function caixaDe(b){ return document.getElementById(b.getAttribute('aria-controls')); }
+  function fechaAberto(){
+    if(!aberto) return;
+    caixaDe(aberto).hidden = true;
+    aberto.setAttribute('aria-expanded', 'false');
+    aberto = null;
+  }
+  function posiciona(b){
+    var balao = caixaDe(b);
+    var base = b.parentElement;
+    balao.style.left = '0px'; balao.style.top = '0px';
+    var area = (b.closest('.palco') || document.documentElement).getBoundingClientRect();
+    var cb = base.getBoundingClientRect();
+    var esq = Math.max(area.left, 0) + 12;
+    var dir = Math.min(area.right, document.documentElement.clientWidth) - 12;
+    function centro(p){ var r = p.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2}; }
+    var c = centro(b);
+    var outros = Array.prototype.filter.call(base.querySelectorAll('.ponto'), function(p){ return p !== b; }).map(centro);
+    var melhor = null;
+    /* tenta largo e estreito, em cima e embaixo, centralizado e puxado pros
+       lados; fica com a posição que menos atrapalha os outros pontos */
+    [240, 160].forEach(function(larg, estreito){
+      larg = Math.min(larg, dir - esq);
+      balao.style.maxWidth = larg + 'px';
+      var w = balao.offsetWidth, h = balao.offsetHeight;
+      [c.y - 16 - h, c.y + 16].forEach(function(y, lado){
+        [c.x - w / 2, c.x - w + 24, c.x - 24].forEach(function(x, k){
+          x = Math.max(esq, Math.min(x, dir - w));
+          var nota = k + lado + estreito * 10;
+          if(y < area.top + 4 || y + h > area.bottom - 4) nota += 1000;
+          outros.forEach(function(o){
+            if(o.x > x - 10 && o.x < x + w + 10 && o.y > y - 10 && o.y < y + h + 10) nota += 100;
+          });
+          if(!melhor || nota < melhor.nota) melhor = {x: x, y: y, nota: nota, larg: larg};
+        });
+      });
+    });
+    balao.style.maxWidth = melhor.larg + 'px';
+    balao.style.left = (melhor.x - cb.left) + 'px';
+    balao.style.top = (melhor.y - cb.top) + 'px';
+    if(melhor.nota >= 1000) balao.scrollIntoView({block: 'nearest'});
+  }
+
+  var CHAVE_PONTOS = 'textos.pontos.v1';
+  var jaTocou = false;
+  try { jaTocou = localStorage.getItem(CHAVE_PONTOS) === '1'; } catch(e){}
+  if(!jaTocou) document.body.classList.add('pontos-novos');
+
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.termo, .ponto');
+    if(!b){
+      if(aberto && aberto.classList.contains('ponto') && !caixaDe(aberto).contains(e.target)) fechaAberto();
+      return;
+    }
+    var fechar = b === aberto;
+    fechaAberto();
+    if(fechar) return;
+    aberto = b;
+    b.setAttribute('aria-expanded', 'true');
+    caixaDe(b).hidden = false;
+    if(b.classList.contains('ponto')){
+      posiciona(b);
+      document.body.classList.remove('pontos-novos');
+      try { localStorage.setItem(CHAVE_PONTOS, '1'); } catch(err){}
+    } else {
+      caixaDe(b).scrollIntoView({block: 'nearest'});
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'Escape' || !aberto) return;
+    var b = aberto;
+    fechaAberto();
+    b.focus({preventScroll: true});
+  });
+  window.addEventListener('resize', function(){
+    if(aberto && aberto.classList.contains('ponto')) posiciona(aberto);
+  });
 
   avancar.addEventListener('click', function(){
     if(travado(atual)) return;

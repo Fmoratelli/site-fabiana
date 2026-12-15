@@ -430,8 +430,41 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
   .rodape .in{max-width:var(--leitura);margin:0 auto;width:100%}
 }
 
+/* "Wi-Fi" inteiro na mesma linha */
+.nq{white-space:nowrap}
+
+/* ---------- termo clicável: a explicação abre dentro do cartão ---------- */
+.termo{display:inline;position:relative;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:default}
+.js .termo{cursor:pointer;border-bottom:1.5px dotted var(--agua-suave)}
+.js .termo::after{content:"";position:absolute;inset:-.55rem -.35rem} /* área de toque maior que a palavra */
+.js .termo:hover,.js .termo[aria-expanded="true"]{color:var(--agua-suave)}
+.termo:focus-visible{outline:2px solid var(--agua-saturada);outline-offset:3px;border-radius:2px}
+.termo-caixa{display:block;margin:.9rem 0 .2rem;padding:.75rem .9rem;border:1px solid rgba(155,214,209,.35);border-radius:8px;background:var(--chumbo-profundo);color:var(--texto-claro);font-size:.95rem;line-height:1.5;text-align:left}
+.termo-caixa[hidden]{display:none}
+
+/* ---------- pontos de toque nos desenhos ---------- */
+.com-pontos{position:relative;width:100%;max-width:360px;margin:0 auto 1.4rem}
+.com-pontos .ilustra,.passo[data-tipo="revelar"] .body .com-pontos .ilustra{max-width:none;margin:0}
+.passo[data-tipo="revelar"] .body .com-pontos{max-width:320px;margin:.2rem auto 1rem}
+.ponto{display:none;position:absolute;z-index:1;width:44px;height:44px;margin:-22px 0 0 -22px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.js .ponto{display:block}
+.ponto::before,.ponto::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%}
+.ponto::before{background:var(--agua-saturada);border:2px solid var(--chumbo-profundo);box-shadow:0 0 0 1.5px var(--agua-saturada);box-sizing:border-box}
+.ponto[aria-expanded="true"]::before{background:var(--chumbo-profundo)}
+.ponto::after{border:2px solid var(--agua-saturada);box-sizing:border-box;opacity:0}
+.ponto:focus-visible{outline:2px solid var(--agua-suave);outline-offset:-6px;border-radius:50%}
+.pontos-novos .ponto::after{animation:pulso 1.8s ease-out .8s 3}
+@keyframes pulso{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+.passo .balao{position:absolute;z-index:2;left:0;top:0;width:max-content;max-width:15rem;margin:0;padding:.6rem .8rem;border:1px solid var(--agua-saturada);border-radius:8px;background:#1c1c1f;color:var(--texto-claro);font-size:.92rem;line-height:1.4;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.passo .balao[hidden]{display:none}
+
+/* ---------- curiosidade: extra, leve, dentro da vitória ---------- */
+.curiosidade{width:100%;max-width:34rem;margin-top:2rem;padding-top:1.1rem;border-top:1px dashed rgba(155,214,209,.3);text-align:left;font-size:.98rem;line-height:1.55;color:rgba(240,237,229,.75)}
+.passo .curiosidade .mono{margin-bottom:.4rem;color:var(--agua-suave)}
+
 /* ---------- quem prefere menos movimento ---------- */
 @media (prefers-reduced-motion:reduce){
+  .pontos-novos .ponto::after{animation:none}
   .passo.entra,.passo.entra-volta,.estrela.ignite,.peca .chega{animation:none}
   .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post,.medidor .regua i,.etapa,.chance{transition:none}
 }
