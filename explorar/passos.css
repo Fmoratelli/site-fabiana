@@ -435,3 +435,6 @@ body.concluida .estrela{opacity:1;text-shadow:0 0 14px rgba(244,213,74,.75),0 0 
   .passo.entra,.passo.entra-volta,.estrela.ignite,.peca .chega{animation:none}
   .barra i,.golpe .track i,.estrela,.lance,.luz-item i,.post,.medidor .regua i,.etapa,.chance{transition:none}
 }
+
+/* ---------- destaque de palavra-chave (==trecho== no .md) ---------- */
+.chave{background:none;color:#9bd6d1;font-weight:600}
