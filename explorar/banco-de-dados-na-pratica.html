@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Banco de dados na prática | fab[IA]na</title>
+<meta name="description" content="Quando a planilha começa a travar, a informação fica espalhada e duas pessoas mexem ao mesmo tempo, é hora de pensar num banco de dados.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados-na-pratica.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Banco de dados na prática">
+<meta property="og:description" content="Quando a planilha começa a travar, a informação fica espalhada e duas pessoas mexem ao mesmo tempo, é hora de pensar num banco de dados.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 7 DA TRILHA (mão na massa), BLOCO 5 (a memória). 15 passos.
+  Gerado dos .md de content/sala-7/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s7b5" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s7b5">
+
+<header class="topo">
+  <a class="sair" href="/explorar/" aria-label="sair do bloco e voltar pra trilha">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/banco-de-dados-na-pratica.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português" aria-current="true">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/banco-de-dados-na-pratica.html" lang="en" hreflang="en" aria-label="Read in English">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="progresso do bloco" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <svg class="ilustra capa" viewBox="0 0 320 170" role="img" aria-label="Uma gaveta de arquivo aberta, com fichas organizadas em ordem, cada uma com a sua etiqueta."><path d="M104 104 V34 H100 V24 H126 V34 H216 V104 Z" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f" stroke-linejoin="round"/><path d="M98 104 V50 H134 V40 H160 V50 H222 V104 Z" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f" stroke-linejoin="round"/><path d="M92 104 V66 H168 V56 H194 V66 H228 V104 Z" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f" stroke-linejoin="round"/><path d="M86 104 V82 H202 V72 H228 V82 H234 V104 Z" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f" stroke-linejoin="round"/><path d="M86 98 L66 108 M234 98 L254 108" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="66" y="108" width="188" height="40" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="#1c1c1f"/><path d="M144 128 H176" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="mono">// trilha · sala 7 · bloco 5</div>
+    <h1>Banco de dados na prática</h1>
+    <p class="dek">Quando a planilha começa a travar, a informação fica espalhada e duas pessoas mexem ao mesmo tempo, é hora de pensar num banco de dados.</p>
+    <div class="meta">7 min · nível construindo · a memória</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>Na sala 4, você viu as tabelas ligadas: clientes de um lado, pedidos do outro. Agora a pergunta prática: <mark class="chave">quando precisa de um banco</mark>, e quando a planilha basta?</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <div class="com-pontos"><svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="À esquerda, duas pessoas puxam a mesma planilha, cada uma pro seu lado. À direita, quatro pedidos chegam ao mesmo tempo num banco de dados, cada um pelo seu caminho."><rect x="50" y="60" width="56" height="56" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 74 H106 M50 88 H106 M50 102 H106 M69 60 V116 M87 60 V116" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="69" y="88" width="18" height="14" fill="#ae30f2" fill-opacity=".4"/><g opacity="1"><circle cx="16" cy="84" r="5" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 89 V104 M16 94 L9 99 M16 94 L23 99 M16 104 L11 114 M16 104 L21 114" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g opacity="1"><circle cx="140" cy="84" r="5" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 89 V104 M140 94 L133 99 M140 94 L147 99 M140 104 L135 114 M140 104 L145 114" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M48 95 L28 95" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34.0 98.7 L28 95 L34.0 91.3" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 95 L128 95" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M122.0 91.3 L128 95 L122.0 98.7" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="240" cy="68" rx="24" ry="9" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M216 68 V112 A24 9 0 0 0 264 112 V68" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M216 83 A24 9 0 0 0 264 83 M216 98 A24 9 0 0 0 264 98" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><path d="M182 74 L208 80" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M203.0 75.1 L208 80 L201.4 82.2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M182 112 L208 106" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M201.4 103.8 L208 106 L203.0 110.9" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M298 74 L272 80" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M278.6 82.2 L272 80 L277.0 75.1" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M298 112 L272 106" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M277.0 110.9 L272 106 L278.6 103.8" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M161 50 V126" stroke="#f0ede5" stroke-opacity="0.25" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-dasharray="3 4"/><text x="78" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">planilha</text><text x="240" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">banco de dados</text></svg><button type="button" class="ponto" style="left:24.38%;top:22.35%" aria-label="ver detalhe: planilha" aria-expanded="false" aria-controls="balao-s7-planilha-banco-1"></button><button type="button" class="ponto" style="left:75%;top:22.35%" aria-label="ver detalhe: banco" aria-expanded="false" aria-controls="balao-s7-planilha-banco-2"></button><div class="baloes" aria-live="polite"><p class="balao" id="balao-s7-planilha-banco-1" hidden>Duas pessoas na mesma célula, e uma apaga a outra.</p><p class="balao" id="balao-s7-planilha-banco-2" hidden>Organiza os pedidos, mesmo chegando juntos.</p></div></div>
+    <p>A planilha é ótima pra começar: pouca gente, poucos dados, você olhando. O banco de dados entra quando muita gente ou muitos sistemas precisam ler e gravar ao mesmo tempo.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>Outro sinal: quando o seu app precisa lembrar das coisas sozinho, como o histórico do cliente ou o estoque, sem alguém abrir a planilha. Isso pede um banco.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Uma confeiteira anota pedidos numa planilha e atende 10 por semana. Ela precisa de banco de dados?</p>
+    <div class="opts">
+      <button class="opt" data-correct="1"><span class="k">A</span>Ainda não, a planilha dá conta</button>
+      <button class="opt" data-correct="0"><span class="k">B</span>Sim, todo negócio precisa</button>
+    </div>
+    <div class="exp" data-quando="certo">Isso. Com poucos pedidos e uma pessoa cuidando, a planilha basta. O banco entra quando o volume ou a automação pedirem.</div>
+    <div class="exp" data-quando="errado">Ainda não. Com poucos pedidos e uma pessoa cuidando, a planilha basta. O banco entra quando o volume pedir.</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Duas tabelas ligadas, clientes e pedidos, dentro de uma nuvem. Embaixo, uma etiqueta: gratuito pra começar."><path d="M84 122 Q36 122 36 86 Q36 50 72 50 Q90 10 160 10 Q232 10 250 50 Q286 50 286 86 Q286 122 238 122 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="84" y="54" width="66" height="52" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.1" stroke-linejoin="round"/><path d="M84 70 H150 M92 81 H118 M92 90 H124 M92 99 H112" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="117" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">clientes</text><rect x="176" y="54" width="66" height="52" rx="3" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.1" stroke-linejoin="round"/><path d="M176 70 H242 M184 81 H210 M184 90 H216 M184 99 H204" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="209" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">pedidos</text><path d="M150 80 H176" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="80" r="3" fill="#49c6bc"/><circle cx="176" cy="80" r="3" fill="#49c6bc"/><path d="M160 122 V136" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="84" y="136" width="152" height="24" rx="5" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="160" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">gratuito pra começar</text></svg>
+    <p>Hoje existem bancos de dados prontos na <span class="nq"><button type="button" class="termo" aria-expanded="false" aria-controls="termo-nuvem">nuvem</button>,</span> com plano gratuito pra começar, como o Supabase e o Firebase. A IA ajuda a montar as tabelas e a escrever as consultas.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-nuvem" hidden>Computadores de outras empresas, usados pela internet pra guardar arquivos ou rodar programas.</span></span></p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>O pedido que você faz a um banco, como "me mostre os clientes que compraram em dezembro", geralmente é escrito numa linguagem chamada <b>SQL</b>.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um balão com a pergunta quem comprou em dezembro passa por um robô e vira um pedido escrito em SQL."><path d="M14 46 H112 V92 H38 L26 104 V92 H14 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><text x="63" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">quem comprou</text><text x="63" y="82" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">em dezembro?</text><path d="M118 70 L134 70" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M128.0 66.3 L134 70 L128.0 73.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="140.8" y="58.8" width="38.400000000000006" height="30.400000000000002" rx="7.2" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><circle cx="152.8" cy="71.6" r="2.8000000000000003" fill="#ae30f2"/><circle cx="167.2" cy="71.6" r="2.8000000000000003" fill="#ae30f2"/><path d="M153.6 81.2 H166.4 M160 58.8 V53.2" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><circle cx="160" cy="50.8" r="2" fill="#ae30f2"/><path d="M186 70 L202 70" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M196.0 66.3 L202 70 L196.0 73.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="208" y="38" width="100" height="60" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M208 49 H308 M214 43.5 h.1 M220 43.5 h.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="258" y="70" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">select nome</text><text x="258" y="86" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">from pedidos</text><text x="58" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">você pergunta</text><text x="160" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">a ia traduz</text><text x="258" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sql</text></svg>
+    <p>A IA é boa pra traduzir: você pergunta em português e ela escreve o SQL. Mesmo assim, <mark class="chave">teste numa cópia</mark> antes de rodar no banco de verdade.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Por que testar numa cópia?</p>
+    <button class="btn secundario" data-reveal>ver a resposta ›</button>
+    <div class="body"><p>Porque um <button type="button" class="termo" aria-expanded="false" aria-controls="termo-comando">comando</button> errado pode apagar ou alterar milhares de registros de uma vez. Num banco de verdade, não existe "desfazer" como no editor de texto. Por isso: cópia pra testar e <button type="button" class="termo" aria-expanded="false" aria-controls="termo-backup">backup</button> antes de mexer.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-comando" hidden>Ordem escrita que o computador cumpre, como copiar, instalar ou apagar arquivos.</span></span><span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-backup" hidden>Cópia do que importa, guardada em outro lugar, pra usar se o original sumir.</span></span></p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Um banco de dados com uma cópia de segurança ao lado, guardada com cadeado e ligada por uma seta que se repete todo dia."><ellipse cx="76" cy="46" rx="34" ry="9" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 46 V112 A34 9 0 0 0 110 112 V46" stroke="#f0ede5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 68 A34 9 0 0 0 110 68 M42 90 A34 9 0 0 0 110 90" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M124 80 L194 80" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M188.0 76.3 L194 80 L188.0 83.7" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="159" y="68" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">todo dia</text><ellipse cx="244" cy="46" rx="34" ry="9" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M210 46 V112 A34 9 0 0 0 278 112 V46" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M210 68 A34 9 0 0 0 278 68" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/><rect x="234.1" y="94" width="19.8" height="15.400000000000002" rx="2.75" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity=".22"/><path d="M238.5 94 V88.5 Q244 78.6 249.5 88.5 V94" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">o banco</text><text x="244" y="148" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">a cópia</text></svg>
+    <p>E o backup da sala 3 vale em dobro aqui. Banco de dados sem cópia automática é um risco que <mark class="chave">só aparece uma vez</mark>: no dia em que some tudo.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p><b>E o risco?</b> Banco com dado de cliente é <button type="button" class="termo" aria-expanded="false" aria-controls="termo-lgpd">LGPD</button> na prática: guardar só o necessário, proteger o acesso e saber apagar quando pedirem. Dado que você <mark class="chave">não guarda não vaza</mark>.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-lgpd" hidden>A lei brasileira de proteção de dados. Diz o que as empresas podem fazer com as suas informações.</span></span></p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Abra uma planilha sua, de clientes, vendas ou estoque. Responda: quantas pessoas mexem nela? Ela já travou ou deu conflito? Ela guarda dado pessoal, como telefone ou CPF? As respostas mostram se é hora de um banco.</p>
+    <button class="btn secundario" data-feito>Avaliei a minha planilha.</button>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// e na empresa?</div>
+    <p>Na empresa, decida antes quem pode ler e quem pode mudar cada tabela. Nem todo mundo precisa ver CPF ou salário. Esse controle se chama <mark class="chave">permissão de acesso</mark>.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Você vai pedir pra IA um comando que apaga clientes inativos. O que fazer antes de rodar?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">Rodar direto, a IA acertou o SQL</button>
+      <button class="opt" data-correct="1">Fazer backup, testar numa cópia e conferir quantos registros vão sair</button>
+      <button class="opt" data-correct="0">Pedir pra IA rodar sozinha</button>
+      <button class="opt" data-correct="0">Apagar à mão, um por um, sem conferir</button>
+    </div>
+    <div class="exp">Com backup, cópia e conferência, um erro grave vira um susto pequeno.</div>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Luz acesa. Agora você sabe quando o projeto precisa de memória.</h2>
+    <p class="fica">// planilha pra começar, banco quando o volume pedir. Backup antes, cópia pra testar, só o dado necessário.</p>
+    <aside class="curiosidade"><p class="mono">curiosidade</p><p>A ideia das tabelas ligadas saiu de um artigo de 1970, de um matemático da IBM. Mas a primeira a vender um banco de dados assim foi outra empresa, hoje chamada Oracle. Ter a ideia é só metade.</p></aside>
+    <div class="fontes">
+      <span class="mono">// fontes</span>
+      <ul>
+        <li>LGPD, Lei 13.709/2018</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ voltar um passo</button>
+    <button class="btn primario" data-avancar>começar</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/explorar/onde-o-projeto-mora.html"><span>próximo bloco: Onde o projeto mora</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/explorar/">voltar pra trilha</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The code editor, with AI by its side | fab[IA]na</title>
+<meta name="description" content="Code is text, and the editor is where that text gets written. Today, AI sits right there and writes along. Knowing how to work with it is what changes the result.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="The code editor, with AI by its side">
+<meta property="og:description" content="Code is text, and the editor is where that text gets written. Today, AI sits right there and writes along. Knowing how to work with it is what changes the result.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 7 DA TRILHA (hands on), BLOCO 2 (the editor). 14 passos.
+  Gerado dos .md de content/sala-7/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s7b2" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s7b2">
+
+<header class="topo">
+  <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/editor-de-codigo.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/editor-de-codigo.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="14" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <svg class="ilustra capa" viewBox="0 0 320 170" role="img" aria-label="A screen full of code. In front of it, a person and a robot side by side."><rect x="76" y="12" width="168" height="78" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 23 H244 M82 17.5 h.1 M88 17.5 h.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 38 H122 M130 38 H168" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 50 H150 M158 50 H196" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 62 H132 M140 62 H182" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 74 H112" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="122" cy="110" r="12" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M102 148 Q102 127 122 127 Q142 127 142 148" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="177.2" y="113.95" width="45.599999999999994" height="36.1" rx="8.549999999999999" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><circle cx="191.45" cy="129.15" r="3.3249999999999997" fill="#ae30f2"/><circle cx="208.55" cy="129.15" r="3.3249999999999997" fill="#ae30f2"/><path d="M192.4 140.55 H207.6 M200 113.95 V107.3" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><circle cx="200" cy="104.45" r="2.375" fill="#ae30f2"/><path d="M70 152 H250" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="mono">// trail · room 7 · block 2</div>
+    <h1>The code editor, with AI by its side</h1>
+    <p class="dek">Code is text, and the editor is where that text gets written. Today, AI sits right there and writes along. Knowing how to work with it is what changes the result.</p>
+    <div class="meta">8 min · building level · the editor</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="An editor window: on the left, the project's folders; on the right, the code, with each part in its own color."><rect x="30" y="14" width="260" height="124" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 25 H290 M36 19.5 h.1 M42 19.5 h.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 25 V138" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 50 V38 H48.08 L49.68 39.92 H58 V50 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M52 72 V60 H58.08 L59.68 61.92 H68 V72 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M52 94 V82 H58.08 L59.68 83.92 H68 V94 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M42 116 V104 H48.08 L49.68 105.92 H58 V116 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M66 45 H94 M76 67 H96 M76 89 H98 M66 111 H88" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M122 44 H150 M134 76 H160 M122 124 H140" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M158 44 H204 M146 60 H220 M146 92 H190 M134 108 H176" stroke="#f0ede5" stroke-opacity="0.55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 44 H246 M168 76 H230 M198 92 H256 M184 108 H210" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="69" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">folders</text><text x="199" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">code</text></svg>
+    <p>A code editor is a program for writing and organizing a project's files. The most used one is VS Code, which is free. It colors the code, points out errors and <mark class="chave">organizes the folders</mark>.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>Inside the editor, or next to it, you can have an AI assistant, like Claude Code, GitHub Copilot or Cursor. You describe what you want, and it writes or changes the code.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="On the left, a huge and confusing request balloon, all scribbled. On the right, a small, clear request with a check mark."><path d="M22 18 H170 V124 H60 L44 138 V124 H22 Z" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><path d="M34 34 L38 31 L42 37 L46 31 L50 37 L54 31 L58 37 L62 31 L66 37 L70 31 L74 37 L78 31 L82 37 L86 31 L90 37 L94 31 L98 37 L102 31 L106 37 L110 31 L114 37 L118 31 L122 37 L126 31 L130 37 L134 31 L138 37 L142 31 L146 37 L150 31 L154 37" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 50 L44 47 L48 53 L52 47 L56 53 L60 47 L64 53 L68 47 L72 53 L76 47 L80 53 L84 47 L88 53 L92 47 L96 53 L100 47 L104 53 L108 47 L112 53 L116 47 L120 53 L124 47 L128 53 L132 47 L136 53" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 66 L38 63 L42 69 L46 63 L50 69 L54 63 L58 69 L62 63 L66 69 L70 63 L74 69 L78 63 L82 69 L86 63 L90 69 L94 63 L98 69 L102 63 L106 69 L110 63 L114 69 L118 63 L122 69 L126 63 L130 69 L134 63 L138 69 L142 63 L146 69 L150 63 L154 69 L158 63" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 82 L52 79 L56 85 L60 79 L64 85 L68 79 L72 85 L76 79 L80 85 L84 79 L88 85 L92 79 L96 85 L100 79 L104 85 L108 79 L112 85 L116 79 L120 85 L124 79 L128 85 L132 79 L136 85 L140 79 L144 85 L148 79" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 98 L38 95 L42 101 L46 95 L50 101 L54 95 L58 101 L62 95 L66 101 L70 95 L74 101 L78 95 L82 101 L86 95 L90 101 L94 95 L98 101 L102 95 L106 101 L110 95 L114 101 L118 95 L122 101 L126 95 L130 101 L134 95 L138 101 L142 95 L146 101 L150 95" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 40 Q110 110 140 34 M50 100 Q90 40 130 104" stroke="#ae30f2" stroke-opacity="0.5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M208 62 H296 V100 H238 L226 112 V100 H208 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M220 81 H254" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M272.5 81 L276.9 85.4 L284.6 75.5" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="96" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">everything at once</text><text x="252" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">just one thing</text></svg>
+    <p>What works best is asking for <mark class="chave">a little at a time</mark>: one button, one fix, one page. A giant request creates a giant change, and it gets hard to know what went wrong.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">Which request tends to give a better result?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>"Make my whole website, beautiful and complete"</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>"On the contact page, replace the button with a form with name, e-mail and message"</button>
+    </div>
+    <div class="exp" data-quando="certo">Right. A clear, small request is easy to check. If something goes wrong, you know exactly where to look.</div>
+    <div class="exp" data-quando="errado">A giant request creates a giant change. The small, clear one is easier to check and to fix.</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <div class="com-pontos"><svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Three lines of code being compared. The first stayed the same. The second has a minus sign: removed. The third has a plus sign: added."><rect x="58" y="14" width="178" height="142" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 25 H236 M64 19.5 h.1 M70 19.5 h.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="66" y="86" width="162" height="28" rx="3" fill="#ae30f2" fill-opacity=".18"/><rect x="66" y="122" width="162" height="28" rx="3" fill="#49c6bc" fill-opacity=".18"/><path d="M96 64 H140 M148 64 H204" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 100 H84" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 100 H150 M158 100 H190" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 136 H84 M79 131 V141 M96 136 H128 M136 136 H214" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 42 H110" stroke="#f0ede5" stroke-opacity="0.25" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="246" y="68" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">the same</text><text x="246" y="104" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">removed</text><text x="246" y="140" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">added</text></svg><button type="button" class="ponto" style="left:10.63%;top:58.82%" aria-label="see detail: line removed, in red in the editor" aria-expanded="false" aria-controls="balao-s7-diff-1"></button><button type="button" class="ponto" style="left:10.63%;top:80%" aria-label="see detail: line added, in green in the editor" aria-expanded="false" aria-controls="balao-s7-diff-2"></button><button type="button" class="ponto" style="left:10.63%;top:37.65%" aria-label="see detail: line with no color" aria-expanded="false" aria-controls="balao-s7-diff-3"></button><div class="baloes" aria-live="polite"><p class="balao" id="balao-s7-diff-1" hidden>It was in the file and went out.</p><p class="balao" id="balao-s7-diff-2" hidden>It has just come in.</p><p class="balao" id="balao-s7-diff-3" hidden>Nobody touched this.</p></div></div>
+    <p>After each request, the editor shows what changed: lines that went out in red, lines that came in in green. This comparison is called a <b>diff</b>.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <p>Reading the diff is your job. Even without understanding every line, you can see whether it <mark class="chave">changed the right place</mark>, whether it deleted something important or whether a password turned up in the middle.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A file with the project's rules is handed to the robot before the work begins."><rect x="34" y="48" width="50" height="64" rx="2" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M40 57 H78 M40 65 H73 M40 73 H78 M40 81 H73 M40 89 H78 M40 97 H73 M40 105 H78 " stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.12" stroke-linejoin="round"/><path d="M96 80 L122 80" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M116.0 76.3 L122 80 L116.0 83.7" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="133.6" y="65.1" width="52.800000000000004" height="41.800000000000004" rx="9.9" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><circle cx="150.1" cy="82.7" r="3.8500000000000005" fill="#ae30f2"/><circle cx="169.9" cy="82.7" r="3.8500000000000005" fill="#ae30f2"/><path d="M151.2 95.9 H168.8 M160 65.1 V57.4" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><circle cx="160" cy="54.099999999999994" r="2.75" fill="#ae30f2"/><path d="M198 80 L224 80" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M218.0 76.3 L224 80 L218.0 83.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="236" y="52" width="60" height="56" rx="4" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M236 63 H296 M242 57.5 h.1 M248 57.5 h.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M257 79.7 L250.7 86 L257 92.3 M275 79.7 L281.3 86 L275 92.3 M269.6 77.9 L262.4 94.1" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="59" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">the rules</text><text x="160" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">ai reads</text><text x="266" y="136" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">the work</text></svg>
+    <p>AI also works better with context: a file explaining the project, the writing rules, the colors and what can't be touched. It's like the <button type="button" class="termo" aria-expanded="false" aria-controls="termo-briefing">briefing</button> for a job.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-briefing" hidden>A summary of what needs to be done, given to whoever will do it, before starting.</span></span></p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Does the AI in the editor make mistakes?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>It does, and with confidence. Remember room 6: the feeling of speed doesn't always match the clock. The assistant speeds up a lot of things, and checking is still your job.</p></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="texto">
+    <p><b>And the risk?</b> The assistant may install other people's parts, touch files you didn't ask about or run <span class="nq"><button type="button" class="termo" aria-expanded="false" aria-controls="termo-comando">commands</button>.</span> Before accepting, read <mark class="chave">what it wants to do</mark>.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-comando" hidden>A written order the computer carries out, like copying, installing or deleting files.</span></span></p>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>If you'd like to try: install VS Code, which is free, and open any folder. Create a file called teste.html and write a sentence. Then ask an AI to give that page a title and a background color.</p>
+    <button class="btn secundario" data-feito>I opened the editor for the first time.</button>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>At a business, it pays to have a file with the project's rules for AI to read before touching anything: what's allowed, what isn't and how to check. <mark class="chave">Written context</mark> avoids repeated mistakes.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">The AI assistant changed 40 files to fix one button. What should you do?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">Accept it, because AI knows what it's doing</button>
+      <button class="opt" data-correct="1">Undo it and ask again, smaller and clearer</button>
+      <button class="opt" data-correct="0">Delete the project and start from scratch</button>
+      <button class="opt" data-correct="0">Publish it and see if it works</button>
+    </div>
+    <div class="exp">A change too big for a small request is a warning sign. Undoing it and asking again, smaller, is safer than publishing in the dark.</div>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Light on. Now you work side by side with AI.</h2>
+    <p class="fica">// ask for a little, give context, read what changed. AI writes, and you decide what goes in.</p>
+    <aside class="curiosidade"><p class="mono">did you know?</p><p>In 1953, Grace Hopper proposed programming with words in English instead of symbols. People said it wouldn't work. Three years later, her team had a language like that running. Today, people even program by chatting.</p></aside>
+    <div class="fontes">
+      <span class="mono">// sources</span>
+      <ul>
+        <li>Stack Overflow, Developer Survey 2025 and 2026</li>
+        <li>METR, study with experienced developers, Jul 2025</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ back one step</button>
+    <button class="btn primario" data-avancar>start</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/en/explorar/github.html"><span>next block: GitHub: your project's time machine</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/en/explorar/">back to the trail</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

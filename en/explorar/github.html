@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>GitHub: your project's time machine | fab[IA]na</title>
+<meta name="description" content="Imagine being able to take your project back to how it was yesterday, or to test a change on a copy without ruining the original. That's what Git does.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/en/explorar/github.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/github.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/github.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/github.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="GitHub: your project's time machine">
+<meta property="og:description" content="Imagine being able to take your project back to how it was yesterday, or to test a change on a copy without ruining the original. That's what Git does.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/en/explorar/github.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 7 DA TRILHA (hands on), BLOCO 3 (the time machine). 16 passos.
+  Gerado dos .md de content/sala-7/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s7b3" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s7b3">
+
+<header class="topo">
+  <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/github.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/github.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="16" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <svg class="ilustra capa" viewBox="0 0 320 170" role="img" aria-label="A project folder with a clock in front of it and arrows turning backwards, like going back in time."><path d="M66 148 V22 H136 L148 38 H254 V148 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="94" r="26" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.08" stroke-linejoin="round"/><path d="M148.7 87.5 L160 94 L160.0 75.3" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M190 70 A39 39 0 0 0 130 70" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.6 67.8 L130 70 L131.0 63.1" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 118 A39 39 0 0 0 190 118" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M183.4 120.2 L190 118 L189.0 124.9" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="mono">// trail · room 7 · block 3</div>
+    <h1>GitHub: your project's time machine</h1>
+    <p class="dek">Imagine being able to take your project back to how it was yesterday, or to test a change on a copy without ruining the original. That's what Git does.</p>
+    <div class="meta">8 min · building level · the time machine</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="On the left, messy files called final, final-2 and final-for-real. On the right, with Git, a timeline with each version on its own day."><g transform="rotate(-9 40 46)"><rect x="26" y="30" width="24" height="30" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 39 H44 M32 47 H39 M32 55 H44 " stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(7 62 88)"><rect x="40" y="72" width="24" height="30" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 81 H58 M46 89 H53 M46 97 H58 " stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(-5 34 130)"><rect x="20" y="114" width="24" height="30" rx="2" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 123 H38 M26 131 H33 M26 139 H38 " stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="58" y="48" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">final</text><text x="72" y="92" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">final-2</text><text x="52" y="134" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">final-for-real</text><path d="M160 84 L186 84" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M180.0 80.3 L186 84 L180.0 87.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M218 36 V132" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="218" cy="40" r="7" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><text x="236" y="44" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">dec 1</text><circle cx="218" cy="84" r="7" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><text x="236" y="88" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">dec 5</text><circle cx="218" cy="128" r="7" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><text x="236" y="132" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">dec 9</text><text x="240" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">with git</text></svg>
+    <p>You know when you save "final", "final-2" and "final-for-real"? There's an organized way to keep every version of a project, with a date and a reason. It's called <b>Git</b>.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <p>Each saved version is a <b>commit</b>: a photo of the project at that moment, with a sentence saying what changed and why.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="The project leaves your computer for the GitHub cloud, which keeps every version and sends the newest one to the live site."><rect x="20" y="60" width="56" height="46" rx="4" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 71 H76 M26 65.5 h.1 M32 65.5 h.1" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 82.4 L34.4 88 L40 93.6 M56 82.4 L61.6 88 L56 93.6 M51.2 80.8 L44.8 95.2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 84 L104 84" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.0 80.3 L104 84 L98.0 87.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M128 114 Q108 114 108 92 Q108 72 128 72 Q134 44 160 44 Q188 44 192 72 Q212 72 212 94 Q212 114 192 114 Z" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 92 H190" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130.0" cy="92" r="4" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><circle cx="150.0" cy="92" r="4" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><circle cx="170.0" cy="92" r="4" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><circle cx="190.0" cy="92" r="4" stroke="#49c6bc" stroke-width="2" fill="#1c1c1f"/><path d="M218 84 L238 84" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M232.0 80.3 L238 84 L232.0 87.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="272" cy="84" r="24" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.1" stroke-linejoin="round"/><path d="M248 84 H296 M272 60 Q248 84 272 108 Q296 84 272 60" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">your project</text><text x="160" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">github</text><text x="272" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">the site</text></svg>
+    <p>GitHub is the place on the internet where these versions are kept. It's where many <button type="button" class="termo" aria-expanded="false" aria-controls="termo-hospedagem">hosting</button> services fetch the code to publish the site.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-hospedagem" hidden>A service that keeps your site on a computer that's always on, so anyone can open it.</span></span></p>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <p>And Brasil is part of it: 10.2 million people from here are on GitHub, the fourth country with the most people there. In the last year alone, <mark class="chave">3.28 million</mark> joined.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">You published a change and the site broke. What does Git let you do?</p>
+    <div class="opts">
+      <button class="opt" data-correct="1"><span class="k">A</span>Go back to the previous version, which worked</button>
+      <button class="opt" data-correct="0"><span class="k">B</span>Nothing, the mistake is already online</button>
+    </div>
+    <div class="exp" data-quando="certo">Right. Every version is kept, and you can go back to the last one that worked while you find the problem.</div>
+    <div class="exp" data-quando="errado">With Git, you can go back to the last version that worked. It's the project's time machine.</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="texto">
+    <div class="com-pontos"><svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A main line, the trunk. A branch leaves it, runs alongside and then meets the trunk again."><path d="M16 112 L304 112" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M298.0 108.3 L304 112 L298.0 115.7" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M82 112 C100 112 98 50 122 50 H198 C222 50 224 112 246 112" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g fill="#1c1c1f" stroke-width="2"><circle cx="82" cy="112" r="6" stroke="#f0ede5" stroke-opacity=".7"/><circle cx="164" cy="112" r="6" stroke="#f0ede5" stroke-opacity=".7"/><circle cx="124" cy="50" r="6" stroke="#49c6bc"/><circle cx="196" cy="50" r="6" stroke="#49c6bc"/></g><text x="44" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">trunk</text><text x="160" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">branch</text><text x="246" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">meeting point</text></svg><button type="button" class="ponto" style="left:13.75%;top:65.88%" aria-label="see detail: trunk" aria-expanded="false" aria-controls="balao-s7-branch-1"></button><button type="button" class="ponto" style="left:50%;top:29.41%" aria-label="see detail: branch" aria-expanded="false" aria-controls="balao-s7-branch-2"></button><button type="button" class="ponto" style="left:76.88%;top:65.88%" aria-label="see detail: meeting point" aria-expanded="false" aria-controls="balao-s7-branch-3"></button><div class="baloes" aria-live="polite"><p class="balao" id="balao-s7-branch-1" hidden>The version that counts, the one that's online.</p><p class="balao" id="balao-s7-branch-2" hidden>Here you can get it wrong without breaking anything.</p><p class="balao" id="balao-s7-branch-3" hidden>If it worked, the change goes back to the trunk.</p></div></div>
+    <p>You can create a parallel copy of the project to test an idea without touching the original. This copy is called a <b>branch</b>.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <p>This site uses that. Big changes are born on a separate branch, get a preview link to test on the phone and only go online after they're approved.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A key falls into an open box, the public project. Eyes on every side can see what's inside."><path d="M110 92 H210 V140 H110 Z M110 92 L88 78 M210 92 L232 78" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g transform="rotate(62 160 46)"><circle cx="144.4" cy="46" r="8.4" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.8 46 H184 M175.6 46 V54.4 M184 46 V53.2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M136 26 V38 M184 22 V34 M190 44 V52" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g opacity="1"><path d="M35 72 Q46 63 57 72 Q46 81 35 72 Z" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="72" r="2.8" fill="#ae30f2"/></g><g opacity="1"><path d="M25 112 Q36 103 47 112 Q36 121 25 112 Z" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="112" r="2.8" fill="#ae30f2"/></g><g opacity="1"><path d="M265 70 Q276 61 287 70 Q276 79 265 70 Z" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="276" cy="70" r="2.8" fill="#ae30f2"/></g><g opacity="1"><path d="M275 110 Q286 101 297 110 Q286 119 275 110 Z" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="286" cy="110" r="2.8" fill="#ae30f2"/></g><text x="76" y="34" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">your key</text><text x="160" y="160" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">public project</text></svg>
+    <p>Now, the most important precaution. Passwords and access keys <mark class="chave">never go into a commit</mark>. If they end up in a public project, anyone in the world can copy them.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Does that happen a lot?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>A lot. In 2025, almost 29 million new passwords and keys turned up exposed in public code on GitHub. And code made with the help of an AI assistant leaked secrets at twice the average rate, according to GitGuardian.</p></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p>The right way: passwords stay in a separate file, which Git is told to ignore. That file is usually called <b>.env</b>.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="texto">
+    <p><b>And the risk?</b> Deleting the password later <mark class="chave">doesn't solve it</mark>: it's still there in the old versions. If it leaked, the right thing is to change the password right away and deactivate the old one.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Create a free GitHub account and open any public project. Click on "commits" and read the sentences: see how each change was described. Notice that you can see the project as it was on any day.</p>
+    <button class="btn secundario" data-feito>I traveled in time through a project.</button>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>At a business, GitHub also shows who changed what and when. That helps you understand a mistake without hunting for someone to blame, and <mark class="chave">protects the project</mark> if someone leaves.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">You pasted an API key into the code and sent it to public GitHub. What should you do first?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">Delete the line and send it again</button>
+      <button class="opt" data-correct="1">Change the key in the service and deactivate the old one</button>
+      <button class="opt" data-correct="0">Leave it as it is, nobody will find it</button>
+      <button class="opt" data-correct="0">Make the project private and forget about it</button>
+    </div>
+    <div class="exp">The key is still in the old versions and may have been copied within minutes. Changing and deactivating it is what really closes the door.</div>
+  </section>
+
+  <!-- 16 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Light on. Now your project has a memory.</h2>
+    <p class="fica">// versions, branches and previews: you can make mistakes without fear. Only the password never goes in.</p>
+    <aside class="curiosidade"><p class="mono">did you know?</p><p>Git was born from a fight. In 2005, the Linux team lost free access to the tool they used. Linus Torvalds, who said he hated that kind of program, made his own in about ten days.</p></aside>
+    <div class="fontes">
+      <span class="mono">// sources</span>
+      <ul>
+        <li>GitHub, Octoverse 2026</li>
+        <li>GitGuardian, State of Secrets Sprawl 2026</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ back one step</button>
+    <button class="btn primario" data-avancar>start</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/en/explorar/apis-na-pratica.html"><span>next block: APIs in practice</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/en/explorar/">back to the trail</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>APIs in practice | fab[IA]na</title>
+<meta name="description" content="In room 4, you met the counter: the way one system asks another for things. Now it's time to use that counter for real, and to know how much each order costs.">
+<link rel="canonical" href="https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html">
+<link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html">
+<link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="APIs in practice">
+<meta property="og:description" content="In room 4, you met the counter: the way one system asks another for things. Now it's time to use that counter for real, and to know how much each order costs.">
+<meta property="og:url" content="https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/explorar/passos.css">
+<script src="/explorar/passos.js" defer></script>
+</head>
+<!--
+  SALA 7 DA TRILHA (hands on), BLOCO 4 (the counter). 15 passos.
+  Gerado dos .md de content/sala-7/ pelo content/salas-4-5/gerar-blocos.js
+  (a pasta content/ fica fora do git). Pra mudar texto, edite o .md e rode o
+  script de novo: ele sobrescreve esta página.
+  data-sala="s7b4" casa com o data-id do bloco na HUB (/explorar/index.html).
+-->
+<body data-sala="s7b4">
+
+<header class="topo">
+  <a class="sair" href="/en/explorar/" aria-label="leave the block and go back to the trail">×</a>
+  <div class="idioma" data-idioma><a href="/explorar/apis-na-pratica.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler em português">PT</a><span aria-hidden="true">·</span><a href="/en/explorar/apis-na-pratica.html" lang="en" hreflang="en" aria-label="Read in English" aria-current="true">EN</a></div>
+  <div class="barra" role="progressbar" aria-label="block progress" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><i></i></div>
+  <span class="contagem" aria-hidden="true"></span>
+</header>
+
+<main class="palco">
+
+  <!-- 1 -->
+  <section class="passo" data-tipo="entrada">
+    <svg class="ilustra capa" viewBox="0 0 320 170" role="img" aria-label="A service counter with a bell and an order slip on top."><rect x="34" y="96" width="252" height="12" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 108 V150 H272 V108 M104 108 V150 M160 108 V150 M216 108 V150" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 90 Q84 60 110 60 Q136 60 136 90 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.2" stroke-linejoin="round"/><path d="M78 94 H142 M110 60 V52 M104 50 H116" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M142 58 Q150 64 150 74 M150 50 Q161 60 160 74" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6"/><g transform="rotate(5 214 62)"><rect x="192" y="32" width="44" height="60" rx="2" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M198 41 H230 M198 49 H225 M198 57 H230 M198 65 H225 M198 73 H230 M198 81 H225 " stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+    <div class="mono">// trail · room 7 · block 4</div>
+    <h1>APIs in practice</h1>
+    <p class="dek">In room 4, you met the counter: the way one system asks another for things. Now it's time to use that counter for real, and to know how much each order costs.</p>
+    <div class="meta">8 min · building level · the counter</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-tipo="texto">
+    <p>Remember the counter from room 4? Your app places an order, the counter takes it to the other system and brings back the answer. That's how a site shows a map, charges a <button type="button" class="termo" aria-expanded="false" aria-controls="termo-pix">Pix</button> or sends an e-mail.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-pix" hidden>The Central Bank of Brasil's system for sending money instantly, any day, any time.</span></span></p>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A large key with a badge hanging from it, saying who's asking."><circle cx="109.8" cy="48" r="23.8" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M133.6 48 H222 M198.2 48 V71.8 M222 48 V68.4" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 72 V88" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="62" y="88" width="96" height="62" rx="6" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="#1c1c1f"/><circle cx="110" cy="106" r="7" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 128 Q96 117 110 117 Q124 117 124 128" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="110" y="143" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">who's asking</text></svg>
+    <p>To use another company's counter, you get a special password that identifies who's asking. It's called an <b>API key</b>.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-tipo="texto">
+    <p>That key is worth money. With it, someone can place orders in your name and <mark class="chave">on your bill</mark>. That's why it's treated like a password: never in a screenshot, never in public code.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="Your system sends the request straight to the AI's counter and gets the answer back, without going through the chat window, shown faded above."><rect x="22" y="70" width="62" height="50" rx="4" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 81 H84 M28 75.5 h.1 M34 75.5 h.1" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53" cy="101" r="8" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53" cy="101" r="2.8" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M62.0 101.0 L66.0 101.0 M59.4 107.4 L62.2 110.2 M53.0 110.0 L53.0 114.0 M46.6 107.4 L43.8 110.2 M44.0 101.0 L40.0 101.0 M46.6 94.6 L43.8 91.8 M53.0 92.0 L53.0 88.0 M59.4 94.6 L62.2 91.8 " stroke="#49c6bc" stroke-width="3" stroke-linecap="round"/><path d="M132 20 H188 V46 H150 L142 54 V46 H132 Z M142 30 H178 M142 38 H166" stroke="#f0ede5" stroke-opacity="0.5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-dasharray="3 4"/><path d="M98 88 L206 88" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M200.0 84.3 L206 88 L200.0 91.7" stroke="#49c6bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M206 106 L98 106" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.0 109.7 L98 106 L104.0 102.3" stroke="#ae30f2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="236.4" y="64.9" width="43.2" height="34.2" rx="8.1" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><circle cx="249.9" cy="79.3" r="3.15" fill="#ae30f2"/><circle cx="266.1" cy="79.3" r="3.15" fill="#ae30f2"/><path d="M250.8 90.1 H265.2 M258 64.9 V58.599999999999994" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><circle cx="258" cy="55.9" r="2.25" fill="#ae30f2"/><rect x="216" y="106" width="84" height="18" rx="3" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="#1c1c1f"/><text x="160" y="72" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">skipping the chat</text><text x="53" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#49c6bc" fill-opacity=".9">your system</text><text x="258" y="146" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">the ai's counter</text></svg>
+    <p>AIs have counters too. Claude, ChatGPT and Gemini offer APIs: instead of talking in the chat, your system sends the request directly and gets the answer ready.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="The sentence my order arrived cut into five pieces. Under each piece there is a small coin."><rect x="49.5" y="42" width="31.0" height="28" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.15" stroke-linejoin="round"/><text x="65.0" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity="0.9" letter-spacing=".5">my</text><path d="M65.0 76 V86" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="65" cy="100" r="8" stroke="#ae30f2" stroke-width="1.8" fill="#ae30f2" fill-opacity=".2"/><path d="M68 96.5 Q65 94.5 62 96.5 Q61 100 65 100 Q69 100 68 103.5 Q65 105.5 62 103.5 M65 93 V107" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="90.5" y="42" width="31.0" height="28" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.15" stroke-linejoin="round"/><text x="106.0" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity="0.9" letter-spacing=".5">or</text><path d="M106.0 76 V86" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="106" cy="100" r="8" stroke="#ae30f2" stroke-width="1.8" fill="#ae30f2" fill-opacity=".2"/><path d="M109 96.5 Q106 94.5 103 96.5 Q102 100 106 100 Q110 100 109 103.5 Q106 105.5 103 103.5 M106 93 V107" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="131.5" y="42" width="37.5" height="28" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.15" stroke-linejoin="round"/><text x="150.3" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity="0.9" letter-spacing=".5">der</text><path d="M150.3 76 V86" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150.25" cy="100" r="8" stroke="#ae30f2" stroke-width="1.8" fill="#ae30f2" fill-opacity=".2"/><path d="M153.25 96.5 Q150.25 94.5 147.25 96.5 Q146.25 100 150.25 100 Q154.25 100 153.25 103.5 Q150.25 105.5 147.25 103.5 M150.25 93 V107" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="179.0" y="42" width="50.5" height="28" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.15" stroke-linejoin="round"/><text x="204.3" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity="0.9" letter-spacing=".5">arriv</text><path d="M204.3 76 V86" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="204.25" cy="100" r="8" stroke="#ae30f2" stroke-width="1.8" fill="#ae30f2" fill-opacity=".2"/><path d="M207.25 96.5 Q204.25 94.5 201.25 96.5 Q200.25 100 204.25 100 Q208.25 100 207.25 103.5 Q204.25 105.5 201.25 103.5 M204.25 93 V107" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="239.5" y="42" width="31.0" height="28" rx="4" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.15" stroke-linejoin="round"/><text x="255.0" y="60" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity="0.9" letter-spacing=".5">ed</text><path d="M255.0 76 V86" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="255" cy="100" r="8" stroke="#ae30f2" stroke-width="1.8" fill="#ae30f2" fill-opacity=".2"/><path d="M258 96.5 Q255 94.5 252 96.5 Q251 100 255 100 Q259 100 258 103.5 Q255 105.5 252 103.5 M255 93 V107" stroke="#ae30f2" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="160" y="142" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">each piece, a cost</text></svg>
+    <p>And they charge by piece of text, the one from room 5. Every question and every answer become counted pieces. These pieces are called <b>tokens</b>.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">A customer service bot sends the whole conversation to the AI's API, from the very first message, every time. What happens to the cost?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0"><span class="k">A</span>It stays the same, AI charges by the month</button>
+      <button class="opt" data-correct="1"><span class="k">B</span>It grows with every message, because the text being sent keeps getting longer</button>
+    </div>
+    <div class="exp" data-quando="certo">Right. The more text goes back and forth, the more tokens. That's why good projects summarize the conversation and send only what's needed.</div>
+    <div class="exp" data-quando="errado">The API charges by token. Sending the whole conversation every time makes the cost grow with every message.</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-tipo="texto">
+    <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A gauge of requests per minute. The needle is close to the last stretch, which marks the limit."><path d="M88 122 A72 72 0 0 1 210.900 71.100" stroke="#49c6bc" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M217 78.300 A72 72 0 0 1 232 122" stroke="#ae30f2" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M160 122 L194 76" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="122" r="6" fill="#f0ede5" fill-opacity=".7"/><path d="M108 122 H116 M123 85 L129 91 M160 70 V78" stroke="#f0ede5" stroke-opacity="0.4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="246" y="92" text-anchor="start" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">limit</text><text x="160" y="152" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">requests per minute</text></svg>
+    <p>Every counter has rules: how many orders per minute, how much each one costs, what happens if you go over the limit. It's all written in the documentation, the API's manual.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="passo" data-tipo="texto">
+    <p>AI helps a lot here: you can paste in a piece of the documentation and ask for a simple explanation or a sample request. But check at the source, because documentation changes.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="passo" data-tipo="revelar">
+    <p class="q">Can I control the spending?</p>
+    <button class="btn secundario" data-reveal>see the answer ›</button>
+    <div class="body"><p>You can, and it's the first step of any project. Most services let you set a monthly spending limit and get a warning when you're close to it. Set that up before the first request.</p></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="passo" data-tipo="texto">
+    <p><b>And the risk?</b> If the other company's counter goes down or changes its price, your project feels it. It's worth knowing what happens <mark class="chave">when the API fails</mark>, and having a plan B.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="passo" data-tipo="tarefa">
+    <p>Choose a service you use and search for "API" together with its name, like "WhatsApp API" or "Mercado Pago API". Open the documentation and find two things: how much it costs and what the request limit is.</p>
+    <button class="btn secundario" data-feito>I read a counter's manual.</button>
+  </section>
+
+  <!-- 13 -->
+  <section class="passo" data-tipo="texto">
+    <div class="rotulo-empresa mono">// and at a business?</div>
+    <p>At a business, every API key needs an owner, a spending limit and a date to be changed. A key forgotten in an old system is <mark class="chave">an open door</mark> and a live card.</p>
+  </section>
+
+  <!-- 14 -->
+  <section class="passo" data-tipo="pergunta">
+    <p class="q">What's the first precaution when creating an AI API key?</p>
+    <div class="opts">
+      <button class="opt" data-correct="0">Sharing it with the team in the WhatsApp group</button>
+      <button class="opt" data-correct="1">Setting a spending limit and keeping the key out of the code</button>
+      <button class="opt" data-correct="0">Pasting it into the code so you don't forget it</button>
+      <button class="opt" data-correct="0">Using the same key in every project</button>
+    </div>
+    <div class="exp">The spending limit protects your wallet, and keeping it out of the code protects the key. One key per project also helps: if one leaks, the others stay safe.</div>
+  </section>
+
+  <!-- 15 -->
+  <section class="passo" data-tipo="vitoria">
+    <span class="estrela" aria-hidden="true">✦</span>
+    <h2>Light on. Now you know how to use the counter.</h2>
+    <p class="fica">// the key is a password, the token is the cost, the documentation is the manual. Set a spending limit before the first request.</p>
+    <aside class="curiosidade"><p class="mono">did you know?</p><p>The automatic telephone exchange was invented by an undertaker, Almon Strowger. The story goes that he suspected the operators of passing his customers to the competition. His solution was a system that did without the go-between.</p></aside>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="in">
+    <button class="voltar" data-voltar hidden>‹ back one step</button>
+    <button class="btn primario" data-avancar>start</button>
+    <div class="fim" hidden>
+      <a class="btn primario" data-proxima href="/en/explorar/banco-de-dados-na-pratica.html"><span>next block: Databases in practice</span><span class="tag">›</span></a>
+      <a class="btn secundario" href="/en/explorar/">back to the trail</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
