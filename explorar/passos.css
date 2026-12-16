@@ -379,6 +379,8 @@ code{font-family:'JetBrains Mono',monospace;font-size:.92em;color:var(--agua-sua
 .fontes .mono{display:block;margin-bottom:.4rem}
 .fontes ul{list-style:none}
 .fontes li{font-family:'JetBrains Mono',monospace;font-size:.64rem;line-height:1.55;color:var(--texto-dim);margin-top:.35rem;overflow-wrap:anywhere}
+.fontes a{color:inherit;text-underline-offset:3px}
+.fontes a:hover,.fontes a:focus-visible{color:var(--agua-suave)}
 
 /* ---------- vitória ---------- */
 .passo[data-tipo="vitoria"]{text-align:center;align-items:center}

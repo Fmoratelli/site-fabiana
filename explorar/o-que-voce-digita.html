@@ -62,7 +62,7 @@
   <!-- 4 -->
   <section class="passo" data-tipo="texto">
     <svg class="ilustra" viewBox="0 0 320 170" role="img" aria-label="A sua conversa passa por uma chave de liga e desliga, que vem ligada, e segue pra treinar o próximo modelo. A chave pode ser desligada nas configurações."><path d="M26 50 H96 V84 H44 L36 91 V84 H26 Z" stroke="#49c6bc" stroke-width="2" fill="#49c6bc" fill-opacity="0.1" stroke-linejoin="round"/><path d="M36 62 H84 M36 72 H70" stroke="#49c6bc" stroke-width="1.5" stroke-linecap="round"/><path d="M102 68 H120 M112 62 L120 68 L112 74" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="128" y="57" width="44" height="22" rx="11" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.25" stroke-linejoin="round"/><circle cx="139" cy="68" r="6" stroke="#f0ede5" stroke-opacity=".4" stroke-width="1.5" fill="none" stroke-dasharray="2 2"/><circle cx="161" cy="68" r="7" fill="#ae30f2"/><path d="M180 68 H200 M192 62 L200 68 L192 74" stroke="#f0ede5" stroke-opacity=".7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="219.2" y="47.2" width="57.599999999999994" height="45.6" rx="10.799999999999999" stroke="#ae30f2" stroke-width="2" fill="#ae30f2" fill-opacity="0.08" stroke-linejoin="round"/><circle cx="237.2" cy="66.4" r="4.2" fill="#ae30f2"/><circle cx="258.8" cy="66.4" r="4.2" fill="#ae30f2"/><path d="M238.4 80.8 H257.6 M248 47.2 V38.8" stroke="#ae30f2" stroke-width="2" stroke-linecap="round"/><circle cx="248" cy="35.2" r="3" fill="#ae30f2"/><text x="61" y="114" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">sua conversa</text><text x="150" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5" fill="#ae30f2" fill-opacity=".9">ligado por padrão</text><text x="248" y="114" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#f0ede5" fill-opacity=".5" letter-spacing=".5">próximo modelo</text></svg>
-    <p>Em muitos assistentes, as conversas podem ser usadas pra <button type="button" class="termo" aria-expanded="false" aria-controls="termo-treinar">treinar</button> os próximos modelos, a menos que você desligue isso. No ChatGPT, por exemplo, nas contas pessoais, essa opção vem ligada por padrão, e <mark class="chave">dá pra desligar</mark> nas configurações.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-treinar" hidden>Mostrar muitos exemplos a um programa de IA, pra ele aprender os padrões que se repetem.</span></span></p>
+    <p>Em muitos assistentes, as conversas podem ser usadas pra <button type="button" class="termo" aria-expanded="false" aria-controls="termo-treinar">treinar</button> os próximos modelos, conforme a sua configuração. No ChatGPT, no Claude e no Gemini, em conta pessoal, <mark class="chave">dá pra desligar</mark> quando quiser.<span class="termo-vao" aria-live="polite"><span class="termo-caixa" id="termo-treinar" hidden>Mostrar muitos exemplos a um programa de IA, pra ele aprender os padrões que se repetem.</span></span></p>
   </section>
 
   <!-- 5 -->
@@ -96,7 +96,7 @@
 
   <!-- 9 -->
   <section class="passo" data-tipo="tarefa">
-    <p>Desligue o treino com as suas conversas. No ChatGPT: toque no seu perfil, Configurações, Controles de dados, e desative "Melhorar o modelo para todo mundo". No Gemini: toque na sua foto do perfil, "Histórico do Gemini", e desative. Se usar outro assistente, procure "privacidade" ou "controles de dados".</p>
+    <p>Desligue o treino com as suas conversas. No ChatGPT: Configurações, Controles de dados, "Melhorar o modelo para todo mundo". No Claude: Configurações, Privacidade, "Ajude a melhorar nossos modelos de IA". No Gemini: Configurações, Histórico, "Conteúdo do chat". Em outro assistente, procure "privacidade" ou "controles de dados".</p>
     <button class="btn secundario" data-feito>Desliguei o treino com minhas conversas.</button>
   </section>
 
@@ -145,7 +145,9 @@
     <div class="fontes">
       <span class="mono">// fontes</span>
       <ul>
-        <li>OpenAI, Central de Ajuda, "Controles de dados no ChatGPT" (fabricante, citado só como contexto)</li>
+        <li><a href="https://help.openai.com/pt-br/articles/7730893-data-controls-faq" target="_blank" rel="noopener">OpenAI, Central de Ajuda, "Controles de dados no ChatGPT"</a></li>
+        <li><a href="https://privacy.claude.com/pt/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">Anthropic, Central de Privacidade, configurações de melhoria de modelo do Claude</a></li>
+        <li><a href="https://support.google.com/gemini/answer/13278892?hl=pt-BR" target="_blank" rel="noopener">Google, Ajuda do Gemini, Histórico do Gemini</a></li>
         <li>Kwesi et al. (Duke University), "Exploring User Security and Privacy Attitudes and Concerns Toward the Use of General-Purpose LLM Chatbots for Mental Health", USENIX Security 2025</li>
       </ul>
     </div>
