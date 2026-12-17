@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,8 +14,1124 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/"/>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-e-a-internet.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-a-internet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-a-internet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-a-internet.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-e-a-internet.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-a-internet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-a-internet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-a-internet.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-e-um-dado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-um-dado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-um-dado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-um-dado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-e-um-dado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-um-dado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-um-dado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-um-dado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/a-nuvem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-nuvem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-nuvem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-nuvem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/a-nuvem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-nuvem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-nuvem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-nuvem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/criptografia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/criptografia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/criptografia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/criptografia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/criptografia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/criptografia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/criptografia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/criptografia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-e-iot.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-iot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-iot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-iot.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-e-iot.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-iot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-e-iot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-e-iot.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/link-e-url.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/link-e-url.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/link-e-url.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/link-e-url.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/link-e-url.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/link-e-url.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/link-e-url.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/link-e-url.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/https-cadeado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/https-cadeado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/https-cadeado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/https-cadeado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/https-cadeado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/https-cadeado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/https-cadeado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/https-cadeado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/wifi-casa-e-publico.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/wifi-casa-e-publico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/wifi-casa-e-publico.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/wifi-casa-e-publico.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/wifi-casa-e-publico.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/wifi-casa-e-publico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/wifi-casa-e-publico.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/wifi-casa-e-publico.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/vpn.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/vpn.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/vpn.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/vpn.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/como-os-sites-te-reconhecem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-os-sites-te-reconhecem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-os-sites-te-reconhecem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-os-sites-te-reconhecem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/como-os-sites-te-reconhecem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-os-sites-te-reconhecem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-os-sites-te-reconhecem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-os-sites-te-reconhecem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/por-que-voce-ve-o-que-ve.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/por-que-voce-ve-o-que-ve.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/por-que-voce-ve-o-que-ve.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/a-bolha.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-bolha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-bolha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-bolha.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/a-bolha.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-bolha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-bolha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-bolha.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-anuncio-que-te-segue.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-anuncio-que-te-segue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-anuncio-que-te-segue.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-anuncio-que-te-segue.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-anuncio-que-te-segue.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-anuncio-que-te-segue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-anuncio-que-te-segue.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-anuncio-que-te-segue.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-celular-esta-me-escutando.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-celular-esta-me-escutando.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-celular-esta-me-escutando.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-celular-esta-me-escutando.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-celular-esta-me-escutando.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-celular-esta-me-escutando.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-celular-esta-me-escutando.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-celular-esta-me-escutando.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-voce-consegue-controlar.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-consegue-controlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-consegue-controlar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-consegue-controlar.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-consegue-controlar.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-consegue-controlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-consegue-controlar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-consegue-controlar.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/como-golpe-funciona.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-golpe-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-golpe-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-golpe-funciona.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/como-golpe-funciona.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-golpe-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-golpe-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-golpe-funciona.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/senha-repetida.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/senha-repetida.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/senha-repetida.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/senha-repetida.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/senha-repetida.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/senha-repetida.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/senha-repetida.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/senha-repetida.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/verificacao-em-duas-etapas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/verificacao-em-duas-etapas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/verificacao-em-duas-etapas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/verificacao-em-duas-etapas.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/verificacao-em-duas-etapas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/verificacao-em-duas-etapas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/verificacao-em-duas-etapas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/verificacao-em-duas-etapas.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-email-e-a-chave.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-email-e-a-chave.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-email-e-a-chave.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-email-e-a-chave.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-email-e-a-chave.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-email-e-a-chave.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-email-e-a-chave.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-email-e-a-chave.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/whatsapp-clonado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/whatsapp-clonado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/whatsapp-clonado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/whatsapp-clonado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/whatsapp-clonado.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/whatsapp-clonado.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/whatsapp-clonado.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/whatsapp-clonado.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/pix-e-falsa-central.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pix-e-falsa-central.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pix-e-falsa-central.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pix-e-falsa-central.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/pix-e-falsa-central.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pix-e-falsa-central.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pix-e-falsa-central.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pix-e-falsa-central.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/voz-clonada.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/voz-clonada.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/voz-clonada.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/voz-clonada.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/voz-clonada.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/voz-clonada.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/voz-clonada.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/voz-clonada.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/atualizar-e-trancar-a-porta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/atualizar-e-trancar-a-porta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/atualizar-e-trancar-a-porta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/atualizar-e-trancar-a-porta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/atualizar-e-trancar-a-porta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/atualizar-e-trancar-a-porta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/atualizar-e-trancar-a-porta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/atualizar-e-trancar-a-porta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/backup.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/backup.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/backup.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/backup.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/backup.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/backup.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/backup.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/backup.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/cai-num-golpe.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/cai-num-golpe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/cai-num-golpe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/cai-num-golpe.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/cai-num-golpe.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/cai-num-golpe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/cai-num-golpe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/cai-num-golpe.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/como-um-computador-funciona.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-um-computador-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-um-computador-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-um-computador-funciona.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/como-um-computador-funciona.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/como-um-computador-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/como-um-computador-funciona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/como-um-computador-funciona.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/ip-e-dns.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ip-e-dns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ip-e-dns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ip-e-dns.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/ip-e-dns.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ip-e-dns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ip-e-dns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ip-e-dns.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-acontece-ao-abrir-um-site.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/api.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/api.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/api.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/api.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/api.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/api.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/api.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/api.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/servidor-e-vps.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/servidor-e-vps.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/banco-de-dados.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/pecas-dos-outros.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pecas-dos-outros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pecas-dos-outros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pecas-dos-outros.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/pecas-dos-outros.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pecas-dos-outros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pecas-dos-outros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pecas-dos-outros.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/automacao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/automacao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/automacao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/automacao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/automacao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/automacao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/automacao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/automacao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/ia-e-palpite.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-e-palpite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-e-palpite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-e-palpite.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/ia-e-palpite.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-e-palpite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-e-palpite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-e-palpite.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/as-muitas-ias.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/as-muitas-ias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/as-muitas-ias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/as-muitas-ias.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/as-muitas-ias.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/as-muitas-ias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/as-muitas-ias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/as-muitas-ias.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/linha-do-tempo-da-ia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/linha-do-tempo-da-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/linha-do-tempo-da-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/linha-do-tempo-da-ia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/linha-do-tempo-da-ia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/linha-do-tempo-da-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/linha-do-tempo-da-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/linha-do-tempo-da-ia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/ia-inventa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-inventa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-inventa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-inventa.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/ia-inventa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-inventa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-inventa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-inventa.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-voce-digita.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-digita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-digita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-digita.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-digita.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-digita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-voce-digita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-voce-digita.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/ia-nao-e-terapeuta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-nao-e-terapeuta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-nao-e-terapeuta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-nao-e-terapeuta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/ia-nao-e-terapeuta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/ia-nao-e-terapeuta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/ia-nao-e-terapeuta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/ia-nao-e-terapeuta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/permissao-total.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/permissao-total.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/permissao-total.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/permissao-total.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/permissao-total.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/permissao-total.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/permissao-total.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/permissao-total.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/a-ferramenta-e-a-autoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-ferramenta-e-a-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-ferramenta-e-a-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-ferramenta-e-a-autoria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/a-ferramenta-e-a-autoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/a-ferramenta-e-a-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/a-ferramenta-e-a-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/a-ferramenta-e-a-autoria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/por-que-projeto-morria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/por-que-projeto-morria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/por-que-projeto-morria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/por-que-projeto-morria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/por-que-projeto-morria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/por-que-projeto-morria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/por-que-projeto-morria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/por-que-projeto-morria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/negocio-e-tecnologia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/negocio-e-tecnologia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/negocio-e-tecnologia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/negocio-e-tecnologia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/negocio-e-tecnologia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/negocio-e-tecnologia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/negocio-e-tecnologia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/negocio-e-tecnologia.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/quem-cruza-areas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/quem-cruza-areas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/quem-cruza-areas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/quem-cruza-areas.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/quem-cruza-areas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/quem-cruza-areas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/quem-cruza-areas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/quem-cruza-areas.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/pensar-em-sistema.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pensar-em-sistema.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pensar-em-sistema.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pensar-em-sistema.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/pensar-em-sistema.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pensar-em-sistema.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pensar-em-sistema.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pensar-em-sistema.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/testar-antes-de-construir.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/testar-antes-de-construir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/testar-antes-de-construir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/testar-antes-de-construir.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/testar-antes-de-construir.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/testar-antes-de-construir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/testar-antes-de-construir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/testar-antes-de-construir.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/risco-faz-parte.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/risco-faz-parte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/risco-faz-parte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/risco-faz-parte.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/risco-faz-parte.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/risco-faz-parte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/risco-faz-parte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/risco-faz-parte.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/multiplicar-sem-terceirizar.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/multiplicar-sem-terceirizar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/multiplicar-sem-terceirizar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/multiplicar-sem-terceirizar.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/multiplicar-sem-terceirizar.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/multiplicar-sem-terceirizar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/multiplicar-sem-terceirizar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/multiplicar-sem-terceirizar.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/tecnologia-no-seu-tamanho.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/tecnologia-no-seu-tamanho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/tecnologia-no-seu-tamanho.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/tecnologia-no-seu-tamanho.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/tecnologia-no-seu-tamanho.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/tecnologia-no-seu-tamanho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/tecnologia-no-seu-tamanho.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/tecnologia-no-seu-tamanho.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/pecas-de-um-projeto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pecas-de-um-projeto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pecas-de-um-projeto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pecas-de-um-projeto.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/pecas-de-um-projeto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/pecas-de-um-projeto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/pecas-de-um-projeto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/pecas-de-um-projeto.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/editor-de-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/editor-de-codigo.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/github.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/github.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/github.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/github.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/github.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/github.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/github.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/github.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/apis-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/apis-na-pratica.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados-na-pratica.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/banco-de-dados-na-pratica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/banco-de-dados-na-pratica.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/onde-o-projeto-mora.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/onde-o-projeto-mora.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/onde-o-projeto-mora.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/onde-o-projeto-mora.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/onde-o-projeto-mora.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/onde-o-projeto-mora.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/onde-o-projeto-mora.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/onde-o-projeto-mora.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/orquestracao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/orquestracao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/orquestracao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/orquestracao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/orquestracao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/orquestracao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/orquestracao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/orquestracao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/custo-segredo-e-manutencao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/custo-segredo-e-manutencao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/custo-segredo-e-manutencao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/custo-segredo-e-manutencao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/custo-segredo-e-manutencao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/custo-segredo-e-manutencao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/custo-segredo-e-manutencao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/custo-segredo-e-manutencao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/portas-que-se-abrem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/portas-que-se-abrem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/portas-que-se-abrem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/portas-que-se-abrem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/portas-que-se-abrem.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/portas-que-se-abrem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/portas-que-se-abrem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/portas-que-se-abrem.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-que-a-tecnologia-gasta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-a-tecnologia-gasta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-a-tecnologia-gasta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-a-tecnologia-gasta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-que-a-tecnologia-gasta.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-que-a-tecnologia-gasta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-que-a-tecnologia-gasta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-que-a-tecnologia-gasta.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/arte-e-autoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/arte-e-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/arte-e-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/arte-e-autoria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/arte-e-autoria.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/arte-e-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/arte-e-autoria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/arte-e-autoria.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/explorar/o-tempo-que-sobra.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-tempo-que-sobra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-tempo-que-sobra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-tempo-que-sobra.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.fabianamoratelli.com.br/en/explorar/o-tempo-que-sobra.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.fabianamoratelli.com.br/explorar/o-tempo-que-sobra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabianamoratelli.com.br/en/explorar/o-tempo-que-sobra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabianamoratelli.com.br/explorar/o-tempo-que-sobra.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
