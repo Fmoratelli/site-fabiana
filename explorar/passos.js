@@ -139,6 +139,7 @@
     if(fim) fim.hidden = !ultimo;
     avancar.textContent = p.getAttribute('data-rotulo') || (t === 'entrada' ? L.comecar : L.avancar);
     pintaAvancar();
+    pulsaPrimeira(p);
 
     /* leitor de tela e teclado começam no passo, não perdidos na página */
     p.setAttribute('tabindex', '-1');
@@ -152,7 +153,7 @@
   /* ---------- termo clicável e ponto de toque ----------
      Os dois são botões com aria-expanded e aria-controls. Um aberto por
      vez; tocar de novo ou Esc fecha. O balão do ponto também fecha ao
-     tocar fora, e nunca sai da tela nem cobre o próprio ponto. */
+     tocar fora, e nunca sai da tela nem cobre ponto ou rótulo. */
   var aberto = null;
   function caixaDe(b){ return document.getElementById(b.getAttribute('aria-controls')); }
   function fechaAberto(){
@@ -169,30 +170,39 @@
     var cb = base.getBoundingClientRect();
     var esq = Math.max(area.left, 0) + 12;
     var dir = Math.min(area.right, document.documentElement.clientWidth) - 12;
-    function centro(p){ var r = p.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2}; }
-    var c = centro(b);
-    var outros = Array.prototype.filter.call(base.querySelectorAll('.ponto'), function(p){ return p !== b; }).map(centro);
-    /* último recurso: acima ou abaixo de todos os pontos do desenho */
-    var ys = outros.concat(c).map(function(o){ return o.y; });
-    var acima = Math.min.apply(null, ys) - 16, abaixo = Math.max.apply(null, ys) + 16;
+    function caixas(raiz, sel){ return Array.prototype.map.call(raiz.querySelectorAll(sel), function(e){ return e.getBoundingClientRect(); }).filter(function(r){ return r.width && r.height; }); }
+    /* o "+" visível tem 22px no meio de um alvo de 44px */
+    function mais(p){ var r = p.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return {left: x - 11, right: x + 11, top: y - 11, bottom: y + 11}; }
+    var proprio = mais(b), cx = proprio.left + 11, cy = proprio.top + 11;
+    var proibido = caixas(base, '.ilustra text').concat(Array.prototype.filter.call(base.querySelectorAll('.ponto'), function(p){ return p !== b; }).map(mais));
+    var passo = b.closest('.passo') || base;
+    var textos = Array.prototype.filter.call(passo.querySelectorAll('h1,h2,h3,p,button'), function(e){ return !base.contains(e) && !e.querySelector('.com-pontos'); })
+      .map(function(e){ return e.getBoundingClientRect(); }).filter(function(r){ return r.width && r.height; });
     var melhor = null;
-    /* tenta largo e estreito; em cima, embaixo e dos lados; fica com a
-       posição que menos atrapalha: nunca cobre o próprio ponto, e só cobre
-       um vizinho se não houver outro lugar */
+    /* nunca cobre rótulo, nem outro "+", nem o próprio. Tenta primeiro ao lado
+       do ponto; se for cobrir, sobe pro espaço vazio acima do desenho */
     [240, 160, 130].forEach(function(larg, estreito){
       larg = Math.min(larg, dir - esq);
       balao.style.maxWidth = larg + 'px';
       var w = balao.offsetWidth, h = balao.offsetHeight;
-      var cima = c.y - 16 - h, baixo = c.y + 16, ladoE = c.x - 16 - w, ladoD = c.x + 16;
-      [[c.x - w / 2, cima], [c.x - w + 24, cima], [c.x - 24, cima], [c.x - w / 2, baixo], [c.x - w + 24, baixo], [c.x - 24, baixo],
-       [ladoD, c.y - h / 2], [ladoE, c.y - h / 2], [ladoD, c.y - h + 12], [ladoE, c.y - h + 12], [ladoD, c.y - 12], [ladoE, c.y - 12],
-       [c.x - w / 2, acima - h], [c.x - w / 2, abaixo]].forEach(function(lugar, k){
-        var x = Math.max(esq, Math.min(lugar[0], dir - w)), y = lugar[1];
-        var nota = k + estreito * 12 + (k > 11 ? 40 : 0);
-        function cobre(o, folga){ return o.x > x - folga && o.x < x + w + folga && o.y > y - folga && o.y < y + h + folga; }
-        if(cobre(c, 8)) nota += 10000;
+      var cima = cy - 16 - h, baixo = cy + 16, ladoE = cx - 16 - w, ladoD = cx + 16;
+      function preso(x){ return Math.max(esq, Math.min(x, dir - w)); }
+      function cobre(r, x, y, folga){ return r.right > x - folga && r.left < x + w + folga && r.bottom > y - folga && r.top < y + h + folga; }
+      var lugares = [[cx - w / 2, cima], [cx - w + 24, cima], [cx - 24, cima], [cx - w / 2, baixo], [cx - w + 24, baixo], [cx - 24, baixo],
+        [ladoD, cy - h / 2], [ladoE, cy - h / 2], [ladoD, cy - h + 12], [ladoE, cy - h + 12], [ladoD, cy - 12], [ladoE, cy - 12]];
+      [cx - w / 2, cx - w + 24, cx - 24, cb.left, cb.right - w].forEach(function(x){
+        var nele = proibido.concat(proprio).filter(function(r){ return cobre(r, preso(x), r.top, 4); });
+        lugares.push([x, Math.min.apply(null, nele.map(function(r){ return r.top; })) - 6 - h, 40]);
+        lugares.push([x, Math.max.apply(null, nele.map(function(r){ return r.bottom; })) + 6, 70]);
+      });
+      lugares.forEach(function(lugar, k){
+        var x = preso(lugar[0]), y = lugar[1];
+        /* dos lados e embaixo quase sempre tapa o desenho: só se em cima não couber */
+        var nota = k + estreito * 12 + (lugar[2] || (k > 2 ? 60 : 0));
+        if(cobre(proprio, x, y, 3)) nota += 10000;
         if(y < area.top + 4 || y + h > area.bottom - 4) nota += 1000;
-        outros.forEach(function(o){ if(cobre(o, 10)) nota += 100; });
+        proibido.forEach(function(r){ if(cobre(r, x, y, 3)) nota += 300; });
+        textos.forEach(function(r){ if(cobre(r, x, y, 0)) nota += 30; });
         if(!melhor || nota < melhor.nota) melhor = {x: x, y: y, nota: nota, larg: larg};
       });
     });
@@ -205,7 +215,14 @@
   var CHAVE_PONTOS = 'textos.pontos.v1';
   var jaTocou = false;
   try { jaTocou = localStorage.getItem(CHAVE_PONTOS) === '1'; } catch(e){}
-  if(!jaTocou) document.body.classList.add('pontos-novos');
+  /* o "+" pulsa só no primeiro desenho com pontos que a pessoa vê */
+  function pulsaPrimeira(p){
+    var d = !jaTocou && p.querySelector('.com-pontos');
+    if(!d || !d.getClientRects().length) return;
+    jaTocou = true;
+    d.classList.add('primeira');
+    try { localStorage.setItem(CHAVE_PONTOS, '1'); } catch(e){}
+  }
 
   document.addEventListener('click', function(e){
     var b = e.target.closest && e.target.closest('.termo, .ponto');
@@ -221,8 +238,6 @@
     caixaDe(b).hidden = false;
     if(b.classList.contains('ponto')){
       posiciona(b);
-      document.body.classList.remove('pontos-novos');
-      try { localStorage.setItem(CHAVE_PONTOS, '1'); } catch(err){}
     } else {
       caixaDe(b).scrollIntoView({block: 'nearest'});
     }
@@ -284,6 +299,7 @@
     btn.setAttribute('aria-expanded', 'false');
     btn.addEventListener('click', function(){
       p.classList.add('open');
+      pulsaPrimeira(p); /* desenho que só aparece na resposta */
       btn.setAttribute('aria-expanded', 'true');
       libera(p);
       avancar.focus({preventScroll:true});
