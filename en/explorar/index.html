@@ -151,7 +151,7 @@
   .continuar.soon b{color:var(--texto-soft)}
 
   /* constelação de cada sala (montanha da 01, lupa da 02, escudo da 03,
-     engrenagem da 04, robô da 05): estrelas apagadas no desenho, cada bloco concluído acende uma */
+     engrenagem da 04, robô da 05, ponte da 06, chave inglesa da 07, porta da 08): estrelas apagadas no desenho, cada bloco concluído acende uma */
   .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
   .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
   .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
@@ -191,6 +191,13 @@
   .soon-tag{display:none;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-dim);border:1px dashed var(--chumbo-carvao);border-radius:2px;padding:.12rem .45rem}
   .room.soon .soon-tag{display:inline-block}
   .room.soon .mark{display:none}
+
+  /* bloco em destaque (sala 08, bloco 01): única moldura em amarelo-suave.
+     Nunca o dourado, que é só da estrela. */
+  .room.destaque{border:1px solid rgba(244,238,124,.3);border-radius:3px;padding:1.1rem 1.1rem 1.1rem 2.6rem;margin:.4rem 0 .6rem}
+  .room.destaque .dot{left:.9rem;top:1.25rem}
+  .room.destaque .top{flex-wrap:wrap;row-gap:.35rem}
+  .tag.em-destaque{color:var(--amarelo-suave);border-color:var(--amarelo-suave)}
 
   /* grids reflexoes / estudos */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--chumbo-carvao);border:1px solid var(--chumbo-carvao)}
@@ -347,7 +354,7 @@
          Sala é o conjunto grande (.module, data-mod = número da sala); bloco é
          a unidade dentro dela (<article class="room">). Cada bloco tem data-id
          (o mesmo id que a página do bloco grava no localStorage: s1..s9 na
-         sala 01, s2b1..s2b6 na sala 02, e assim por diante até s5b8) e data-mod (a sala a que pertence).
+         sala 01, s2b1..s2b6 na sala 02, e assim por diante até s8b4) e data-mod (a sala a que pertence).
          O href do card aponta pro arquivo final em /explorar/<slug>.html.
 
          Bloco ainda não escrito fica com a classe "soon": o card não abre, o
@@ -751,6 +758,214 @@
 <h4>How to make AI work for you</h4>
 <p class="dek">After all this, the question that matters is left: how to use it without losing what's yours.</p></a>
 <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+</div>
+<!-- ===== sala 06 ===== -->
+<div class="module" data-mod="6" id="sala-06">
+<div class="mhead"><span class="mn">room 06 //</span><h3>The bridge</h3></div>
+<p class="intro-sala">Creating with AI without outsourcing what's yours. Business and technology at the same table.</p>
+<div class="didatic"><span>level: <b>intermediate</b></span>
+<span>prerequisite: <b>rooms 01 to 05</b></span>
+<span>total time: <b>~59 min</b></span>
+<span>how to go: <b>in order</b></span></div>
+<!-- a ponte: uma estrela por bloco da sala 06 (data-lupa = data-id): as duas margens, as duas torres, o cabo e a pista -->
+<div aria-live="polite" class="lupa" data-lupa-mod="6">
+<svg aria-label="Bridge constellation: one star per block in room 06" role="img" viewbox="0 0 140 104">
+<path class="aro" d="M12,84 H128 M44,84 V26 M96,84 V26 M12,84 Q34,62 44,26 Q70,86 96,26 Q106,62 128,84"></path>
+<path class="aro" d="M57,50 V84 M83,50 V84 M27,64 V84 M113,64 V84"></path>
+<g transform="translate(12 84)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b1"></path></g>
+<g transform="translate(44 26)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b2"></path></g>
+<g transform="translate(44 84)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b3"></path></g>
+<g transform="translate(70 56)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b4"></path></g>
+<g transform="translate(70 84)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b5"></path></g>
+<g transform="translate(96 84)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b6"></path></g>
+<g transform="translate(96 26)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b7"></path></g>
+<g transform="translate(128 84)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s6b8"></path></g>
+</svg>
+<div>
+<span class="mono" data-completo="// room 06 complete · 8 of 8 lights on" data-lupa-txt="">// the bridge lights up one block at a time</span>
+<p data-completo="You crossed the bridge without leaving what's yours behind." data-lupa-p="">Each block you finish lights up a star.</p>
+</div>
+</div>
+<p class="out">What you'll know by the end: why so many projects died along the way, how to cross fields, how to test before you build, how to look at risk and where AI multiplies what you already know.</p>
+<div class="mcount"><b>0</b> of <span class="total">8</span> lights on</div>
+<div class="modbar"><i></i></div>
+<article class="room" data-id="s6b1" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/por-que-projeto-morria.html"><div class="top"><span class="rn">01</span><span class="tag">The drawer</span></div>
+<h4>Why so many projects died halfway</h4>
+<p class="dek">A good idea, a dedicated team, money invested. And even so, many never reached the end, or got there without being useful for anything.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b2" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/negocio-e-tecnologia.html"><div class="top"><span class="rn">02</span><span class="tag">The table</span></div>
+<h4>Business and technology at the same table</h4>
+<p class="dek">For decades, the people who understood the business and the people who understood technology spoke different languages. A lot got lost in translation.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b3" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/quem-cruza-areas.html"><div class="top"><span class="rn">03</span><span class="tag">The bridge</span></div>
+<h4>People who cross fields</h4>
+<p class="dek">Some people never fit into a single box. And some specialists can suddenly get to places their field never reached.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b4" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/pensar-em-sistema.html"><div class="top"><span class="rn">04</span><span class="tag">The system</span></div>
+<h4>Thinking in systems</h4>
+<p class="dek">You move one thing and another, way over on the other side, moves too. People who can see these connections make fewer mistakes and better decisions.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b5" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/testar-antes-de-construir.html"><div class="top"><span class="rn">05</span><span class="tag">The test</span></div>
+<h4>Test before you build</h4>
+<p class="dek">Instead of spending a year building to find out whether it works, finding out in a week with a small version. That got much cheaper.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b6" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/risco-faz-parte.html"><div class="top"><span class="rn">06</span><span class="tag">The risk</span></div>
+<h4>Risk is part of it</h4>
+<p class="dek">Every choice has risk, including doing nothing. The difference lies in seeing the risk beforehand and deciding what to do with it.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b7" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/multiplicar-sem-terceirizar.html"><div class="top"><span class="rn">07</span><span class="tag">The multiplier</span></div>
+<h4>Multiply without outsourcing</h4>
+<p class="dek">AI can multiply what you know. Or it can start thinking in your place, little by little, without you noticing.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s6b8" data-mod="6"><span class="dot"></span>
+<a class="card" href="/en/explorar/tecnologia-no-seu-tamanho.html"><div class="top"><span class="rn">08</span><span class="tag">The size</span></div>
+<h4>Big-company technology, in your business's size</h4>
+<p class="dek">What used to take a technology team and a multinational's budget now fits in a bakery, a hair salon, a two-person office.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+</div>
+<!-- ===== sala 07 ===== -->
+<div class="module" data-mod="7" id="sala-07">
+<div class="mhead"><span class="mn">room 07 //</span><h3>Hands on</h3></div>
+<p class="intro-sala">What to know to get a technology project off the ground, with AI helping.</p>
+<div class="didatic"><span>level: <b>building</b></span>
+<span>prerequisite: <b>rooms 01 to 06</b></span>
+<span>total time: <b>~61 min</b></span>
+<span>how to go: <b>in order</b></span></div>
+<!-- a chave inglesa: uma estrela por bloco da sala 07 (data-lupa = data-id), no contorno da ferramenta -->
+<div aria-live="polite" class="lupa" data-lupa-mod="7">
+<svg aria-label="Wrench constellation: one star per block in room 07" role="img" viewbox="0 0 140 120">
+<polygon class="aro" points="89.8,12 65.2,20.7 67.8,48.2 32.1,93.9 46.3,104.9 82,59.2 109.3,55.2 111.8,29.2 97.1,43.1 79.8,29.6"></polygon>
+<g transform="translate(89.8 12)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b1"></path></g>
+<g transform="translate(65.2 20.7)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b2"></path></g>
+<g transform="translate(67.8 48.2)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b3"></path></g>
+<g transform="translate(32.1 93.9)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b4"></path></g>
+<g transform="translate(46.3 104.9)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b5"></path></g>
+<g transform="translate(82 59.2)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b6"></path></g>
+<g transform="translate(109.3 55.2)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b7"></path></g>
+<g transform="translate(111.8 29.2)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s7b8"></path></g>
+</svg>
+<div>
+<span class="mono" data-completo="// room 07 complete · 8 of 8 lights on" data-lupa-txt="">// the wrench lights up one block at a time</span>
+<p data-completo="Now you know how to get an idea off the ground, piece by piece." data-lupa-p="">Each block you finish lights up a star.</p>
+</div>
+</div>
+<p class="out">What you'll know by the end: what parts a project has, where code is written and stored, how to connect systems and data, how to put it online and how to look after cost, passwords and maintenance.</p>
+<div class="mcount"><b>0</b> of <span class="total">8</span> lights on</div>
+<div class="modbar"><i></i></div>
+<article class="room" data-id="s7b1" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/pecas-de-um-projeto.html"><div class="top"><span class="rn">01</span><span class="tag">The map</span></div>
+<h4>The parts of a real project</h4>
+<p class="dek">A website, an app or a customer service bot looks like one single thing. Inside, it's several parts talking to each other, and AI helps put each one together.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b2" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/editor-de-codigo.html"><div class="top"><span class="rn">02</span><span class="tag">The editor</span></div>
+<h4>The code editor, with AI by its side</h4>
+<p class="dek">Code is text, and the editor is where that text gets written. Today, AI sits right there and writes along. Knowing how to work with it is what changes the result.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b3" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/github.html"><div class="top"><span class="rn">03</span><span class="tag">The time machine</span></div>
+<h4>GitHub: your project's time machine</h4>
+<p class="dek">Imagine being able to take your project back to how it was yesterday, or to test a change on a copy without ruining the original. That's what Git does.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b4" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/apis-na-pratica.html"><div class="top"><span class="rn">04</span><span class="tag">The counter</span></div>
+<h4>APIs in practice</h4>
+<p class="dek">In room 4, you met the counter: the way one system asks another for things. Now it's time to use that counter for real, and to know how much each order costs.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b5" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/banco-de-dados-na-pratica.html"><div class="top"><span class="rn">05</span><span class="tag">The memory</span></div>
+<h4>Databases in practice</h4>
+<p class="dek">When the spreadsheet starts to freeze, information gets scattered and two people edit at the same time, it's time to think about a database.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b6" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/onde-o-projeto-mora.html"><div class="top"><span class="rn">06</span><span class="tag">The house</span></div>
+<h4>Where the project lives</h4>
+<p class="dek">A project only exists for other people once it's published. And there's more than one way to put it online, from the simplest to the one that takes the most care.</p></a>
+<div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b7" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/orquestracao.html"><div class="top"><span class="rn">07</span><span class="tag">The conductor</span></div>
+<h4>Orchestration: when AI joins the middle of the process</h4>
+<p class="dek">In room 4, you saw automation: a trigger and actions. Now AI joins the middle of that path, reading, deciding and writing. And someone needs to conduct this orchestra.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s7b8" data-mod="7"><span class="dot"></span>
+<a class="card" href="/en/explorar/custo-segredo-e-manutencao.html"><div class="top"><span class="rn">08</span><span class="tag">The care</span></div>
+<h4>Cost, secrets and maintenance</h4>
+<p class="dek">Going online is the beginning. After that come the bill that arrives every month, the passwords that need care and someone to check that everything still works.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+</div>
+<!-- ===== sala 08 ===== -->
+<div class="module" data-mod="8" id="sala-08">
+<div class="mhead"><span class="mn">room 08 //</span><h3>What stays</h3></div>
+<p class="intro-sala">To wrap up: the doors technology opens, what it costs, what still belongs to the person who creates and the time left over.</p>
+<div class="didatic"><span>level: <b>intermediate</b></span>
+<span>prerequisite: <b>rooms 01 to 07</b></span>
+<span>total time: <b>~31 min</b></span>
+<span>how to go: <b>in order</b></span></div>
+<!-- a porta aberta: uma estrela por bloco da sala 08 (data-lupa = data-id): dois cantos do batente, a maçaneta e a estrela no vão -->
+<div aria-live="polite" class="lupa" data-lupa-mod="8">
+<svg aria-label="Open door constellation: one star per block in room 08" role="img" viewbox="0 0 140 120">
+<path class="aro" d="M38,108 V14 H86 V108 M22,108 H124"></path>
+<polygon class="aro" points="86,14 114,26 114,118 86,108"></polygon>
+<g transform="translate(38 14)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s8b1"></path></g>
+<g transform="translate(86 14)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s8b2"></path></g>
+<g transform="translate(106 70)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s8b3"></path></g>
+<g transform="translate(62 62)"><path class="ls" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" data-lupa="s8b4"></path></g>
+</svg>
+<div>
+<span class="mono" data-completo="// room 08 complete · 4 of 4 lights on" data-lupa-txt="">// the door lights up one block at a time</span>
+<p data-completo="Lights on along the whole trail. What to do with all of this is your choice." data-lupa-p="">Each block you finish lights up a star.</p>
+</div>
+</div>
+<p class="out">What you'll know by the end: who is still left outside, how much the cloud weighs, what the tool doesn't do for you and what to do with the time it gives back.</p>
+<div class="mcount"><b>0</b> of <span class="total">4</span> lights on</div>
+<div class="modbar"><i></i></div>
+<article class="room destaque" data-id="s8b1" data-mod="8"><span class="dot"></span>
+<a class="card" href="/en/explorar/portas-que-se-abrem.html"><div class="top"><span class="rn">01</span><span class="tag">The doors</span><span class="tag em-destaque">featured</span></div>
+<h4>Doors that open for women who run businesses and create technology</h4>
+<p class="dek">Millions of them lead businesses in Brasil, and few are inside technology yet. Technology can open doors that used to be closed, as long as nobody is left outside.</p></a>
+<div class="meta"><span>9 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s8b2" data-mod="8"><span class="dot"></span>
+<a class="card" href="/en/explorar/o-que-a-tecnologia-gasta.html"><div class="top"><span class="rn">02</span><span class="tag">The weight of the cloud</span></div>
+<h4>What technology costs the planet</h4>
+<p class="dek">Every video, every post, every photo in the cloud and every AI answer goes through real machines, which use energy, water and minerals. Understanding this cost helps you use them more carefully.</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s8b3" data-mod="8"><span class="dot"></span>
+<a class="card" href="/en/explorar/arte-e-autoria.html"><div class="top"><span class="rn">03</span><span class="tag">Authorship</span></div>
+<h4>Art, authorship and what the tool doesn't do</h4>
+<p class="dek">AI writes, draws and composes in seconds. So what still belongs to the person who creates? And what gets lost when everything becomes content?</p></a>
+<div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
+</article>
+<article class="room" data-id="s8b4" data-mod="8"><span class="dot"></span>
+<a class="card" href="/en/explorar/o-tempo-que-sobra.html"><div class="top"><span class="rn">04</span><span class="tag">Time</span></div>
+<h4>The time left over is yours</h4>
+<p class="dek">AI can give you back hours of your week. The question almost nobody asks is what to do with them.</p></a>
+<div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">coming soon</span><button class="mark">[ mark as read ]</button></div>
 </article>
 </div>
 </section>

@@ -150,7 +150,7 @@
   .continuar.soon b{color:var(--texto-soft)}
 
   /* constelação de cada sala (montanha da 01, lupa da 02, escudo da 03,
-     engrenagem da 04, robô da 05): estrelas apagadas no desenho, cada bloco concluído acende uma */
+     engrenagem da 04, robô da 05, ponte da 06, chave inglesa da 07, porta da 08): estrelas apagadas no desenho, cada bloco concluído acende uma */
   .lupa{display:flex;align-items:center;gap:1.2rem;border:1px solid var(--chumbo-carvao);border-radius:3px;padding:.9rem 1.1rem;background:var(--chumbo-elevado);margin-bottom:1.2rem}
   .lupa svg{flex:none;width:96px;height:auto;overflow:visible}
   .lupa .aro{fill:none;stroke:var(--chumbo-carvao);stroke-width:1.2;transition:stroke .5s var(--ease)}
@@ -190,6 +190,13 @@
   .soon-tag{display:none;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-dim);border:1px dashed var(--chumbo-carvao);border-radius:2px;padding:.12rem .45rem}
   .room.soon .soon-tag{display:inline-block}
   .room.soon .mark{display:none}
+
+  /* bloco em destaque (sala 08, bloco 01): única moldura em amarelo-suave.
+     Nunca o dourado, que é só da estrela. */
+  .room.destaque{border:1px solid rgba(244,238,124,.3);border-radius:3px;padding:1.1rem 1.1rem 1.1rem 2.6rem;margin:.4rem 0 .6rem}
+  .room.destaque .dot{left:.9rem;top:1.25rem}
+  .room.destaque .top{flex-wrap:wrap;row-gap:.35rem}
+  .tag.em-destaque{color:var(--amarelo-suave);border-color:var(--amarelo-suave)}
 
   /* grids reflexoes / estudos */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--chumbo-carvao);border:1px solid var(--chumbo-carvao)}
@@ -351,7 +358,7 @@
          Sala é o conjunto grande (.module, data-mod = número da sala); bloco é
          a unidade dentro dela (<article class="room">). Cada bloco tem data-id
          (o mesmo id que a página do bloco grava no localStorage: s1..s9 na
-         sala 01, s2b1..s2b6 na sala 02, e assim por diante até s5b8) e data-mod (a sala a que pertence).
+         sala 01, s2b1..s2b6 na sala 02, e assim por diante até s8b4) e data-mod (a sala a que pertence).
          O href do card aponta pro arquivo final em /explorar/<slug>.html.
 
          Bloco ainda não escrito fica com a classe "soon": o card não abre, o
@@ -831,6 +838,246 @@
           <h4>Como usar a IA a seu favor</h4>
           <p class="dek">Depois de tudo isso, sobra a pergunta que interessa: como usar sem perder o que é seu.</p></a>
         <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
+
+    <!-- ===== sala 06 ===== -->
+    <div class="module" id="sala-06" data-mod="6">
+      <div class="mhead"><span class="mn">sala 06 //</span><h3>A ponte</h3></div>
+      <p class="intro-sala">Criar com IA sem terceirizar o que é seu. Negócio e tecnologia na mesma mesa.</p>
+      <div class="didatic">
+        <span>nível: <b>avançando</b></span>
+        <span>pré-requisito: <b>salas 01 a 05</b></span>
+        <span>tempo total: <b>~59 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- a ponte: uma estrela por bloco da sala 06 (data-lupa = data-id): as duas margens, as duas torres, o cabo e a pista -->
+      <div class="lupa" data-lupa-mod="6" aria-live="polite">
+        <svg viewBox="0 0 140 104" role="img" aria-label="Constelação da ponte: uma estrela por bloco da sala 06">
+          <path class="aro" d="M12,84 H128 M44,84 V26 M96,84 V26 M12,84 Q34,62 44,26 Q70,86 96,26 Q106,62 128,84"/>
+          <path class="aro" d="M57,50 V84 M83,50 V84 M27,64 V84 M113,64 V84"/>
+          <g transform="translate(12 84)"><path class="ls" data-lupa="s6b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(44 26)"><path class="ls" data-lupa="s6b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(44 84)"><path class="ls" data-lupa="s6b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 56)"><path class="ls" data-lupa="s6b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(70 84)"><path class="ls" data-lupa="s6b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(96 84)"><path class="ls" data-lupa="s6b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(96 26)"><path class="ls" data-lupa="s6b7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(128 84)"><path class="ls" data-lupa="s6b8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 06 completa · 8 de 8 luzes acesas">// a ponte acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Você atravessou a ponte sem deixar o que é seu pra trás.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <p class="out">O que você sai sabendo: por que tanto projeto morria no caminho, como cruzar áreas, como testar antes de construir, como olhar o risco e onde a IA multiplica o que você já sabe.</p>
+      <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s6b1" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/por-que-projeto-morria.html"><div class="top"><span class="rn">01</span><span class="tag">A gaveta</span></div>
+          <h4>Por que tanto projeto morria no meio do caminho</h4>
+          <p class="dek">Ideia boa, equipe dedicada, dinheiro investido. E mesmo assim, boa parte não chegava ao fim, ou chegava sem servir pra nada.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b2" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/negocio-e-tecnologia.html"><div class="top"><span class="rn">02</span><span class="tag">A mesa</span></div>
+          <h4>Negócio e tecnologia na mesma mesa</h4>
+          <p class="dek">Durante décadas, quem entendia do negócio e quem entendia de tecnologia falavam línguas diferentes. Muita coisa se perdia na tradução.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b3" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/quem-cruza-areas.html"><div class="top"><span class="rn">03</span><span class="tag">A ponte</span></div>
+          <h4>Quem cruza áreas</h4>
+          <p class="dek">Tem gente que nunca coube numa caixa só. E tem especialista que, de repente, consegue chegar aonde a área dele nunca alcançou.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b4" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/pensar-em-sistema.html"><div class="top"><span class="rn">04</span><span class="tag">O sistema</span></div>
+          <h4>Pensar em sistema</h4>
+          <p class="dek">Você mexe numa coisa e outra, lá do outro lado, muda junto. Quem enxerga essas ligações erra menos e decide melhor.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b5" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/testar-antes-de-construir.html"><div class="top"><span class="rn">05</span><span class="tag">O teste</span></div>
+          <h4>Testar antes de construir</h4>
+          <p class="dek">Em vez de passar um ano construindo pra descobrir se dá certo, descobrir em uma semana com uma versão pequena. Isso ficou muito mais barato.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b6" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/risco-faz-parte.html"><div class="top"><span class="rn">06</span><span class="tag">O risco</span></div>
+          <h4>Risco faz parte</h4>
+          <p class="dek">Toda escolha tem risco, inclusive a de não fazer nada. A diferença está em quem enxerga o risco antes e decide o que fazer com ele.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b7" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/multiplicar-sem-terceirizar.html"><div class="top"><span class="rn">07</span><span class="tag">O multiplicador</span></div>
+          <h4>Multiplicar sem terceirizar</h4>
+          <p class="dek">A IA pode multiplicar o que você sabe. Ou pode ir pensando no seu lugar, aos pouquinhos, sem você perceber.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s6b8" data-mod="6"><span class="dot"></span>
+        <a class="card" href="/explorar/tecnologia-no-seu-tamanho.html"><div class="top"><span class="rn">08</span><span class="tag">O tamanho</span></div>
+          <h4>Tecnologia de empresa grande, no tamanho do seu negócio</h4>
+          <p class="dek">O que antes exigia equipe de tecnologia e orçamento de multinacional agora cabe numa padaria, num salão, num escritório de duas pessoas.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
+
+    <!-- ===== sala 07 ===== -->
+    <div class="module" id="sala-07" data-mod="7">
+      <div class="mhead"><span class="mn">sala 07 //</span><h3>Mão na massa</h3></div>
+      <p class="intro-sala">O que saber pra tirar um projeto de tecnologia do papel, com a IA ajudando.</p>
+      <div class="didatic">
+        <span>nível: <b>construindo</b></span>
+        <span>pré-requisito: <b>salas 01 a 06</b></span>
+        <span>tempo total: <b>~61 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- a chave inglesa: uma estrela por bloco da sala 07 (data-lupa = data-id), no contorno da ferramenta -->
+      <div class="lupa" data-lupa-mod="7" aria-live="polite">
+        <svg viewBox="0 0 140 120" role="img" aria-label="Constelação da chave inglesa: uma estrela por bloco da sala 07">
+          <polygon class="aro" points="89.8,12 65.2,20.7 67.8,48.2 32.1,93.9 46.3,104.9 82,59.2 109.3,55.2 111.8,29.2 97.1,43.1 79.8,29.6"/>
+          <g transform="translate(89.8 12)"><path class="ls" data-lupa="s7b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(65.2 20.7)"><path class="ls" data-lupa="s7b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(67.8 48.2)"><path class="ls" data-lupa="s7b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(32.1 93.9)"><path class="ls" data-lupa="s7b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(46.3 104.9)"><path class="ls" data-lupa="s7b5" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(82 59.2)"><path class="ls" data-lupa="s7b6" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(109.3 55.2)"><path class="ls" data-lupa="s7b7" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(111.8 29.2)"><path class="ls" data-lupa="s7b8" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 07 completa · 8 de 8 luzes acesas">// a chave inglesa acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Agora você sabe tirar uma ideia do papel, peça por peça.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <p class="out">O que você sai sabendo: que peças um projeto tem, onde o código é escrito e guardado, como ligar sistemas e dados, como colocar no ar e como cuidar do custo, das senhas e da manutenção.</p>
+      <div class="mcount"><b>0</b> de <span class="total">8</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room" data-id="s7b1" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/pecas-de-um-projeto.html"><div class="top"><span class="rn">01</span><span class="tag">O mapa</span></div>
+          <h4>As peças de um projeto de verdade</h4>
+          <p class="dek">Um site, um app ou um robô de atendimento parecem uma coisa só. Por dentro, são várias peças conversando, e a IA ajuda a montar cada uma.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b2" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/editor-de-codigo.html"><div class="top"><span class="rn">02</span><span class="tag">O editor</span></div>
+          <h4>O editor de código e a IA do lado</h4>
+          <p class="dek">Código é texto, e o editor é onde esse texto é escrito. Hoje, a IA senta ali do lado e escreve junto. Saber trabalhar com ela é o que muda o resultado.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b3" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/github.html"><div class="top"><span class="rn">03</span><span class="tag">A máquina do tempo</span></div>
+          <h4>GitHub: a máquina do tempo do seu projeto</h4>
+          <p class="dek">Imagine poder voltar o seu projeto pra como ele estava ontem, ou testar uma mudança numa cópia sem estragar o original. É isso que o Git faz.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b4" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/apis-na-pratica.html"><div class="top"><span class="rn">04</span><span class="tag">O balcão</span></div>
+          <h4>APIs na prática</h4>
+          <p class="dek">Na sala 4, você conheceu o balcão: o jeito de um sistema pedir coisas a outro. Agora é hora de usar esse balcão de verdade, e saber quanto custa cada pedido.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b5" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/banco-de-dados-na-pratica.html"><div class="top"><span class="rn">05</span><span class="tag">A memória</span></div>
+          <h4>Banco de dados na prática</h4>
+          <p class="dek">Quando a planilha começa a travar, a informação fica espalhada e duas pessoas mexem ao mesmo tempo, é hora de pensar num banco de dados.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b6" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/onde-o-projeto-mora.html"><div class="top"><span class="rn">06</span><span class="tag">A casa</span></div>
+          <h4>Onde o projeto mora</h4>
+          <p class="dek">Um projeto só existe pros outros quando está publicado. E existe mais de um jeito de colocar no ar, do mais simples ao que exige mais cuidado.</p></a>
+        <div class="meta"><span>7 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b7" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/orquestracao.html"><div class="top"><span class="rn">07</span><span class="tag">O maestro</span></div>
+          <h4>Orquestração: quando a IA entra no meio do processo</h4>
+          <p class="dek">Na sala 4, você viu a automação: gatilho e ações. Agora a IA entra no meio desse caminho, lendo, decidindo e escrevendo. E alguém precisa reger essa orquestra.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s7b8" data-mod="7"><span class="dot"></span>
+        <a class="card" href="/explorar/custo-segredo-e-manutencao.html"><div class="top"><span class="rn">08</span><span class="tag">O cuidado</span></div>
+          <h4>Custo, segredo e manutenção</h4>
+          <p class="dek">Colocar no ar é o começo. Depois vêm a conta que chega todo mês, as senhas que precisam de cuidado e alguém que olhe se tudo continua funcionando.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+    </div>
+
+    <!-- ===== sala 08 ===== -->
+    <div class="module" id="sala-08" data-mod="8">
+      <div class="mhead"><span class="mn">sala 08 //</span><h3>O que fica</h3></div>
+      <p class="intro-sala">Pra fechar: as portas que a tecnologia abre, o que ela gasta, o que continua sendo de quem cria e o tempo que sobra.</p>
+      <div class="didatic">
+        <span>nível: <b>avançando</b></span>
+        <span>pré-requisito: <b>salas 01 a 07</b></span>
+        <span>tempo total: <b>~31 min</b></span>
+        <span>como fazer: <b>na ordem</b></span>
+      </div>
+
+      <!-- a porta aberta: uma estrela por bloco da sala 08 (data-lupa = data-id): dois cantos do batente, a maçaneta e a estrela no vão -->
+      <div class="lupa" data-lupa-mod="8" aria-live="polite">
+        <svg viewBox="0 0 140 120" role="img" aria-label="Constelação da porta aberta: uma estrela por bloco da sala 08">
+          <path class="aro" d="M38,108 V14 H86 V108 M22,108 H124"/>
+          <polygon class="aro" points="86,14 114,26 114,118 86,108"/>
+          <g transform="translate(38 14)"><path class="ls" data-lupa="s8b1" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(86 14)"><path class="ls" data-lupa="s8b2" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(106 70)"><path class="ls" data-lupa="s8b3" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+          <g transform="translate(62 62)"><path class="ls" data-lupa="s8b4" d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z"/></g>
+        </svg>
+        <div>
+          <span class="mono" data-lupa-txt data-completo="// sala 08 completa · 4 de 4 luzes acesas">// a porta acende um bloco por vez</span>
+          <p data-lupa-p data-completo="Luz acesa na trilha inteira. O que fazer com tudo isso é escolha sua.">Cada bloco concluído acende uma estrela.</p>
+        </div>
+      </div>
+      <p class="out">O que você sai sabendo: quem ainda fica do lado de fora, quanto pesa a nuvem, o que a ferramenta não faz por você e o que fazer com o tempo que ela devolve.</p>
+      <div class="mcount"><b>0</b> de <span class="total">4</span> luzes acesas</div>
+      <div class="modbar"><i></i></div>
+
+      <article class="room destaque" data-id="s8b1" data-mod="8"><span class="dot"></span>
+        <a class="card" href="/explorar/portas-que-se-abrem.html"><div class="top"><span class="rn">01</span><span class="tag">As portas</span><span class="tag em-destaque">em destaque</span></div>
+          <h4>Portas que se abrem pra mulheres que empreendem e criam tecnologia</h4>
+          <p class="dek">Elas são milhões à frente de negócios no Brasil, e ainda poucas dentro da tecnologia. A tecnologia pode abrir portas que estavam fechadas, desde que ninguém fique do lado de fora.</p></a>
+        <div class="meta"><span>9 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s8b2" data-mod="8"><span class="dot"></span>
+        <a class="card" href="/explorar/o-que-a-tecnologia-gasta.html"><div class="top"><span class="rn">02</span><span class="tag">O peso da nuvem</span></div>
+          <h4>O que a tecnologia gasta do planeta</h4>
+          <p class="dek">Cada vídeo, cada post, cada foto na nuvem e cada resposta de IA passa por máquinas de verdade, que usam energia, água e minério. Entender esse custo ajuda a usar com mais critério.</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s8b3" data-mod="8"><span class="dot"></span>
+        <a class="card" href="/explorar/arte-e-autoria.html"><div class="top"><span class="rn">03</span><span class="tag">A autoria</span></div>
+          <h4>Arte, autoria e o que a ferramenta não faz</h4>
+          <p class="dek">A IA escreve, desenha e compõe em segundos. Então o que continua sendo de quem cria? E o que se perde quando tudo vira conteúdo?</p></a>
+        <div class="meta"><span>8 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
+      </article>
+
+      <article class="room" data-id="s8b4" data-mod="8"><span class="dot"></span>
+        <a class="card" href="/explorar/o-tempo-que-sobra.html"><div class="top"><span class="rn">04</span><span class="tag">O tempo</span></div>
+          <h4>O tempo que sobra é seu</h4>
+          <p class="dek">A IA pode devolver horas da sua semana. A pergunta que quase ninguém faz é o que fazer com elas.</p></a>
+        <div class="meta"><span>6 min</span><span>·</span><span class="soon-tag">em breve</span><button class="mark">[ marcar lido ]</button></div>
       </article>
     </div>
   </section>
