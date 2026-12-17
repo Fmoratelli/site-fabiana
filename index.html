@@ -420,11 +420,11 @@
   .trilha-topo .sec-intro{max-width:38rem}
   .luzes{font-family:'JetBrains Mono',monospace;font-size:.8rem;letter-spacing:.03em;color:var(--texto-soft);white-space:nowrap;padding-bottom:.3rem}
   .luzes .estrela{color:var(--amarelo);margin-right:.45em}
-  /* 5 portais: no desktop, 3 em cima e 2 embaixo, centralizados (grade de 6, cada um ocupa 2) */
+  /* 8 portais: no desktop, 3, 3 e 2, com os dois últimos centralizados (grade de 6, cada um ocupa 2) */
   .portais{display:grid;grid-template-columns:repeat(6,1fr);gap:1.75rem;margin-top:3.5rem}
   .portal{grid-column:span 2}
-  .portal:nth-child(4){grid-column:2 / span 2}
-  .portal:nth-child(5){grid-column:4 / span 2}
+  .portal:nth-child(7){grid-column:2 / span 2}
+  .portal:nth-child(8){grid-column:4 / span 2}
   /* arco: o raio enorme no topo é reduzido pelo navegador até virar meia-lua
      exata da largura do card, e a mesma escala deixa a base quase reta */
   .portal{
@@ -453,7 +453,7 @@
   .portal .entrar:hover{text-decoration:underline;text-underline-offset:4px}
   @media (max-width:960px){
     .portais{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto;gap:1.5rem}
-    .portal,.portal:nth-child(4),.portal:nth-child(5){grid-column:auto}
+    .portal,.portal:nth-child(7),.portal:nth-child(8){grid-column:auto}
   }
 
   /* ---------- HEADINGS ---------- */
@@ -857,7 +857,7 @@
         <div class="rotulo">porta 01 // aprender</div>
         <h2>Quero entender no meu ritmo</h2>
         <p>A Trilha é gratuita e no seu ritmo. Blocos curtos, uma ideia por vez, com prática no seu próprio celular.</p>
-        <div class="meta">5 salas · 41 blocos · sem cadastro</div>
+        <div class="meta">8 salas · 61 blocos · sem cadastro</div>
         <a class="cta verde" data-magnet href="#trilha">Começar a Trilha</a>
       </div>
       <div class="porta resolver reveal-blur" style="animation-delay:1.2s">
@@ -881,7 +881,7 @@
         <h2 class="reveal-mask">Aprender no seu tempo.</h2>
         <p class="sec-intro reveal-blur">Portais pra atravessar, uma ideia por vez. Cada bloco concluído acende uma luz, e o progresso fica salvo no seu navegador.</p>
       </div>
-      <p class="luzes reveal-blur" aria-live="polite"><span class="estrela" aria-hidden="true">✦</span><span id="luzesN">0</span> de <span id="luzesTotal">41</span> luzes acesas</p>
+      <p class="luzes reveal-blur" aria-live="polite"><span class="estrela" aria-hidden="true">✦</span><span id="luzesN">0</span> de <span id="luzesTotal">61</span> luzes acesas</p>
     </div>
 
     <div class="portais">
@@ -1002,6 +1002,70 @@
         <p>Desmistificando a inteligência artificial: o que ela é, onde erra e como usar sem perder o que é seu.</p>
         <div class="meta">8 blocos · ~55 min</div>
         <a class="entrar" href="/explorar/#sala-05">Entrar no portal →</a>
+      </article>
+
+      <article class="portal aberto reveal-blur" style="animation-delay:.5s">
+        <!-- ponte: 8 pontos, um por bloco da sala 06 (s6b1 a s6b8). Acendem com o progresso -->
+        <svg class="constelacao" viewBox="0 0 200 120" aria-hidden="true">
+          <g transform="translate(30 8)">
+            <path class="linha" d="M12,84 H128 M44,84 V26 M96,84 V26 M12,84 Q34,62 44,26 Q70,86 96,26 Q106,62 128,84"/>
+            <path class="linha" d="M57,50 V84 M83,50 V84 M27,64 V84 M113,64 V84"/>
+            <circle class="sala" data-sala="s6b1" cx="12" cy="84" r="3.2"/>
+            <circle class="sala" data-sala="s6b2" cx="44" cy="26" r="3.2"/>
+            <circle class="sala" data-sala="s6b3" cx="44" cy="84" r="3.2"/>
+            <circle class="sala" data-sala="s6b4" cx="70" cy="56" r="3.2"/>
+            <circle class="sala" data-sala="s6b5" cx="70" cy="84" r="3.2"/>
+            <circle class="sala" data-sala="s6b6" cx="96" cy="84" r="3.2"/>
+            <circle class="sala" data-sala="s6b7" cx="96" cy="26" r="3.2"/>
+            <circle class="sala" data-sala="s6b8" cx="128" cy="84" r="3.2"/>
+          </g>
+        </svg>
+        <div class="rotulo">sala 06 · aberta</div>
+        <h3>A ponte</h3>
+        <p>Criar com IA sem terceirizar o que é seu. Negócio e tecnologia na mesma mesa.</p>
+        <div class="meta">8 blocos · ~59 min</div>
+        <a class="entrar" href="/explorar/#sala-06">Entrar no portal →</a>
+      </article>
+
+      <article class="portal aberto reveal-blur" style="animation-delay:.6s">
+        <!-- chave inglesa: 8 pontos, um por bloco da sala 07 (s7b1 a s7b8). Acendem com o progresso -->
+        <svg class="constelacao" viewBox="0 0 200 120" aria-hidden="true">
+          <g transform="translate(30 0)">
+            <polygon class="linha" points="89.8,12 65.2,20.7 67.8,48.2 32.1,93.9 46.3,104.9 82,59.2 109.3,55.2 111.8,29.2 97.1,43.1 79.8,29.6"/>
+            <circle class="sala" data-sala="s7b1" cx="89.8" cy="12" r="3.2"/>
+            <circle class="sala" data-sala="s7b2" cx="65.2" cy="20.7" r="3.2"/>
+            <circle class="sala" data-sala="s7b3" cx="67.8" cy="48.2" r="3.2"/>
+            <circle class="sala" data-sala="s7b4" cx="32.1" cy="93.9" r="3.2"/>
+            <circle class="sala" data-sala="s7b5" cx="46.3" cy="104.9" r="3.2"/>
+            <circle class="sala" data-sala="s7b6" cx="82" cy="59.2" r="3.2"/>
+            <circle class="sala" data-sala="s7b7" cx="109.3" cy="55.2" r="3.2"/>
+            <circle class="sala" data-sala="s7b8" cx="111.8" cy="29.2" r="3.2"/>
+          </g>
+        </svg>
+        <div class="rotulo">sala 07 · aberta</div>
+        <h3>Mão na massa</h3>
+        <p>O que saber pra tirar um projeto de tecnologia do papel, com a IA ajudando.</p>
+        <div class="meta">8 blocos · ~61 min</div>
+        <a class="entrar" href="/explorar/#sala-07">Entrar no portal →</a>
+      </article>
+
+      <article class="portal aberto reveal-blur" style="animation-delay:.7s">
+        <!-- porta: 4 pontos, um por bloco da sala 08 (s8b1 a s8b4). Acendem com o progresso -->
+        <svg class="constelacao" viewBox="0 0 200 120" aria-hidden="true">
+          <g transform="translate(30 -4)">
+            <path class="linha" d="M38,108 V14 H86 V108 M22,108 H124"/>
+            <polygon class="linha" points="86,14 114,26 114,118 86,108"/>
+            <circle class="sala" data-sala="s8b1" cx="38" cy="14" r="3.2"/>
+            <circle class="sala" data-sala="s8b2" cx="86" cy="14" r="3.2"/>
+            <circle class="sala" data-sala="s8b3" cx="106" cy="70" r="3.2"/>
+            <circle class="sala" data-sala="s8b4" cx="62" cy="62" r="3.2"/>
+          </g>
+        </svg>
+        <div class="rotulo">sala 08 · aberta</div>
+        <h3>O que fica</h3>
+        <p>As portas que a tecnologia abre, o que ela gasta, o que continua sendo de quem cria e o tempo que sobra.</p>
+        <div class="meta">4 blocos · ~31 min</div>
+        <a class="entrar" href="/explorar/#sala-08">Entrar no portal →</a>
       </article>
     </div>
   </div>
@@ -1604,7 +1668,8 @@ document.addEventListener('touchstart', function(){}, {passive:true});
    Lê o progresso que os blocos gravam em /explorar/ (mesma origem, mesma chave
    e formato: {s1:true,...,s2b1:true}). Cada ponto .sala dos portais abertos é
    um bloco publicado (s1 a s9 na montanha, s2b1 a s2b6 na lupa, s3b1 a s3b10
-   no escudo, s4b1 a s4b8 na engrenagem, s5b1 a s5b8 no robô): acende o que
+   no escudo, s4b1 a s4b8 na engrenagem, s5b1 a s5b8 no robô,
+   s6b1 a s6b8 na ponte, s7b1 a s7b8 na chave inglesa, s8b1 a s8b4 na porta): acende o que
    foi concluído. O total sai da contagem de pontos. */
 (function(){
   let lidos = {};

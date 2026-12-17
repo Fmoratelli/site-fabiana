@@ -419,11 +419,11 @@
   .trilha-topo .sec-intro{max-width:38rem}
   .luzes{font-family:'JetBrains Mono',monospace;font-size:.8rem;letter-spacing:.03em;color:var(--texto-soft);white-space:nowrap;padding-bottom:.3rem}
   .luzes .estrela{color:var(--amarelo);margin-right:.45em}
-  /* 5 portais: no desktop, 3 em cima e 2 embaixo, centralizados (grade de 6, cada um ocupa 2) */
+  /* 8 portais: no desktop, 3, 3 e 2, com os dois últimos centralizados (grade de 6, cada um ocupa 2) */
   .portais{display:grid;grid-template-columns:repeat(6,1fr);gap:1.75rem;margin-top:3.5rem}
   .portal{grid-column:span 2}
-  .portal:nth-child(4){grid-column:2 / span 2}
-  .portal:nth-child(5){grid-column:4 / span 2}
+  .portal:nth-child(7){grid-column:2 / span 2}
+  .portal:nth-child(8){grid-column:4 / span 2}
   /* arco: o raio enorme no topo é reduzido pelo navegador até virar meia-lua
      exata da largura do card, e a mesma escala deixa a base quase reta */
   .portal{
@@ -452,7 +452,7 @@
   .portal .entrar:hover{text-decoration:underline;text-underline-offset:4px}
   @media (max-width:960px){
     .portais{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto;gap:1.5rem}
-    .portal,.portal:nth-child(4),.portal:nth-child(5){grid-column:auto}
+    .portal,.portal:nth-child(7),.portal:nth-child(8){grid-column:auto}
   }
 
   /* ---------- HEADINGS ---------- */
@@ -850,7 +850,7 @@
 <div class="rotulo">door 01 // learn</div>
 <h2>I want to understand at my own pace</h2>
 <p>The Trail is free and goes at your pace. Short blocks, one idea at a time, with practice on your own phone.</p>
-<div class="meta">5 rooms · 41 blocks · no sign-up</div>
+<div class="meta">8 rooms · 61 blocks · no sign-up</div>
 <a class="cta verde" data-magnet="" href="#trilha">Start the Trail</a>
 </div>
 <div class="porta resolver reveal-blur" style="animation-delay:1.2s">
@@ -873,7 +873,7 @@
 <h2 class="reveal-mask">Learn on your own time.</h2>
 <p class="sec-intro reveal-blur">Portals to walk through, one idea at a time. Each block you finish turns on a light, and your progress stays saved in your browser.</p>
 </div>
-<p aria-live="polite" class="luzes reveal-blur"><span aria-hidden="true" class="estrela">✦</span><span id="luzesN">0</span> of <span id="luzesTotal">41</span> lights on</p>
+<p aria-live="polite" class="luzes reveal-blur"><span aria-hidden="true" class="estrela">✦</span><span id="luzesN">0</span> of <span id="luzesTotal">61</span> lights on</p>
 </div>
 <div class="portais">
 <article class="portal aberto reveal-blur">
@@ -989,6 +989,67 @@
 <p>Demystifying artificial intelligence: what it is, where it gets things wrong and how to use it without losing what's yours.</p>
 <div class="meta">8 blocks · ~55 min</div>
 <a class="entrar" href="/en/explorar/#sala-05">Enter the portal →</a>
+</article>
+<article class="portal aberto reveal-blur" style="animation-delay:.5s">
+<!-- ponte: 8 pontos, um por bloco da sala 06 (s6b1 a s6b8). Acendem com o progresso -->
+<svg aria-hidden="true" class="constelacao" viewbox="0 0 200 120">
+<g transform="translate(30 8)">
+<path class="linha" d="M12,84 H128 M44,84 V26 M96,84 V26 M12,84 Q34,62 44,26 Q70,86 96,26 Q106,62 128,84"></path>
+<path class="linha" d="M57,50 V84 M83,50 V84 M27,64 V84 M113,64 V84"></path>
+<circle class="sala" cx="12" cy="84" data-sala="s6b1" r="3.2"></circle>
+<circle class="sala" cx="44" cy="26" data-sala="s6b2" r="3.2"></circle>
+<circle class="sala" cx="44" cy="84" data-sala="s6b3" r="3.2"></circle>
+<circle class="sala" cx="70" cy="56" data-sala="s6b4" r="3.2"></circle>
+<circle class="sala" cx="70" cy="84" data-sala="s6b5" r="3.2"></circle>
+<circle class="sala" cx="96" cy="84" data-sala="s6b6" r="3.2"></circle>
+<circle class="sala" cx="96" cy="26" data-sala="s6b7" r="3.2"></circle>
+<circle class="sala" cx="128" cy="84" data-sala="s6b8" r="3.2"></circle>
+</g>
+</svg>
+<div class="rotulo">room 06 · open</div>
+<h3>The bridge</h3>
+<p>Creating with AI without outsourcing what's yours. Business and technology at the same table.</p>
+<div class="meta">8 blocks · ~59 min</div>
+<a class="entrar" href="/en/explorar/#sala-06">Enter the portal →</a>
+</article>
+<article class="portal aberto reveal-blur" style="animation-delay:.6s">
+<!-- chave inglesa: 8 pontos, um por bloco da sala 07 (s7b1 a s7b8). Acendem com o progresso -->
+<svg aria-hidden="true" class="constelacao" viewbox="0 0 200 120">
+<g transform="translate(30 0)">
+<polygon class="linha" points="89.8,12 65.2,20.7 67.8,48.2 32.1,93.9 46.3,104.9 82,59.2 109.3,55.2 111.8,29.2 97.1,43.1 79.8,29.6"></polygon>
+<circle class="sala" cx="89.8" cy="12" data-sala="s7b1" r="3.2"></circle>
+<circle class="sala" cx="65.2" cy="20.7" data-sala="s7b2" r="3.2"></circle>
+<circle class="sala" cx="67.8" cy="48.2" data-sala="s7b3" r="3.2"></circle>
+<circle class="sala" cx="32.1" cy="93.9" data-sala="s7b4" r="3.2"></circle>
+<circle class="sala" cx="46.3" cy="104.9" data-sala="s7b5" r="3.2"></circle>
+<circle class="sala" cx="82" cy="59.2" data-sala="s7b6" r="3.2"></circle>
+<circle class="sala" cx="109.3" cy="55.2" data-sala="s7b7" r="3.2"></circle>
+<circle class="sala" cx="111.8" cy="29.2" data-sala="s7b8" r="3.2"></circle>
+</g>
+</svg>
+<div class="rotulo">room 07 · open</div>
+<h3>Hands on</h3>
+<p>What to know to get a technology project off the ground, with AI helping.</p>
+<div class="meta">8 blocks · ~61 min</div>
+<a class="entrar" href="/en/explorar/#sala-07">Enter the portal →</a>
+</article>
+<article class="portal aberto reveal-blur" style="animation-delay:.7s">
+<!-- porta: 4 pontos, um por bloco da sala 08 (s8b1 a s8b4). Acendem com o progresso -->
+<svg aria-hidden="true" class="constelacao" viewbox="0 0 200 120">
+<g transform="translate(30 -4)">
+<path class="linha" d="M38,108 V14 H86 V108 M22,108 H124"></path>
+<polygon class="linha" points="86,14 114,26 114,118 86,108"></polygon>
+<circle class="sala" cx="38" cy="14" data-sala="s8b1" r="3.2"></circle>
+<circle class="sala" cx="86" cy="14" data-sala="s8b2" r="3.2"></circle>
+<circle class="sala" cx="106" cy="70" data-sala="s8b3" r="3.2"></circle>
+<circle class="sala" cx="62" cy="62" data-sala="s8b4" r="3.2"></circle>
+</g>
+</svg>
+<div class="rotulo">room 08 · open</div>
+<h3>What stays</h3>
+<p>The doors technology opens, what it costs, what still belongs to the person who creates and the time left over.</p>
+<div class="meta">4 blocks · ~31 min</div>
+<a class="entrar" href="/en/explorar/#sala-08">Enter the portal →</a>
 </article>
 </div>
 </div>
@@ -1185,11 +1246,11 @@
   "@type": "FAQPage",
   "inLanguage": "en",
   "mainEntity": [
-    {"@type":"Question","name":"How much does a WhatsApp automation cost?","acceptedAnswer":{"@type":"Answer","text":"There are two parts: the setup, paid once, and a monthly fee that keeps the bot running, tuned and growing with your business. The price depends on the level, from Essential to Sales. In the diagnosis conversation you get the exact number for your case, with no surprises."}},
-    {"@type":"Question","name":"How long until it's ready?","acceptedAnswer":{"@type":"Answer","text":"Custom projects usually take 2 to 4 weeks, from the diagnosis to the bot answering your customers. Bigger projects, with more integrations, can take longer. You get an honest timeline before we close the deal."}},
-    {"@type":"Question","name":"Does it work for my kind of business?","acceptedAnswer":{"@type":"Answer","text":"If your WhatsApp eats time that should go somewhere else, probably yes. The most common cases: sales teams slow to answer leads, clinics or offices with a messy calendar, customer service repeating the same answers all day."}},
-    {"@type":"Question","name":"And after it's delivered, who takes care of it?","acceptedAnswer":{"@type":"Answer","text":"I do. There's a maintenance plan with prompt tuning, monitoring and flow improvements. A bot isn't a plant you water once: the business changes, and the bot keeps up."}},
-    {"@type":"Question","name":"Will the bot say something silly in my name?","acceptedAnswer":{"@type":"Answer","text":"That's the right question. My bots have strict rules: they don't make up prices, don't promise what doesn't exist and hand the conversation to a person when the subject goes out of scope. My SDR's first client is itself: that's how I sell it."}}
+    {"@type":"Question","name":"I have plenty of repertoire: photography, data, corporate life, technology. For a long time I kept each one in its own box. That cost me. Putting it all together is what finally made sense.","acceptedAnswer":{"@type":"Answer","text":"I still have the camera in my hand. I learned early that the camera doesn't take the picture, the eye does. It's the same eye I use to read a business."}},
+    {"@type":"Question","name":"I don't sell magic or ready-made formulas. Every business has its own specific pain, and the solution never swaps people for machines. It only frees up time to think.","acceptedAnswer":{"@type":"Answer","text":"// a bridge between the world of bills and the world of awareness"}},
+    {"@type":"Question","name":"Path\n// four times, four measures","acceptedAnswer":{"@type":"Answer","text":"Today"}},
+    {"@type":"Question","name":"A postgraduate degree in data engineering and security, courses that never stop, a lot of curiosity on top of trial and error. Building my own method, on my own, at a time when technology has finally come close to the people who never had access to it: micro and small businesses.","acceptedAnswer":{"@type":"Answer","text":"Randon 2023 to 2024"}},
+    {"@type":"Question","name":"I helped create and run InPulse, the company's innovation movement. I sat with factory managers who had no dashboard and directors lost in spreadsheets. I took an RPA course, automated with Power Automate, and that's where it clicked.","acceptedAnswer":{"@type":"Answer","text":"Bradesco 2019 to 2023"}}
   ]
 }
 </script>
@@ -1575,7 +1636,8 @@ document.addEventListener('touchstart', function(){}, {passive:true});
    Lê o progresso que os blocos gravam em /explorar/ (mesma origem, mesma chave
    e formato: {s1:true,...,s2b1:true}). Cada ponto .sala dos portais abertos é
    um bloco publicado (s1 a s9 na montanha, s2b1 a s2b6 na lupa, s3b1 a s3b10
-   no escudo, s4b1 a s4b8 na engrenagem, s5b1 a s5b8 no robô): acende o que
+   no escudo, s4b1 a s4b8 na engrenagem, s5b1 a s5b8 no robô,
+   s6b1 a s6b8 na ponte, s7b1 a s7b8 na chave inglesa, s8b1 a s8b4 na porta): acende o que
    foi concluído. O total sai da contagem de pontos. */
 (function(){
   let lidos = {};
